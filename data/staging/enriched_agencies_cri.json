@@ -1,0 +1,79 @@
+{
+  "CRI_government_agenciaespacialcostarricenseaec": {
+    "country_iso3": "CRI",
+    "name": "Agencia Espacial Costarricense (AEC)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Costa Rica's national space agency, established by law in 2021 to promote research, innovation, and development in the space sector. It operates under the guidance of the Ministry of Science, Innovation, Technology and Telecommunications (MICITT).",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "CRI_commercial_adastrarocketcompanycostarica": {
+    "country_iso3": "CRI",
+    "name": "Ad Astra Rocket Company Costa Rica",
+    "stakeholder_type": "commercial",
+    "subtype": "major_domestic_aerospace_company",
+    "description_short": "A subsidiary of the US-based company founded by former NASA astronaut Dr. Franklin Chang Díaz, focusing on the development of advanced plasma rocket propulsion technology (VASIMR).",
+    "official_website": "https://www.adastrarocket.com/aarc-cr.html",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CRI_commercial_avionyx": {
+    "country_iso3": "CRI",
+    "name": "Avionyx",
+    "stakeholder_type": "commercial",
+    "subtype": "major_domestic_aerospace_company",
+    "description_short": "A company specializing in full life-cycle software and hardware engineering services for avionics systems, serving the international aerospace industry from Costa Rica for over 15 years.",
+    "official_website": "https://www.avionyx.com/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CRI_academic_universidaddecostaricaucr": {
+    "country_iso3": "CRI",
+    "name": "Universidad de Costa Rica (UCR)",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "The largest and oldest public university in Costa Rica, with engineering departments and student groups actively involved in aerospace projects, including rocketry and satellite development.",
+    "official_website": "https://www.ucr.ac.cr/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CRI_academic_institutotecnolgicodecostaricatec": {
+    "country_iso3": "CRI",
+    "name": "Instituto Tecnológico de Costa Rica (TEC)",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "A leading public university focused on technology and engineering. Its Space Systems Laboratory (SETEC-Lab) has been involved in the development of Costa Rica's first satellite, Irazú.",
+    "official_website": "https://www.tec.ac.cr/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CRI_scientific_ngo_costaricaaerospaceclustercrac": {
+    "country_iso3": "CRI",
+    "name": "Costa Rica Aerospace Cluster (CRAC)",
+    "stakeholder_type": "scientific_ngo",
+    "subtype": "industry_association",
+    "description_short": "An association of over 25 companies in the electronics, metalworking, and specialized services sectors, aimed at positioning Costa Rica as a provider for the international aerospace industry.",
+    "official_website": "https://costaricaaerospace.com/",
+    "priority_score": 80,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

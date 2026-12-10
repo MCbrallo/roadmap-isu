@@ -1,0 +1,93 @@
+{
+  "SRB_government_ministryofsciencetechnologicaldevelopmentandinnovation": {
+    "country_iso3": "SRB",
+    "name": "Ministry of Science, Technological Development and Innovation",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The primary government body in Serbia responsible for funding and overseeing scientific and technological development, including space-related projects like the nation's first satellite, 'Mosaic'.",
+    "official_website": "https://www.nitra.gov.rs/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SRB_scientific_astronomicalobservatorybelgrade": {
+    "country_iso3": "SRB",
+    "name": "Astronomical Observatory Belgrade",
+    "stakeholder_type": "scientific",
+    "subtype": "research_institute",
+    "description_short": "A major scientific institute in Serbia leading the development of the country's first satellite project, MOSAIC, in collaboration with international partners.",
+    "official_website": "http://www.aob.rs/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SRB_company_taranaerospace": {
+    "country_iso3": "SRB",
+    "name": "TARAN Aerospace",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "An aerospace company involved in the design and manufacturing of space hardware, including the development of Serbia's first commercial CubeSat and a corresponding deployer.",
+    "official_website": "https://www.taranaerospace.com/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "SRB_company_prdcpinkresearchdevelopmentcenter": {
+    "country_iso3": "SRB",
+    "name": "PR-DC - Pink Research & Development Center",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A privately-held, military-licensed aerospace company with in-house research, development, and production of unmanned aerial vehicles and related systems.",
+    "official_website": "https://pr-dc.com/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "SRB_university_universityofbelgradefacultyofmechanicalengineering": {
+    "country_iso3": "SRB",
+    "name": "University of Belgrade, Faculty of Mechanical Engineering",
+    "stakeholder_type": "university",
+    "subtype": "research_program",
+    "description_short": "A key academic institution with a dedicated Department of Aerospace Engineering, involved in various aerospace research and industrial projects.",
+    "official_website": "https://www.mas.bg.ac.rs/fakultet/organizacija/katedre/kvt",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SRB_university_universityofnisfacultyofelectronicengineering": {
+    "country_iso3": "SRB",
+    "name": "University of Nis, Faculty of Electronic Engineering",
+    "stakeholder_type": "university",
+    "subtype": "research_program",
+    "description_short": "An academic institution involved in the development of Serbia's satellite projects, contributing with its expertise in electronics and related fields.",
+    "official_website": "https://www.elfak.ni.ac.rs/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "SRB_ngo_serbianofficeforspacesciencesresearchanddevelopmentserbspace": {
+    "country_iso3": "SRB",
+    "name": "Serbian Office for Space Sciences, Research and Development (SERBSPACE)",
+    "stakeholder_type": "ngo",
+    "subtype": "advocacy_group",
+    "description_short": "A non-governmental organization established to promote the development of the space sector in Serbia through collaboration between academia, industry, and society.",
+    "official_website": "https://www.serbspace.rs/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

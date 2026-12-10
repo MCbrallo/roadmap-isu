@@ -1,0 +1,80 @@
+{
+  "THA_government_geoinformaticsandspacetechnologydevelopmentagency": {
+    "country_iso3": "THA",
+    "name": "Geo-Informatics and Space Technology Development Agency",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Thailand's national space agency, responsible for remote sensing, satellite technology development, and operating the country's earth observation satellites.",
+    "official_website": "https://www.gistda.or.th/home.php?lang=EN",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "THA_company_muspaceandadvancedtechnologycorp": {
+    "country_iso3": "THA",
+    "name": "mu Space and Advanced Technology Corp",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A private aerospace manufacturer and satellite service provider, developing satellite platforms, space technology, and planning to offer satellite-based internet services.",
+    "official_website": "https://www.muspacecorp.com/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "THA_company_thaiaerospaceindustries": {
+    "country_iso3": "THA",
+    "name": "Thai Aerospace Industries",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "An aerospace and aviation services company providing maintenance, repair, and overhaul (MRO) for military and commercial aircraft, as well as engaging in research and development of defense and security products.",
+    "official_website": "https://www.thaiaerospace.com/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "THA_university_chulalongkornuniversitydepartmentofaerospaceengineering": {
+    "country_iso3": "THA",
+    "name": "Chulalongkorn University - Department of Aerospace Engineering",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading Thai university with an international Aerospace Engineering program, established in collaboration with the Royal Thai Air Force, focusing on aircraft design, maintenance, and repair.",
+    "official_website": "http://aero.ise.eng.chula.ac.th/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "THA_university_kingmongkutsinstituteoftechnologyladkrabanginternationalacademyofaviationindustry": {
+    "country_iso3": "THA",
+    "name": "King Mongkut's Institute of Technology Ladkrabang - International Academy of Aviation Industry",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "Offers Bachelor of Engineering programs in Aeronautical Engineering and Aerospace Engineering, with a focus on preparing students for the international aviation and space industry.",
+    "official_website": "https://iaai.kmitl.ac.th/",
+    "priority_score": 75,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "THA_government_nationalastronomicalresearchinstituteofthailand": {
+    "country_iso3": "THA",
+    "name": "National Astronomical Research Institute of Thailand",
+    "stakeholder_type": "government",
+    "subtype": "research_and_education",
+    "description_short": "A public organization under the Ministry of Higher Education, Science, Research and Innovation, conducting research in astronomy and astrophysics, and promoting public astronomical education.",
+    "official_website": "https://www.narit.or.th/en/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

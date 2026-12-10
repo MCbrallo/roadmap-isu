@@ -1,0 +1,93 @@
+{
+  "SAU_government_saudispaceagency": {
+    "country_iso3": "SAU",
+    "name": "Saudi Space Agency",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The primary government body responsible for the planning, development, and oversight of the national space sector, including space science, exploration, and satellite technologies.",
+    "official_website": "https://ssa.gov.sa/en/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SAU_company_saudiarabianmilitaryindustriessami": {
+    "country_iso3": "SAU",
+    "name": "Saudi Arabian Military Industries (SAMI)",
+    "stakeholder_type": "company",
+    "subtype": "aerospace_and_defense",
+    "description_short": "A state-owned defense company with a growing focus on aerospace and space, involved in the localization of military manufacturing, including aircraft systems, and space-related technologies.",
+    "official_website": "https://www.sami.com.sa/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SAU_company_neospacegroupnsg": {
+    "country_iso3": "SAU",
+    "name": "Neo Space Group (NSG)",
+    "stakeholder_type": "company",
+    "subtype": "satellite_and_space_services",
+    "description_short": "A national company owned by the Public Investment Fund (PIF) focused on developing and enhancing commercial operations in the space and satellite services sector, both locally and globally.",
+    "official_website": "https://www.neospacegroup.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "SAU_company_nationalcompanyformechanicalsystemsncms": {
+    "country_iso3": "SAU",
+    "name": "National Company for Mechanical Systems (NCMS)",
+    "stakeholder_type": "company",
+    "subtype": "aerospace_manufacturing",
+    "description_short": "A company focused on the design, development, and production of mechanical and electromechanical systems, with capabilities in aerospace and defense manufacturing.",
+    "official_website": "http://www.ncms.sa/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "SAU_university_kingfahduniversityofpetroleumandmineralskfupm": {
+    "country_iso3": "SAU",
+    "name": "King Fahd University of Petroleum and Minerals (KFUPM)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading technical university with a dedicated Aerospace Engineering department and the Interdisciplinary Research Center for Aviation and Space Exploration, offering undergraduate and graduate programs.",
+    "official_website": "https://ae.kfupm.edu.sa/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SAU_university_kingabdulazizuniversitykau": {
+    "country_iso3": "SAU",
+    "name": "King Abdulaziz University (KAU)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A major public university with a well-established Department of Aerospace Engineering, offering a range of academic programs and research in the field.",
+    "official_website": "https://aero.kau.edu.sa/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SAU_university_kingsauduniversityksu": {
+    "country_iso3": "SAU",
+    "name": "King Saud University (KSU)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A prominent public university with an Aerospace Engineering program within its College of Engineering, contributing to research and education in the aerospace sector.",
+    "official_website": "https://engineering.ksu.edu.sa/en/Mechanical_Engineering",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

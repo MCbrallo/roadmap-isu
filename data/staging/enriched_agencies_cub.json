@@ -1,0 +1,53 @@
+{
+  "CUB_government_departmentforouterspaceactivities": {
+    "country_iso3": "CUB",
+    "name": "Department for Outer Space Activities",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency_equivalent",
+    "description_short": "An institutional body established to oversee and coordinate Cuba's activities related to outer space, as mentioned in the country's submissions to the United Nations.",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "CUB_government_ministryofcommunications": {
+    "country_iso3": "CUB",
+    "name": "Ministry of Communications",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The government ministry likely overseeing the \"Department for Outer Space Activities\", given the involvement of its Deputy Minister in international space-related forums.",
+    "official_website": "https://www.mincom.gob.cu/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "CUB_government_oficinanacionaldehidrografaygeodesiaonhg": {
+    "country_iso3": "CUB",
+    "name": "Oficina Nacional de Hidrografía y Geodesia (ONHG)",
+    "stakeholder_type": "government",
+    "subtype": "downstream_applications",
+    "description_short": "The National Office of Hydrography and Geodesy, part of Grupo Empresarial GEOCUBA, is involved in the downstream application of space technologies, particularly in geodesy, hydrography, and geospatial data management.",
+    "official_website": "https://www.geocuba.cu/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CUB_university_technologicaluniversityofhavanajosantonioecheverracujae": {
+    "country_iso3": "CUB",
+    "name": "Technological University of Havana \"José Antonio Echeverría\" (CUJAE)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading technical university in Cuba with a Faculty of Telecommunications and Electronics engaged in research and education in fields relevant to space technology, such as radiocommunications, telematic networks, and radar systems.",
+    "official_website": "https://cujae.edu.cu/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

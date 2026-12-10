@@ -1,0 +1,93 @@
+{
+  "AUT_government_aeronauticsandspaceagencyalr": {
+    "country_iso3": "AUT",
+    "name": "Aeronautics and Space Agency (ALR)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The central organization for coordinating Austrian space activities, representing Austria in international bodies like the ESA. It is part of the Austrian Research Promotion Agency (FFG).",
+    "official_website": "https://www.ffg.at/en/space",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "AUT_company_beyondgravityaustria": {
+    "country_iso3": "AUT",
+    "name": "Beyond Gravity Austria",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A leading supplier of satellite technology, including navigation solutions, electric propulsion mechanisms, and thermal insulation for satellites and launch vehicles.",
+    "official_website": "https://www.beyondgravity.com/en/austria",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "AUT_company_enpulsion": {
+    "country_iso3": "AUT",
+    "name": "Enpulsion",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A global market leader in electric propulsion systems for microsatellites and nanosatellites, with a significant number of their propulsion systems already in orbit.",
+    "official_website": "https://www.enpulsion.com/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "AUT_company_gatespace": {
+    "country_iso3": "AUT",
+    "name": "GATE Space",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A spin-off of the TU Wien developing high-precision chemical propulsion technology for satellites.",
+    "official_website": "https://gate.space",
+    "priority_score": 75,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "AUT_university_grazuniversityoftechnologytugraz": {
+    "country_iso3": "AUT",
+    "name": "Graz University of Technology (TU Graz)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading technical university in Austria with a significant focus on space sciences and engineering, offering specialized master's programs in 'Space Sciences and Earth from Space' and 'SpaceTech'.",
+    "official_website": "https://www.tugraz.at/home/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "AUT_university_universityofvienna": {
+    "country_iso3": "AUT",
+    "name": "University of Vienna",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "Offers astronomy and astrophysics programs and is home to the Vienna International School of Earth and Space Sciences (VISESS), conducting interdisciplinary research.",
+    "official_website": "https://www.univie.ac.at/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "AUT_government_spaceresearchinstituteiwf": {
+    "country_iso3": "AUT",
+    "name": "Space Research Institute (IWF)",
+    "stakeholder_type": "government",
+    "subtype": "research_institute",
+    "description_short": "A major institute of the Austrian Academy of Sciences (OeAW) focused on space plasma physics and planetary science. It develops and builds space-qualified instruments for international missions.",
+    "official_website": "https://www.oeaw.ac.at/iwf/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

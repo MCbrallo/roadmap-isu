@@ -1,0 +1,93 @@
+{
+  "MAR_government_centreroyaldetldtectionspatialecrts": {
+    "country_iso3": "MAR",
+    "name": "Centre Royal de Télédétection Spatiale (CRTS)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The Royal Center for Remote Sensing is Morocco's national space agency, responsible for the country's space program, remote sensing applications, and satellite data management.",
+    "official_website": "http://www.crts.gov.ma",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MAR_government_royalmoroccanarmedforcesfar": {
+    "country_iso3": "MAR",
+    "name": "Royal Moroccan Armed Forces (FAR)",
+    "stakeholder_type": "government",
+    "subtype": "military_space_branch",
+    "description_short": "The Royal Moroccan Armed Forces are actively involved in space-related defense and intelligence activities, including the use of reconnaissance satellites and participation in international space and electronic warfare training exercises.",
+    "official_website": "https://www.far.ma",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MAR_commercial_casablancaaronautique": {
+    "country_iso3": "MAR",
+    "name": "Casablanca Aéronautique",
+    "stakeholder_type": "commercial",
+    "subtype": "aerospace_manufacturing",
+    "description_short": "A major aerospace manufacturer in Morocco, specializing in the production of machined parts and aerostructures for global aviation companies like Boeing. It is a subsidiary of the French group Figeac Aéro.",
+    "official_website": "https://www.figeac-aero.com/en/implantations/casablanca-aeronautique/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MAR_commercial_deltaaerospace": {
+    "country_iso3": "MAR",
+    "name": "Delta Aerospace",
+    "stakeholder_type": "commercial",
+    "subtype": "aerospace_services",
+    "description_short": "A Moroccan-based company providing aircraft maintenance, repair, and overhaul (MRO) services for civilian and military aircraft in the region.",
+    "official_website": "https://deltaaerospace.ma/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 65,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "MAR_academic_mohammedvuniversityinrabat": {
+    "country_iso3": "MAR",
+    "name": "Mohammed V University in Rabat",
+    "stakeholder_type": "academic",
+    "subtype": "university_aerospace_program",
+    "description_short": "A leading Moroccan university with active involvement in space technology, including the development and launch of nanosatellites for Earth observation and telecommunications research in collaboration with national and international partners.",
+    "official_website": "https://www.um5.ac.ma/fr",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MAR_academic_internationaluniversityofrabatuirschoolofaerospaceengineering": {
+    "country_iso3": "MAR",
+    "name": "International University of Rabat (UIR) - School of Aerospace Engineering",
+    "stakeholder_type": "academic",
+    "subtype": "university_aerospace_program",
+    "description_short": "Offers specialized training in aeronautics and space, and has established a Center of Excellence in partnership with Israel Aerospace Industries (IAI) for research and innovation in aeronautics and artificial intelligence.",
+    "official_website": "https://www.uir.ac.ma/en/pole/ecole-superieure-d-ingenierie-de-l-energie-de-l-aerospace-et-de-l-automobile-1",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MAR_non_governmental_moroccaninitiativeforspaceindustrymisi": {
+    "country_iso3": "MAR",
+    "name": "Moroccan Initiative for Space Industry (MISI)",
+    "stakeholder_type": "non_governmental",
+    "subtype": "scientific_ngo",
+    "description_short": "A non-governmental organization focused on fostering Morocco's space industry through education, innovation, and international collaboration, including organizing space camps and conferences.",
+    "official_website": "https://misi.ma/",
+    "priority_score": 70,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

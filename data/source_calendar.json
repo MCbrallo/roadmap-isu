@@ -1,0 +1,86 @@
+{
+ "_note": "Release calendar for every upstream source: when it publishes, which dataset fields it feeds, and the exact command to re-pull it. Drives scripts/refresh_plan.py. last_wave = the vintage currently ingested. Update last_wave after each refresh.",
+ "as_of": "2026-06-01",
+ "sources": [
+  {
+   "key": "worldbank",
+   "label": "World Bank Open Data (WDI)",
+   "cadence": "annual",
+   "release_month": 9,
+   "fields": ["population.total", "population.urbanization_pct", "internet.users_pct", "gdp_per_capita", "demographics.literacy_pct"],
+   "command": "python scripts/patch_worldbank.py",
+   "last_wave": 2024,
+   "notes": "Rolling WDI updates with a major refresh around September. Literacy for high-income entities comes from CIA World Factbook via IndexMundi (scripts/source_literacy.py + apply_literacy.py) and changes rarely."
+  },
+  {
+   "key": "rsf",
+   "label": "RSF World Press Freedom Index",
+   "cadence": "annual",
+   "release_month": 5,
+   "fields": ["communication_environment.press_freedom"],
+   "command": "python scripts/patch_rsf.py",
+   "last_wave": 2026,
+   "notes": "Published early May each year (score + tier + rank for ~180 countries)."
+  },
+  {
+   "key": "reuters_dnr",
+   "label": "Reuters Institute Digital News Report",
+   "cadence": "annual",
+   "release_month": 6,
+   "fields": ["trust.media_trust"],
+   "command": "python scripts/patch_media.py",
+   "last_wave": 2025,
+   "notes": "Published mid-June, ~47 markets (trust-in-news %). Primary media-trust source."
+  },
+  {
+   "key": "edelman",
+   "label": "Edelman Trust Barometer",
+   "cadence": "annual",
+   "release_month": 1,
+   "fields": ["trust.institutional_trust", "trust.media_trust"],
+   "command": "Workflow trust-fill (Edelman markets) -> apply_trust_fill.py -> verify",
+   "last_wave": 2025,
+   "notes": "Published mid-January at Davos, ~28 markets (government + media trust index)."
+  },
+  {
+   "key": "owid_wellcome_gallup",
+   "label": "Wellcome Global Monitor / Gallup World Poll (via OWID)",
+   "cadence": "4y",
+   "release_month": null,
+   "fields": ["trust.science_trust", "trust.institutional_trust"],
+   "command": "python scripts/patch_owid_trust.py",
+   "last_wave": 2020,
+   "notes": "Wellcome is irregular (waves 2018, 2020; next TBD). Gallup World Poll is rolling annual. OWID grapher currently exposes 2020 only; re-fetch the CSV when a new wave appears."
+  },
+  {
+   "key": "regional_barometers",
+   "label": "Afro / Latino / Arab / Asian Barometer + LAPOP",
+   "cadence": "4y",
+   "release_month": null,
+   "fields": ["trust.institutional_trust", "trust.media_trust", "trust.science_trust"],
+   "command": "Workflow trust-fill -> apply_trust_fill.py -> Workflow trust-fill-verify -> apply_trust_verify.py",
+   "last_wave": 2024,
+   "notes": "Rolling rounds per region (~1-2y per barometer). Re-run the trust-fill and verification scripts when a new round lands for a covered region."
+  },
+  {
+   "key": "freedom_house",
+   "label": "Freedom House - Freedom in the World",
+   "cadence": "annual",
+   "release_month": 2,
+   "fields": ["communication_environment.press_freedom_proxy"],
+   "command": "update FH_URL year in scripts/apply_fh_press_proxy.py, then python scripts/apply_fh_press_proxy.py",
+   "last_wave": 2024,
+   "notes": "Published Feb/Mar. Labelled proxy for the small states RSF does not rank (category D, 0-16). Point FH_URL at the newest Aggregate Category Scores xlsx and bump the edition."
+  },
+  {
+   "key": "un_legal",
+   "label": "NASA Artemis Accords / MTCR / HCoC / UNOOSA treaty lists",
+   "cadence": "quarterly",
+   "release_month": null,
+   "fields": ["legal_framework.artemis_accords", "legal_framework.mtcr", "legal_framework.hcoc", "legal_framework.un_treaties.moon_1979"],
+   "command": "python scripts/patch_legal.py && python scripts/patch_hcoc.py",
+   "last_wave": 2026,
+   "notes": "Membership lists change occasionally (new Artemis signatories, MTCR/HCoC subscribers). Check quarterly against the primary lists."
+  }
+ ]
+}

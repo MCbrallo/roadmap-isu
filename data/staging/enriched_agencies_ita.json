@@ -1,0 +1,92 @@
+{
+  "ITA_government_agenziaspazialeitalianaasi": {
+    "country_iso3": "ITA",
+    "name": "Agenzia Spaziale Italiana (ASI)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The Italian Space Agency is a government agency established in 1988 to fund, regulate, and coordinate space exploration and research activities in Italy.",
+    "official_website": "https://www.asi.it/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ITA_industry_leonardospa": {
+    "country_iso3": "ITA",
+    "name": "Leonardo S.p.A.",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "A multinational company specializing in aerospace, defence, and security, with significant involvement in the space sector through its joint ventures, Telespazio and Thales Alenia Space.",
+    "official_website": "https://www.leonardo.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ITA_industry_thalesaleniaspace": {
+    "country_iso3": "ITA",
+    "name": "Thales Alenia Space",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "A Franco-Italian joint venture between Thales (67%) and Leonardo (33%), a leading manufacturer of satellite systems and orbital infrastructures.",
+    "official_website": "https://www.thalesaleniaspace.com/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ITA_industry_aviospa": {
+    "country_iso3": "ITA",
+    "name": "Avio S.p.A.",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "An Italian company operating in the aerospace sector, prime contractor for the Vega launcher and a key player in solid-propellant motors for space and tactical propulsion.",
+    "official_website": "https://www.avio.com/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ITA_academia_politecnicodimilano": {
+    "country_iso3": "ITA",
+    "name": "Politecnico di Milano",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A leading Italian university with a prominent Department of Aerospace Science and Technology (DAER), offering comprehensive undergraduate and graduate programs in aerospace engineering.",
+    "official_website": "https://www.polimi.it/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ITA_academia_sapienzauniversitdiroma": {
+    "country_iso3": "ITA",
+    "name": "Sapienza Università di Roma",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A major university in Rome with a highly-regarded School of Aerospace Engineering, offering specialized degrees in Aerospace and Astronautical Engineering.",
+    "official_website": "https://www.uniroma1.it/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ITA_government_comandodelleoperazionispazialicos": {
+    "country_iso3": "ITA",
+    "name": "Comando delle Operazioni Spaziali (COS)",
+    "stakeholder_type": "government",
+    "subtype": "military_space_branch",
+    "description_short": "The joint space command of the Italian Armed Forces, responsible for operating military satellites and collaborating with the Italian Space Agency on space operations.",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 60,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

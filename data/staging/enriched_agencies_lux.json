@@ -1,0 +1,93 @@
+{
+  "LUX_government_luxembourgspaceagencylsa": {
+    "country_iso3": "LUX",
+    "name": "Luxembourg Space Agency (LSA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The central agency for the development of the Luxembourg space sector, focusing on creating a strong business environment for space companies.",
+    "official_website": "https://space-agency.public.lu/en.html",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "LUX_company_sessa": {
+    "country_iso3": "LUX",
+    "name": "SES S.A.",
+    "stakeholder_type": "company",
+    "subtype": "major_aerospace_company",
+    "description_short": "A world-leading satellite operator providing video and data connectivity services globally, with a large fleet of satellites in multiple orbits.",
+    "official_website": "https://www.ses.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "LUX_company_gradelsa": {
+    "country_iso3": "LUX",
+    "name": "Gradel S.A.",
+    "stakeholder_type": "company",
+    "subtype": "major_aerospace_company",
+    "description_short": "An industrial engineering company with activities in the aerospace and defense sectors, specializing in advanced solutions and equipment.",
+    "official_website": "https://www.gradel.lu/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "LUX_company_eurocompositessa": {
+    "country_iso3": "LUX",
+    "name": "Euro-Composites S.A.",
+    "stakeholder_type": "company",
+    "subtype": "major_aerospace_company",
+    "description_short": "A leading manufacturer of composite materials, including honeycomb structures and sandwich panels, for the aviation and space industries.",
+    "official_website": "https://www.euro-composites.com/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "LUX_university_universityofluxembourg": {
+    "country_iso3": "LUX",
+    "name": "University of Luxembourg",
+    "stakeholder_type": "university",
+    "subtype": "aerospace_program",
+    "description_short": "Offers specialized master's programs in 'Space Technologies and Business' and 'Space, Communication and Media Law', developed in partnership with the Luxembourg Space Agency.",
+    "official_website": "https://www.uni.lu/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "LUX_government_directorateofdefence": {
+    "country_iso3": "LUX",
+    "name": "Directorate of Defence",
+    "stakeholder_type": "government",
+    "subtype": "space_military_branch",
+    "description_short": "Manages Luxembourg's defense space strategy, including satellite communications capabilities in partnership with private companies like SES for dual-use applications.",
+    "official_website": "https://defense.gouvernement.lu/en.html",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "LUX_ngo_europeanspaceresourcesinnovationcentreesric": {
+    "country_iso3": "LUX",
+    "name": "European Space Resources Innovation Centre (ESRIC)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "A research and innovation center focused on the utilization of space resources, established as a partnership between LSA, LIST, and ESA.",
+    "official_website": "https://www.esric.lu/",
+    "priority_score": 88,
+    "relevance_score": 88,
+    "public_visibility_score": 78,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

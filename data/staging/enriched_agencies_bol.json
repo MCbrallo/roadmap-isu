@@ -1,0 +1,67 @@
+{
+  "BOL_government_agenciabolivianaespacialabe": {
+    "country_iso3": "BOL",
+    "name": "Agencia Boliviana Espacial (ABE)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The national space agency of Bolivia, responsible for managing the Túpac Katari 1 satellite and promoting the country's space activities.",
+    "official_website": "https://www.abe.bo/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BOL_academia_universidadmayordesanandrsumsa": {
+    "country_iso3": "BOL",
+    "name": "Universidad Mayor de San Andrés (UMSA)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "Bolivia's main public university, offering a degree in Aeronautics through its Faculty of Technology.",
+    "official_website": "http://www.umsa.bo/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "BOL_academia_universidadprivadabolivianaupb": {
+    "country_iso3": "BOL",
+    "name": "Universidad Privada Boliviana (UPB)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A private university with a Center for Satellite Control and Monitoring (COMS) that participates in the global SatNOGS network and conducts space-related research.",
+    "official_website": "https://www.upb.edu/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "BOL_academia_escuelamilitardeingenieraemi": {
+    "country_iso3": "BOL",
+    "name": "Escuela Militar de Ingeniería (EMI)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A military engineering school that has a formal cooperation agreement with the Bolivian Space Agency (ABE) for education, training, and technology transfer in the space sector.",
+    "official_website": "https://www.emi.edu.bo/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "BOL_non-governmental_fundacineducativasanagustnfesa": {
+    "country_iso3": "BOL",
+    "name": "Fundación Educativa San Agustín (FESA)",
+    "stakeholder_type": "non-governmental",
+    "subtype": "scientific_ngo",
+    "description_short": "A non-profit foundation that manages the San Agustin Remote Observatory, promoting astronomy and space science education in Bolivia.",
+    "official_website": "https://fesa.org.bo/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 65,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "IND_government_indianspaceresearchorganisation": {
+    "country_iso3": "IND",
+    "name": "Indian Space Research Organisation",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The national space agency of India, responsible for the country's space program, including satellite launches, space exploration, and the development of related technologies.",
+    "official_website": "https://www.isro.gov.in",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "IND_industry_hindustanaeronauticslimited": {
+    "country_iso3": "IND",
+    "name": "Hindustan Aeronautics Limited",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "A state-owned aerospace and defense company, one of the largest in Asia. It is involved in the design, fabrication, and assembly of aircraft, jet engines, and their spare parts.",
+    "official_website": "https://hal-india.co.in",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "IND_industry_tataadvancedsystemslimited": {
+    "country_iso3": "IND",
+    "name": "Tata Advanced Systems Limited",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "A private aerospace manufacturer and a subsidiary of the Tata Group. It has partnerships with global aerospace companies for manufacturing and assembling aerospace and defense systems.",
+    "official_website": "https://www.tataadvancedsystems.com",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "IND_industry_skyrootaerospace": {
+    "country_iso3": "IND",
+    "name": "Skyroot Aerospace",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "A private Indian aerospace manufacturer and commercial launch service provider, notable for developing India's first privately built rocket.",
+    "official_website": "https://skyroot.in",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "IND_academia_indianinstituteofspacescienceandtechnology": {
+    "country_iso3": "IND",
+    "name": "Indian Institute of Space Science and Technology",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A government-aided institute and deemed university for the study and research of space science, located in Thiruvananthapuram. It offers undergraduate and graduate programs in space science and technology.",
+    "official_website": "https://www.iist.ac.in",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "IND_academia_indianinstituteoftechnologybombay": {
+    "country_iso3": "IND",
+    "name": "Indian Institute of Technology Bombay",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A leading public technical and research university with a prominent Aerospace Engineering department offering undergraduate, postgraduate, and doctoral programs.",
+    "official_website": "https://www.iitb.ac.in/academic/aero",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "IND_government_defencespaceagency": {
+    "country_iso3": "IND",
+    "name": "Defence Space Agency",
+    "stakeholder_type": "government",
+    "subtype": "space_military_branch",
+    "description_short": "An integrated tri-services agency of the Indian Armed Forces responsible for operating space warfare and satellite intelligence assets.",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 60,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

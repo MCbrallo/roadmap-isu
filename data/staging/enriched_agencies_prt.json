@@ -1,0 +1,93 @@
+{
+  "PRT_government_portugalspaceagnciaespacialportuguesa": {
+    "country_iso3": "PRT",
+    "name": "Portugal Space (Agência Espacial Portuguesa)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The national space agency of Portugal, responsible for promoting and implementing the 'Portugal Space 2030' strategy, coordinating national space programs, and representing Portugal in international space organizations like the European Space Agency (ESA).",
+    "official_website": "https://ptspace.pt/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PRT_industry_ogmaindstriaaeronuticadeportugalsa": {
+    "country_iso3": "PRT",
+    "name": "OGMA - Indústria Aeronáutica de Portugal, S.A.",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_and_defense_company",
+    "description_short": "A major Portuguese aerospace company specializing in aircraft maintenance, repair, and overhaul (MRO) and the manufacturing of aerostructures for both commercial and defense aviation.",
+    "official_website": "https://www.ogma.pt",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PRT_industry_tekevergroup": {
+    "country_iso3": "PRT",
+    "name": "Tekever Group",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_and_defense_company",
+    "description_short": "A Portuguese technology company that develops and delivers innovative solutions for the aerospace, defense, and security markets, including unmanned aerial systems (UAS) and satellite communication technologies.",
+    "official_website": "https://www.tekever.com",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PRT_industry_neuraspace": {
+    "country_iso3": "PRT",
+    "name": "Neuraspace",
+    "stakeholder_type": "industry",
+    "subtype": "space_technology_company",
+    "description_short": "A Portuguese startup focused on space traffic management, utilizing AI and machine learning to provide collision avoidance solutions for satellite operators in response to the growing threat of space debris.",
+    "official_website": "https://www.neuraspace.com",
+    "priority_score": 80,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "PRT_academia_institutosuperiortcnicouniversityoflisbon": {
+    "country_iso3": "PRT",
+    "name": "Instituto Superior Técnico (University of Lisbon)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A leading engineering, science, and technology school in Portugal, part of the University of Lisbon, with a prominent Aerospace Engineering program and significant involvement in space-related research and development projects.",
+    "official_website": "https://tecnico.ulisboa.pt/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PRT_academia_universityofporto": {
+    "country_iso3": "PRT",
+    "name": "University of Porto",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A major Portuguese university with a Faculty of Engineering that offers programs and conducts research relevant to the aerospace sector, contributing to the education of skilled professionals for the industry.",
+    "official_website": "https://www.up.pt/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PRT_government_portugueseairforceforaareaportuguesa": {
+    "country_iso3": "PRT",
+    "name": "Portuguese Air Force (Força Aérea Portuguesa)",
+    "stakeholder_type": "government",
+    "subtype": "military_space_branch",
+    "description_short": "The air branch of the Portuguese Armed Forces, which is increasingly involved in the space domain, including the operation of its own Earth observation satellites for defense and security purposes.",
+    "official_website": "https://www.emfa.pt/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

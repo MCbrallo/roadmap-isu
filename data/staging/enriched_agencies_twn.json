@@ -1,0 +1,67 @@
+{
+  "TWN_government_taiwanspaceagencytasa": {
+    "country_iso3": "TWN",
+    "name": "Taiwan Space Agency (TASA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Taiwan's national civilian space agency, responsible for developing and implementing national space programs, conducting technological research, and promoting the space industry.",
+    "official_website": "https://www.tasa.org.tw/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "TWN_industry_aerospaceindustrialdevelopmentcorporationaidc": {
+    "country_iso3": "TWN",
+    "name": "Aerospace Industrial Development Corporation (AIDC)",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_company",
+    "description_short": "A major state-owned aerospace company in Taiwan that designs, manufactures, and maintains aircraft, engines, and related components for both military and commercial applications.",
+    "official_website": "http://www.aidc.com.tw",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "TWN_government_nationalchungshaninstituteofscienceandtechnologyncsist": {
+    "country_iso3": "TWN",
+    "name": "National Chung-Shan Institute of Science and Technology (NCSIST)",
+    "stakeholder_type": "government",
+    "subtype": "research_institute",
+    "description_short": "A primary research and development institution for defense technology in Taiwan, also involved in dual-use technologies including aviation and space systems.",
+    "official_website": "https://www.ncsist.org.tw",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "TWN_academia_nationalchengkunguniversitynckudepartmentofaeronauticsandastronautics": {
+    "country_iso3": "TWN",
+    "name": "National Cheng Kung University (NCKU) - Department of Aeronautics and Astronautics",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A leading university in Taiwan with a dedicated department for aeronautics and astronautics, actively involved in aerospace research and education.",
+    "official_website": "https://www.iaa.ncku.edu.tw/",
+    "priority_score": 80,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "TWN_academia_nationalcentraluniversityncudepartmentofspacescienceandengineering": {
+    "country_iso3": "TWN",
+    "name": "National Central University (NCU) - Department of Space Science and Engineering",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "The primary institution in Taiwan offering comprehensive programs and research in space science and engineering, with involvement in domestic and international space missions.",
+    "official_website": "https://www.ss.ncu.edu.tw/",
+    "priority_score": 80,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

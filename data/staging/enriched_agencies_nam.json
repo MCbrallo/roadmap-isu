@@ -1,0 +1,80 @@
+{
+  "NAM_government_ministryofhighereducationtechnologyandinnovationmheti": {
+    "country_iso3": "NAM",
+    "name": "Ministry of Higher Education, Technology and Innovation (MHETI)",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The primary government ministry responsible for setting national policy and direction for science, technology, and innovation, including space science. It oversees the national research agenda and the implementing bodies.",
+    "official_website": "https://www.mheti.gov.na/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NAM_government_nationalcommissiononresearchscienceandtechnologyncrst": {
+    "country_iso3": "NAM",
+    "name": "National Commission on Research, Science and Technology (NCRST)",
+    "stakeholder_type": "government",
+    "subtype": "agency",
+    "description_short": "Namibia's lead agency for coordinating and promoting research, science, technology, and innovation. It hosts the National Space Science Council, which serves as the technical and advisory body for space-related activities. [8, 20]",
+    "official_website": "https://www.ncrst.na/",
+    "priority_score": 90,
+    "relevance_score": 95,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NAM_company_qkonnamibia": {
+    "country_iso3": "NAM",
+    "name": "Q-KON Namibia",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A licensed satellite service provider spearheading the 'Namibia Spaceport' project, a hub for satellite communication networks providing ground infrastructure and services to global satellite operators. [2, 4, 6, 9, 10]",
+    "official_website": "https://qkon.com/namibia-space-port-project/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "NAM_university_namibiauniversityofscienceandtechnologynust": {
+    "country_iso3": "NAM",
+    "name": "Namibia University of Science and Technology (NUST)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading public university hosting the Namibia Institute of Space Technology (NIST). It is developing a nanosatellite ground station and a satellite mission design facility in collaboration with MHETI. [27, 30, 35]",
+    "official_website": "https://www.nust.na/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NAM_university_universityofnamibiaunam": {
+    "country_iso3": "NAM",
+    "name": "University of Namibia (UNAM)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "The largest public research university in the country, offering programs in aeronautics and astrophysics. It is also involved with the High Energy Stereoscopic System (H.E.S.S.) observatory. [7, 12]",
+    "official_website": "https://www.unam.edu.na/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NAM_ngo_namibiascientificsociety": {
+    "country_iso3": "NAM",
+    "name": "Namibia Scientific Society",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_society",
+    "description_short": "A long-standing non-profit organization that promotes science in Namibia. It has an active astronomy working group and engages in public outreach and scientific exchange. [5, 11, 19]",
+    "official_website": "https://www.namscience.com/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

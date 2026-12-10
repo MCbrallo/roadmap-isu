@@ -1,0 +1,92 @@
+{
+  "RUS_government_roscosmosstatecorporationforspaceactivities": {
+    "country_iso3": "RUS",
+    "name": "Roscosmos State Corporation for Space Activities",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The state corporation of the Russian Federation responsible for space flights, cosmonautics programs, and aerospace research.",
+    "official_website": "http://www.roscosmos.ru/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "RUS_industry_jscinformationsatellitesystemsreshetnev": {
+    "country_iso3": "RUS",
+    "name": "JSC Information Satellite Systems Reshetnev",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "A leading Russian satellite manufacturing company, responsible for the design and manufacturing of communications, TV broadcasting, navigation, and geodetic satellites.",
+    "official_website": "https://www.iss-reshetnev.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "RUS_industry_npolavochkin": {
+    "country_iso3": "RUS",
+    "name": "NPO Lavochkin",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "A major Russian aerospace company that develops and manufactures the Fregat upper stage and interplanetary probes.",
+    "official_website": "https://www.laspace.ru/en/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "RUS_industry_rscenergia": {
+    "country_iso3": "RUS",
+    "name": "RSC Energia",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "Russia's primary human spaceflight contractor and lead developer of the Soyuz and Progress spacecraft.",
+    "official_website": "https://www.energia.ru/en/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "RUS_academia_baumanmoscowstatetechnicaluniversity": {
+    "country_iso3": "RUS",
+    "name": "Bauman Moscow State Technical University",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "One of the oldest and largest Russian technical universities, offering degrees in various engineering fields, including aerospace.",
+    "official_website": "https://bmstu.ru/en",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "RUS_academia_moscowaviationinstitute": {
+    "country_iso3": "RUS",
+    "name": "Moscow Aviation Institute",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A leading Russian engineering university specializing in aerospace technology and research.",
+    "official_website": "https://en.mai.ru/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "RUS_government_russianspaceforces": {
+    "country_iso3": "RUS",
+    "name": "Russian Space Forces",
+    "stakeholder_type": "government",
+    "subtype": "military_space_branch",
+    "description_short": "The space force branch of the Russian Aerospace Forces, responsible for space warfare and military space operations.",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

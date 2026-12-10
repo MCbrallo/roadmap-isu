@@ -1,0 +1,54 @@
+{
+  "LIE_government_officeforcommunicationsamtfrkommunikation": {
+    "country_iso3": "LIE",
+    "name": "Office for Communications (Amt für Kommunikation)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_authority",
+    "description_short": "The supervisory and administrative authority responsible for the implementation and supervision of the Liechtenstein Space Act, making it the de facto national body for space activities.",
+    "official_website": "https://www.llv.li/inhalt/11873/amtsstellen/amt-fur-kommunikation",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "LIE_ngo_centerforspaceandaviationswitzerlandandliechtensteincsa": {
+    "country_iso3": "LIE",
+    "name": "Center for Space and Aviation Switzerland and Liechtenstein (CSA)",
+    "stakeholder_type": "ngo",
+    "subtype": "public_private_partnership",
+    "description_short": "A non-profit foundation and coalition of academic and industrial partners from Switzerland and Liechtenstein, aimed at advancing the 'New Space Economy' in the region.",
+    "official_website": "https://spacevalley.ch/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "LIE_company_listemanntechnologyag": {
+    "country_iso3": "LIE",
+    "name": "Listemann Technology AG",
+    "stakeholder_type": "company",
+    "subtype": "downstream_component_manufacturing",
+    "description_short": "A company with a facility in Liechtenstein specializing in thermal processing, including vacuum brazing and electron beam welding, for the aerospace industry, holding NADCAP certification.",
+    "official_website": "https://www.listemann.com/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "LIE_university_privateuniversityintheprincipalityofliechtensteinufl": {
+    "country_iso3": "LIE",
+    "name": "Private University in the Principality of Liechtenstein (UFL)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_legal",
+    "description_short": "A partner in the Center for Space and Aviation Switzerland and Liechtenstein (CSA), contributing expertise in fields such as space law and space-related medical research.",
+    "official_website": "https://www.ufl.li/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 65,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

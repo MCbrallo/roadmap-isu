@@ -1,0 +1,15 @@
+{
+  "GAB_government_agencegabonaisedetudesetdobservationsspatiales": {
+    "country_iso3": "GAB",
+    "name": "Agence Gabonaise d'Etudes et d'Observations Spatiales",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The Gabonese Agency for Space Studies and Observations (AGEOS) is the national space agency of Gabon, responsible for implementing the country's policy on Earth observation, satellite data acquisition and analysis, and related space applications for sustainable development.",
+    "official_website": "http://www.ageos.ga",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

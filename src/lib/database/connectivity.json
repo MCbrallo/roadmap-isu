@@ -1,0 +1,2021 @@
+{
+ "_meta": {
+  "source": "World Bank Open Data",
+  "license": "CC BY 4.0",
+  "url": "https://data.worldbank.org",
+  "citation": "World Bank Open Data, https://data.worldbank.org",
+  "indicators": {
+   "mobile_subs_per_100": "IT.CEL.SETS.P2",
+   "fixed_bb_per_100": "IT.NET.BBND.P2",
+   "internet_users_pct": "IT.NET.USER.ZS",
+   "electricity_access_pct": "EG.ELC.ACCS.ZS"
+  },
+  "date_range": "2017:2023",
+  "note": "Most recent available year per country in range. Measured values; absent where the World Bank has no observation (honest gap).",
+  "source_last_updated": "2026-04-08"
+ },
+ "AFG": {
+  "mobile_subs_per_100": 55.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 15.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 85.3,
+  "electricity_access_pct_year": 2023
+ },
+ "AGO": {
+  "mobile_subs_per_100": 70.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 37.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 51.1,
+  "electricity_access_pct_year": 2023
+ },
+ "ALB": {
+  "mobile_subs_per_100": 93,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 22.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 83.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "AND": {
+  "mobile_subs_per_100": 156.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 51.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 94.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "ARE": {
+  "mobile_subs_per_100": 199.4,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 37.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 100,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "ARG": {
+  "mobile_subs_per_100": 137.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 25.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 89.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "ARM": {
+  "mobile_subs_per_100": 134.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 18.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 80,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "ATG": {
+  "mobile_subs_per_100": 200.5,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 10.7,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 72.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "AUS": {
+  "mobile_subs_per_100": 112.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 36.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 96.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "AUT": {
+  "mobile_subs_per_100": 121.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 29.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 95.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "AZE": {
+  "mobile_subs_per_100": 107.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 20.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 89,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "BDI": {
+  "mobile_subs_per_100": 63.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 7.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 11.6,
+  "electricity_access_pct_year": 2023
+ },
+ "BEL": {
+  "mobile_subs_per_100": 103.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 43.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 94.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "BEN": {
+  "mobile_subs_per_100": 116,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 32.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 57,
+  "electricity_access_pct_year": 2023
+ },
+ "BFA": {
+  "mobile_subs_per_100": 116.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 25.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 21.7,
+  "electricity_access_pct_year": 2023
+ },
+ "BGD": {
+  "mobile_subs_per_100": 111.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 7.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 53.4,
+  "internet_users_pct_year": 2024,
+  "electricity_access_pct": 99.5,
+  "electricity_access_pct_year": 2023
+ },
+ "BGR": {
+  "mobile_subs_per_100": 117.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 37,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 80.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "BHR": {
+  "mobile_subs_per_100": 153.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 17.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 100,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "BHS": {
+  "mobile_subs_per_100": 100,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 23.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 92.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "BIH": {
+  "mobile_subs_per_100": 117.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 28.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 83.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "BLR": {
+  "mobile_subs_per_100": 129,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 35.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 91.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "BLZ": {
+  "mobile_subs_per_100": 67.2,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 9.8,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 80.0,
+  "internet_users_pct_year": 2024,
+  "electricity_access_pct": 99.6,
+  "electricity_access_pct_year": 2023
+ },
+ "BOL": {
+  "mobile_subs_per_100": 101.6,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 11.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 77.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 99.8,
+  "electricity_access_pct_year": 2023
+ },
+ "BRA": {
+  "mobile_subs_per_100": 101,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 22.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 84.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 99.8,
+  "electricity_access_pct_year": 2023
+ },
+ "BRB": {
+  "mobile_subs_per_100": 114.6,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 37.5,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 69.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "BRN": {
+  "mobile_subs_per_100": 118.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 20.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 99,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "BTN": {
+  "mobile_subs_per_100": 95.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 90,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "BWA": {
+  "mobile_subs_per_100": 179,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 6.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 57.9,
+  "internet_users_pct_year": 2022,
+  "electricity_access_pct": 76,
+  "electricity_access_pct_year": 2023
+ },
+ "CAF": {
+  "mobile_subs_per_100": 38.8,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 0,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 13.8,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 17.6,
+  "electricity_access_pct_year": 2023
+ },
+ "CAN": {
+  "mobile_subs_per_100": 94.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 42.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 94.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "CHE": {
+  "mobile_subs_per_100": 130.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 46.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 97.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "CHL": {
+  "mobile_subs_per_100": 135.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 23,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 94.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "CHN": {
+  "mobile_subs_per_100": 128.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 44.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 90.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "CIV": {
+  "mobile_subs_per_100": 172,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 40.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 72.4,
+  "electricity_access_pct_year": 2023
+ },
+ "CMR": {
+  "mobile_subs_per_100": 96.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 2.1,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 42.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 72,
+  "electricity_access_pct_year": 2023
+ },
+ "COD": {
+  "mobile_subs_per_100": 53.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 19,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 22.1,
+  "electricity_access_pct_year": 2023
+ },
+ "COG": {
+  "mobile_subs_per_100": 94.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 43.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 51.3,
+  "electricity_access_pct_year": 2023
+ },
+ "COL": {
+  "mobile_subs_per_100": 167,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 17,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 77.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 98.7,
+  "electricity_access_pct_year": 2023
+ },
+ "COM": {
+  "mobile_subs_per_100": 109.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 31.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 89.8,
+  "electricity_access_pct_year": 2023
+ },
+ "CPV": {
+  "mobile_subs_per_100": 113,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 7.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 74.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 98.6,
+  "electricity_access_pct_year": 2023
+ },
+ "CRI": {
+  "mobile_subs_per_100": 133.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 22.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 85.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "CUB": {
+  "mobile_subs_per_100": 69.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 69.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "CYP": {
+  "mobile_subs_per_100": 148.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 36.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 91.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "CZE": {
+  "mobile_subs_per_100": 126,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 37.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 86,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "DEU": {
+  "mobile_subs_per_100": 124.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 45.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 92.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "DJI": {
+  "mobile_subs_per_100": 48.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 64.8,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 65.2,
+  "electricity_access_pct_year": 2023
+ },
+ "DMA": {
+  "mobile_subs_per_100": 85.2,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 20.9,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 81.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "DNK": {
+  "mobile_subs_per_100": 126.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 44,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 98.8,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "DOM": {
+  "mobile_subs_per_100": 91.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 11.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 86.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 99.6,
+  "electricity_access_pct_year": 2023
+ },
+ "DZA": {
+  "mobile_subs_per_100": 111.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 12,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 76.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "ECU": {
+  "mobile_subs_per_100": 101,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 16.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 72.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 98.7,
+  "electricity_access_pct_year": 2023
+ },
+ "EGY": {
+  "mobile_subs_per_100": 92.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 10.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 74,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "ERI": {
+  "mobile_subs_per_100": 59.1,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 0.2,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 14.3,
+  "internet_users_pct_year": 2020,
+  "electricity_access_pct": 54.4,
+  "electricity_access_pct_year": 2023
+ },
+ "ESP": {
+  "mobile_subs_per_100": 127.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 37.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 95.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "EST": {
+  "mobile_subs_per_100": 150.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 35.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 93.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "ETH": {
+  "mobile_subs_per_100": 59.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 20.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 55.4,
+  "electricity_access_pct_year": 2023
+ },
+ "FIN": {
+  "mobile_subs_per_100": 127.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 35.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 93.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "FJI": {
+  "mobile_subs_per_100": 361,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 74.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 99.3,
+  "electricity_access_pct_year": 2023
+ },
+ "FRA": {
+  "mobile_subs_per_100": 116.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 48.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 86.8,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "FSM": {
+  "mobile_subs_per_100": 20,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 5.8,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 39.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 86.9,
+  "electricity_access_pct_year": 2023
+ },
+ "GAB": {
+  "mobile_subs_per_100": 122.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 68.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 94.1,
+  "electricity_access_pct_year": 2023
+ },
+ "GBR": {
+  "mobile_subs_per_100": 122.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 41.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 95.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "GEO": {
+  "mobile_subs_per_100": 155.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 29.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 81.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "GHA": {
+  "mobile_subs_per_100": 98.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 70.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 89.5,
+  "electricity_access_pct_year": 2023
+ },
+ "GIB": {
+  "mobile_subs_per_100": 97.6,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 61,
+  "fixed_bb_per_100_year": 2022,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "GIN": {
+  "mobile_subs_per_100": 97.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 32.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 51.1,
+  "electricity_access_pct_year": 2023
+ },
+ "GMB": {
+  "mobile_subs_per_100": 117.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 48.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 66.9,
+  "electricity_access_pct_year": 2023
+ },
+ "GNB": {
+  "mobile_subs_per_100": 128.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 28.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 40.5,
+  "electricity_access_pct_year": 2023
+ },
+ "GNQ": {
+  "mobile_subs_per_100": 49.5,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 0.1,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 63.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 66.9,
+  "electricity_access_pct_year": 2023
+ },
+ "GRC": {
+  "mobile_subs_per_100": 110.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 43.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 85,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "GRD": {
+  "mobile_subs_per_100": 95.8,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 29.8,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 69.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 94.4,
+  "electricity_access_pct_year": 2023
+ },
+ "GRL": {
+  "mobile_subs_per_100": 118.6,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 32,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 69.5,
+  "internet_users_pct_year": 2017,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "GTM": {
+  "mobile_subs_per_100": 113.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 5.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 56.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "GUY": {
+  "mobile_subs_per_100": 112.6,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 12.9,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 79.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 98.9,
+  "electricity_access_pct_year": 2023
+ },
+ "HKG": {
+  "mobile_subs_per_100": 319.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 39.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 96,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "HND": {
+  "mobile_subs_per_100": 74.4,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 4.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 58.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 95.6,
+  "electricity_access_pct_year": 2023
+ },
+ "HRV": {
+  "mobile_subs_per_100": 117.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 28.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 83.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "HTI": {
+  "mobile_subs_per_100": 65.2,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 0.3,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 48,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 51.3,
+  "electricity_access_pct_year": 2023
+ },
+ "HUN": {
+  "mobile_subs_per_100": 105.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 36.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 91.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "IDN": {
+  "mobile_subs_per_100": 125.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 4.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 69.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 99.4,
+  "electricity_access_pct_year": 2023
+ },
+ "IND": {
+  "mobile_subs_per_100": 80.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 2.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 64.9,
+  "internet_users_pct_year": 2024,
+  "electricity_access_pct": 99.5,
+  "electricity_access_pct_year": 2023
+ },
+ "IRL": {
+  "mobile_subs_per_100": 110.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 31.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 96.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "IRN": {
+  "mobile_subs_per_100": 166.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 12,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 83.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "IRQ": {
+  "mobile_subs_per_100": 101.4,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 17.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 81.8,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "ISL": {
+  "mobile_subs_per_100": 121.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 37.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 97.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "ISR": {
+  "mobile_subs_per_100": 153.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 29.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 87,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "ITA": {
+  "mobile_subs_per_100": 131.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 31.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 87,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "JAM": {
+  "mobile_subs_per_100": 115.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 15.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 89.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 97.7,
+  "electricity_access_pct_year": 2023
+ },
+ "JOR": {
+  "mobile_subs_per_100": 67.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 92.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "JPN": {
+  "mobile_subs_per_100": 178.4,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 38.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 85,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "KAZ": {
+  "mobile_subs_per_100": 127.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 14.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 92.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "KEN": {
+  "mobile_subs_per_100": 120.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 2.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 32.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 76.2,
+  "electricity_access_pct_year": 2023
+ },
+ "KGZ": {
+  "mobile_subs_per_100": 108.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 6.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 91,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "KHM": {
+  "mobile_subs_per_100": 120.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 3.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 68.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 95,
+  "electricity_access_pct_year": 2023
+ },
+ "KIR": {
+  "mobile_subs_per_100": 51.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 88,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 95.9,
+  "electricity_access_pct_year": 2023
+ },
+ "KNA": {
+  "mobile_subs_per_100": 118.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 46.7,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 76.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "KOR": {
+  "mobile_subs_per_100": 162.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 46.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 97.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "KWT": {
+  "mobile_subs_per_100": 167.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 99.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "LAO": {
+  "mobile_subs_per_100": 64.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 2.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 64.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 96.5,
+  "electricity_access_pct_year": 2023
+ },
+ "LBN": {
+  "mobile_subs_per_100": 74,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 7.3,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 81.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "LBR": {
+  "mobile_subs_per_100": 32.1,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 0.3,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 31.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 32.5,
+  "electricity_access_pct_year": 2023
+ },
+ "LBY": {
+  "mobile_subs_per_100": 193,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 4.5,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 82.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 73.2,
+  "electricity_access_pct_year": 2023
+ },
+ "LCA": {
+  "mobile_subs_per_100": 98.7,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 13.6,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 67.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "LIE": {
+  "mobile_subs_per_100": 127.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 49.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 98.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "LKA": {
+  "mobile_subs_per_100": 142.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 8.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 51.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "LSO": {
+  "mobile_subs_per_100": 69.4,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 49,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 57.3,
+  "electricity_access_pct_year": 2023
+ },
+ "LTU": {
+  "mobile_subs_per_100": 137.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 28,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 88.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "LUX": {
+  "mobile_subs_per_100": 144.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 38.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 99.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "LVA": {
+  "mobile_subs_per_100": 119.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 26,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 92.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MAC": {
+  "mobile_subs_per_100": 192.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 29.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 89.8,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MAR": {
+  "mobile_subs_per_100": 148.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 91,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MCO": {
+  "mobile_subs_per_100": 104.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 55.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 98.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MDA": {
+  "mobile_subs_per_100": 129.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 27.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 76.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MDG": {
+  "mobile_subs_per_100": 75.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 18.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 39.4,
+  "electricity_access_pct_year": 2023
+ },
+ "MDV": {
+  "mobile_subs_per_100": 141.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 18.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 84.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MEX": {
+  "mobile_subs_per_100": 111.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 20.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 81.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 99.7,
+  "electricity_access_pct_year": 2023
+ },
+ "MHL": {
+  "mobile_subs_per_100": 39.7,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 2.4,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 64.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MKD": {
+  "mobile_subs_per_100": 106.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 29.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 88.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MLI": {
+  "mobile_subs_per_100": 112.1,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 0.8,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 36,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 54.5,
+  "electricity_access_pct_year": 2023
+ },
+ "MLT": {
+  "mobile_subs_per_100": 140.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 44.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 92.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MMR": {
+  "mobile_subs_per_100": 121,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 2.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 45.4,
+  "internet_users_pct_year": 2020,
+  "electricity_access_pct": 76.8,
+  "electricity_access_pct_year": 2023
+ },
+ "MNE": {
+  "mobile_subs_per_100": 207.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 32,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 88.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MNG": {
+  "mobile_subs_per_100": 141.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 14.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 83.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MOZ": {
+  "mobile_subs_per_100": 47.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 19.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 36,
+  "electricity_access_pct_year": 2023
+ },
+ "MRT": {
+  "mobile_subs_per_100": 90.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 45,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 50.3,
+  "electricity_access_pct_year": 2023
+ },
+ "MUS": {
+  "mobile_subs_per_100": 165.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 26.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 73.3,
+  "internet_users_pct_year": 2024,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "MWI": {
+  "mobile_subs_per_100": 61.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 18,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 15.6,
+  "electricity_access_pct_year": 2023
+ },
+ "MYS": {
+  "mobile_subs_per_100": 142.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 13,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 97.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "NAM": {
+  "mobile_subs_per_100": 87.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 3.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 63.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 56.7,
+  "electricity_access_pct_year": 2023
+ },
+ "NCL": {
+  "mobile_subs_per_100": 91.7,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 19.4,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 82,
+  "internet_users_pct_year": 2017,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "NER": {
+  "mobile_subs_per_100": 65.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 13,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 20.1,
+  "electricity_access_pct_year": 2023
+ },
+ "NGA": {
+  "mobile_subs_per_100": 98.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 40.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 61.2,
+  "electricity_access_pct_year": 2023
+ },
+ "NIC": {
+  "mobile_subs_per_100": 105.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 5.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 60.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 88.3,
+  "electricity_access_pct_year": 2023
+ },
+ "NLD": {
+  "mobile_subs_per_100": 125.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 43.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 97,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "NOR": {
+  "mobile_subs_per_100": 109.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 45.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 99,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "NPL": {
+  "mobile_subs_per_100": 117.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 10.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 45.8,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 94,
+  "electricity_access_pct_year": 2023
+ },
+ "NRU": {
+  "mobile_subs_per_100": 87.2,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 10,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 83,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "NZL": {
+  "mobile_subs_per_100": 126.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 37.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 93.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "OMN": {
+  "mobile_subs_per_100": 122.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 10.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 95.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "PAK": {
+  "mobile_subs_per_100": 76.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 57.3,
+  "internet_users_pct_year": 2024,
+  "electricity_access_pct": 95.6,
+  "electricity_access_pct_year": 2023
+ },
+ "PAN": {
+  "mobile_subs_per_100": 156.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 18.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 68.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 97,
+  "electricity_access_pct_year": 2023
+ },
+ "PER": {
+  "mobile_subs_per_100": 122,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 10.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 79.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 96.2,
+  "electricity_access_pct_year": 2023
+ },
+ "PHL": {
+  "mobile_subs_per_100": 117.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 6.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 67.3,
+  "internet_users_pct_year": 2024,
+  "electricity_access_pct": 98,
+  "electricity_access_pct_year": 2023
+ },
+ "PLW": {
+  "mobile_subs_per_100": 135.4,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 7.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 82.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "PNG": {
+  "mobile_subs_per_100": 34.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 18.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 20.5,
+  "electricity_access_pct_year": 2023
+ },
+ "POL": {
+  "mobile_subs_per_100": 135.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 24.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 86.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "PRI": {
+  "mobile_subs_per_100": 124.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 23.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 87.3,
+  "internet_users_pct_year": 2022,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "PRK": {
+  "mobile_subs_per_100": 24.1,
+  "mobile_subs_per_100_year": 2022,
+  "electricity_access_pct": 57.5,
+  "electricity_access_pct_year": 2023
+ },
+ "PRT": {
+  "mobile_subs_per_100": 123,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 44.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 85.8,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "PRY": {
+  "mobile_subs_per_100": 126.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 12.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 78.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 99.8,
+  "electricity_access_pct_year": 2023
+ },
+ "PSE": {
+  "mobile_subs_per_100": 76.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 8.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 86.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "PYF": {
+  "mobile_subs_per_100": 118.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 35.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 72.7,
+  "internet_users_pct_year": 2017,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "QAT": {
+  "mobile_subs_per_100": 157.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 11.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 98.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "ROU": {
+  "mobile_subs_per_100": 123.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 34.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 89.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "RUS": {
+  "mobile_subs_per_100": 180.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 25.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 92.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "RWA": {
+  "mobile_subs_per_100": 91.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 28.8,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 63.9,
+  "electricity_access_pct_year": 2023
+ },
+ "SAU": {
+  "mobile_subs_per_100": 157.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 43.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 100,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "SDN": {
+  "mobile_subs_per_100": 70.2,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 0.1,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 18.6,
+  "internet_users_pct_year": 2017,
+  "electricity_access_pct": 66,
+  "electricity_access_pct_year": 2023
+ },
+ "SEN": {
+  "mobile_subs_per_100": 123.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 59.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 74.2,
+  "electricity_access_pct_year": 2023
+ },
+ "SGP": {
+  "mobile_subs_per_100": 173.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 27.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 94.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "SLB": {
+  "mobile_subs_per_100": 62.1,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 0.1,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 28.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 81.3,
+  "electricity_access_pct_year": 2023
+ },
+ "SLE": {
+  "mobile_subs_per_100": 107.9,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 0,
+  "fixed_bb_per_100_year": 2021,
+  "internet_users_pct": 23.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 35.5,
+  "electricity_access_pct_year": 2023
+ },
+ "SLV": {
+  "mobile_subs_per_100": 179.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 11.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 62.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 98.3,
+  "electricity_access_pct_year": 2023
+ },
+ "SMR": {
+  "mobile_subs_per_100": 120.3,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 35.8,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 97.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "SOM": {
+  "mobile_subs_per_100": 54,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 26.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 50.3,
+  "electricity_access_pct_year": 2023
+ },
+ "SRB": {
+  "mobile_subs_per_100": 128.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 31.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 85.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "SSD": {
+  "mobile_subs_per_100": 46.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 6.7,
+  "internet_users_pct_year": 2019,
+  "electricity_access_pct": 5.4,
+  "electricity_access_pct_year": 2023
+ },
+ "STP": {
+  "mobile_subs_per_100": 63.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 2.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 58.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 81.3,
+  "electricity_access_pct_year": 2023
+ },
+ "SUR": {
+  "mobile_subs_per_100": 157.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 17.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 87.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 99.6,
+  "electricity_access_pct_year": 2023
+ },
+ "SVK": {
+  "mobile_subs_per_100": 138.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 33.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 87.2,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "SVN": {
+  "mobile_subs_per_100": 129.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 31.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 90.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "SWE": {
+  "mobile_subs_per_100": 140.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 40.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 95.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "SWZ": {
+  "mobile_subs_per_100": 128.4,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 2.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 61.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 86.4,
+  "electricity_access_pct_year": 2023
+ },
+ "SYC": {
+  "mobile_subs_per_100": 129.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 30.8,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 86,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "SYR": {
+  "mobile_subs_per_100": 72.4,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 6.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 33.8,
+  "internet_users_pct_year": 2018,
+  "electricity_access_pct": 88.4,
+  "electricity_access_pct_year": 2023
+ },
+ "TCD": {
+  "mobile_subs_per_100": 70.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 12,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 12,
+  "electricity_access_pct_year": 2023
+ },
+ "TGO": {
+  "mobile_subs_per_100": 75.8,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1.2,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 37.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 59.2,
+  "electricity_access_pct_year": 2023
+ },
+ "THA": {
+  "mobile_subs_per_100": 168.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 14.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 89.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "TJK": {
+  "mobile_subs_per_100": 76.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 54.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "TKM": {
+  "mobile_subs_per_100": 88.2,
+  "mobile_subs_per_100_year": 2021,
+  "fixed_bb_per_100": 5.2,
+  "fixed_bb_per_100_year": 2022,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "TLS": {
+  "mobile_subs_per_100": 112.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 35,
+  "internet_users_pct_year": 2021,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "TON": {
+  "mobile_subs_per_100": 61.7,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 8.2,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 64.1,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "TTO": {
+  "mobile_subs_per_100": 134.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 26.9,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 82,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 98.7,
+  "electricity_access_pct_year": 2023
+ },
+ "TUN": {
+  "mobile_subs_per_100": 132.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 14.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 76.5,
+  "internet_users_pct_year": 2024,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "TUR": {
+  "mobile_subs_per_100": 105.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 22.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 86,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "TUV": {
+  "mobile_subs_per_100": 98.9,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 4.5,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 35.2,
+  "internet_users_pct_year": 2017,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "TZA": {
+  "mobile_subs_per_100": 105.4,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 28.4,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 48.3,
+  "electricity_access_pct_year": 2023
+ },
+ "UGA": {
+  "mobile_subs_per_100": 76.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 9.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 51.5,
+  "electricity_access_pct_year": 2023
+ },
+ "UKR": {
+  "mobile_subs_per_100": 133.4,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 21.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 81.6,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "URY": {
+  "mobile_subs_per_100": 141.7,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 32.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 90.9,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "USA": {
+  "mobile_subs_per_100": 112.4,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 38.1,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 93.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "UZB": {
+  "mobile_subs_per_100": 106.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 30.3,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 89,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "VCT": {
+  "mobile_subs_per_100": 101.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 30.5,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 75.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "VEN": {
+  "mobile_subs_per_100": 70.2,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 10.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 76.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "VNM": {
+  "mobile_subs_per_100": 131,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 22.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 84.2,
+  "internet_users_pct_year": 2024,
+  "electricity_access_pct": 99.8,
+  "electricity_access_pct_year": 2023
+ },
+ "VUT": {
+  "mobile_subs_per_100": 89.3,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1.2,
+  "fixed_bb_per_100_year": 2023,
+  "electricity_access_pct": 61.6,
+  "electricity_access_pct_year": 2023
+ },
+ "WSM": {
+  "mobile_subs_per_100": 62.4,
+  "mobile_subs_per_100_year": 2022,
+  "fixed_bb_per_100": 0.9,
+  "fixed_bb_per_100_year": 2022,
+  "electricity_access_pct": 100,
+  "electricity_access_pct_year": 2023
+ },
+ "XKX": {
+  "mobile_subs_per_100": 34.5,
+  "mobile_subs_per_100_year": 2022,
+  "internet_users_pct": 89.4,
+  "internet_users_pct_year": 2018
+ },
+ "YEM": {
+  "mobile_subs_per_100": 50.9,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1.3,
+  "fixed_bb_per_100_year": 2022,
+  "internet_users_pct": 17.5,
+  "internet_users_pct_year": 2019,
+  "electricity_access_pct": 83.6,
+  "electricity_access_pct_year": 2023
+ },
+ "ZAF": {
+  "mobile_subs_per_100": 171.5,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 3.4,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 78.3,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 87.7,
+  "electricity_access_pct_year": 2023
+ },
+ "ZMB": {
+  "mobile_subs_per_100": 102.1,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 0.7,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 16.5,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 51.1,
+  "electricity_access_pct_year": 2023
+ },
+ "ZWE": {
+  "mobile_subs_per_100": 91.6,
+  "mobile_subs_per_100_year": 2023,
+  "fixed_bb_per_100": 1.6,
+  "fixed_bb_per_100_year": 2023,
+  "internet_users_pct": 38.7,
+  "internet_users_pct_year": 2023,
+  "electricity_access_pct": 62,
+  "electricity_access_pct_year": 2023
+ }
+}

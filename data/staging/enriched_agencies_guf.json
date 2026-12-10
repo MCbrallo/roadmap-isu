@@ -1,0 +1,67 @@
+{
+  "GUF_government_centrespatialguyanaiscsgcentrenationaldtudesspatialescnes": {
+    "country_iso3": "GUF",
+    "name": "Centre Spatial Guyanais (CSG) - Centre National d'Études Spatiales (CNES)",
+    "stakeholder_type": "government",
+    "subtype": "space_agency",
+    "description_short": "The Guiana Space Centre (CSG) is the European Spaceport, operated by the French space agency CNES. It is a major launch site for Arianespace and the European Space Agency.",
+    "official_website": "https://centrespatialguyanais.cnes.fr/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "GUF_company_mtaerospaceguyanesas": {
+    "country_iso3": "GUF",
+    "name": "MT Aerospace Guyane SAS",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A subsidiary of MT Aerospace AG, providing infrastructure, maintenance, propulsion, and ground services at the Guiana Space Centre.",
+    "official_website": "https://www.mt-aerospace.de/fr/mt-aerospace-guyane.html",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "GUF_company_europropulsionsa": {
+    "country_iso3": "GUF",
+    "name": "Europropulsion S.A.",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A joint venture between Avio and ArianeGroup, responsible for the development and production of solid rocket motors for the Ariane and Vega launchers at the Guiana Space Centre.",
+    "official_website": "http://www.europropulsion.fr/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "GUF_company_arianespace": {
+    "country_iso3": "GUF",
+    "name": "Arianespace",
+    "stakeholder_type": "company",
+    "subtype": "launch_service_provider",
+    "description_short": "A multinational company founded in 1980 as the world's first commercial launch service provider. It operates and markets the Ariane and Vega rocket families from the Guiana Space Centre.",
+    "official_website": "https://www.arianespace.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "GUF_academic_campusdesmtiersetdesqualificationsdelaronautiqueetduspatialdeguyanecmqas": {
+    "country_iso3": "GUF",
+    "name": "Campus des Métiers et des Qualifications de l'Aéronautique et du Spatial de Guyane (CMQ AS)",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "A campus for trades and qualifications in aeronautics and space in French Guiana, offering vocational training and education in the aerospace sector.",
+    "official_website": "https://cmq-as.ac-guyane.fr/",
+    "priority_score": 70,
+    "relevance_score": 80,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

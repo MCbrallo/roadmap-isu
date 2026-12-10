@@ -1,0 +1,3801 @@
+{
+  "_meta": {
+    "source": "Reuters Institute Digital News Report 2025",
+    "publisher": "Reuters Institute for the Study of Journalism, University of Oxford",
+    "license": "CC BY 4.0",
+    "url": "https://www.digitalnewsreport.org/",
+    "note": "Named news outlets per market. `trusted`: net trust = trust% − distrust%. `most_used`: weekly reach %. Real cited candidates for trusted messengers; 48 markets, honest gap elsewhere."
+  },
+  "ARG": {
+    "trusted": [
+      {
+        "name": "Telefe News",
+        "trust": 57,
+        "net": 40
+      },
+      {
+        "name": "TN (Todo Noticias)",
+        "trust": 55,
+        "net": 33
+      },
+      {
+        "name": "Infobae",
+        "trust": 52,
+        "net": 31
+      },
+      {
+        "name": "La Nación (newspaper)",
+        "trust": 52,
+        "net": 31
+      },
+      {
+        "name": "La Nación + (television)",
+        "trust": 52,
+        "net": 30
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 46,
+        "net": 27
+      },
+      {
+        "name": "A24",
+        "trust": 47,
+        "net": 24
+      },
+      {
+        "name": "Clarín",
+        "trust": 44,
+        "net": 15
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Infobae",
+        "weekly": 34
+      },
+      {
+        "name": "TN (Todo Noticias)",
+        "weekly": 33
+      },
+      {
+        "name": "TN online",
+        "weekly": 31
+      },
+      {
+        "name": "Telefe News",
+        "weekly": 28
+      },
+      {
+        "name": "La Nación + (TV)",
+        "weekly": 21
+      },
+      {
+        "name": "C5N",
+        "weekly": 20
+      },
+      {
+        "name": "La Nación online",
+        "weekly": 20
+      },
+      {
+        "name": "Clarín online",
+        "weekly": 19
+      }
+    ],
+    "year": 2025
+  },
+  "AUS": {
+    "trusted": [
+      {
+        "name": "Regional or local newspaper",
+        "trust": 58,
+        "net": 43
+      },
+      {
+        "name": "SBS News",
+        "trust": 59,
+        "net": 41
+      },
+      {
+        "name": "ABC News",
+        "trust": 60,
+        "net": 38
+      },
+      {
+        "name": "Australian Financial Review",
+        "trust": 54,
+        "net": 38
+      },
+      {
+        "name": "BBC News",
+        "trust": 57,
+        "net": 38
+      },
+      {
+        "name": "Channel 7 News",
+        "trust": 55,
+        "net": 33
+      },
+      {
+        "name": "Channel 9 News",
+        "trust": 55,
+        "net": 33
+      },
+      {
+        "name": "The Australian",
+        "trust": 53,
+        "net": 33
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Channel 7",
+        "weekly": 34
+      },
+      {
+        "name": "ABC News (TV & radio) (public broadcaster)",
+        "weekly": 31
+      },
+      {
+        "name": "Channel 9",
+        "weekly": 31
+      },
+      {
+        "name": "News.com.au",
+        "weekly": 21
+      },
+      {
+        "name": "ABC News online",
+        "weekly": 20
+      },
+      {
+        "name": "Sky News",
+        "weekly": 17
+      },
+      {
+        "name": "Nine News online",
+        "weekly": 15
+      },
+      {
+        "name": "7News.com.au",
+        "weekly": 15
+      }
+    ],
+    "year": 2025
+  },
+  "AUT": {
+    "trusted": [
+      {
+        "name": "ORF News",
+        "trust": 63,
+        "net": 40
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 58,
+        "net": 40
+      },
+      {
+        "name": "Der Standard",
+        "trust": 60,
+        "net": 37
+      },
+      {
+        "name": "Die Presse",
+        "trust": 59,
+        "net": 37
+      },
+      {
+        "name": "Servus TV News",
+        "trust": 57,
+        "net": 34
+      },
+      {
+        "name": "Salzburger Nachrichten",
+        "trust": 54,
+        "net": 32
+      },
+      {
+        "name": "OÖ Nachrichten",
+        "trust": 52,
+        "net": 30
+      },
+      {
+        "name": "Kurier",
+        "trust": 54,
+        "net": 29
+      }
+    ],
+    "most_used": [
+      {
+        "name": "ORF News (public broadcaster)",
+        "weekly": 63
+      },
+      {
+        "name": "ORF News online",
+        "weekly": 29
+      },
+      {
+        "name": "Kronen Zeitung",
+        "weekly": 25
+      },
+      {
+        "name": "ServusTV News",
+        "weekly": 20
+      },
+      {
+        "name": "Kronen Zeitung online",
+        "weekly": 18
+      },
+      {
+        "name": "Der Standard online",
+        "weekly": 16
+      },
+      {
+        "name": "ZDF News (Germany)",
+        "weekly": 14
+      },
+      {
+        "name": "Bezirksblätter",
+        "weekly": 13
+      }
+    ],
+    "year": 2025
+  },
+  "BEL": {
+    "trusted": [
+      {
+        "name": "VRT Nieuws",
+        "trust": 79,
+        "net": 71
+      },
+      {
+        "name": "Radio 1",
+        "trust": 75,
+        "net": 68
+      },
+      {
+        "name": "Radio 2",
+        "trust": 75,
+        "net": 67
+      },
+      {
+        "name": "VTM Nieuws",
+        "trust": 76,
+        "net": 66
+      },
+      {
+        "name": "De Standaard",
+        "trust": 72,
+        "net": 64
+      },
+      {
+        "name": "De Tijd",
+        "trust": 72,
+        "net": 64
+      },
+      {
+        "name": "Het Nieuwsblad",
+        "trust": 70,
+        "net": 60
+      },
+      {
+        "name": "De Morgen",
+        "trust": 68,
+        "net": 59
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Het Laatste Nieuws online",
+        "weekly": 44
+      },
+      {
+        "name": "La Une (RTBF)",
+        "weekly": 40
+      },
+      {
+        "name": "RTL News",
+        "weekly": 36
+      },
+      {
+        "name": "VRT NWS online",
+        "weekly": 35
+      },
+      {
+        "name": "VTM",
+        "weekly": 34
+      },
+      {
+        "name": "VRT 1",
+        "weekly": 32
+      },
+      {
+        "name": "RTL Info",
+        "weekly": 31
+      },
+      {
+        "name": "Le Soir online",
+        "weekly": 25
+      }
+    ],
+    "year": 2025
+  },
+  "BGR": {
+    "trusted": [
+      {
+        "name": "Bulgarian National Television (BNT)",
+        "trust": 59,
+        "net": 40
+      },
+      {
+        "name": "Bulgarian National Radio (BNR)",
+        "trust": 57,
+        "net": 38
+      },
+      {
+        "name": "Nova TV News",
+        "trust": 55,
+        "net": 33
+      },
+      {
+        "name": "Darik",
+        "trust": 51,
+        "net": 32
+      },
+      {
+        "name": "Euronews Bulgaria",
+        "trust": 49,
+        "net": 29
+      },
+      {
+        "name": "BTV News",
+        "trust": 52,
+        "net": 26
+      },
+      {
+        "name": "Novini",
+        "trust": 45,
+        "net": 23
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 43,
+        "net": 20
+      }
+    ],
+    "most_used": [
+      {
+        "name": "NovaTV News",
+        "weekly": 60
+      },
+      {
+        "name": "BTV News",
+        "weekly": 54
+      },
+      {
+        "name": "Nova TV News online",
+        "weekly": 39
+      },
+      {
+        "name": "BTV News online",
+        "weekly": 38
+      },
+      {
+        "name": "BNT (Bulgarian National Television)",
+        "weekly": 35
+      },
+      {
+        "name": "ABV News online",
+        "weekly": 29
+      },
+      {
+        "name": "novini.bg",
+        "weekly": 28
+      },
+      {
+        "name": "Nova News",
+        "weekly": 26
+      }
+    ],
+    "year": 2025
+  },
+  "BRA": {
+    "trusted": [
+      {
+        "name": "SBT News",
+        "trust": 64,
+        "net": 49
+      },
+      {
+        "name": "Record News",
+        "trust": 62,
+        "net": 44
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 59,
+        "net": 43
+      },
+      {
+        "name": "Band News",
+        "trust": 59,
+        "net": 41
+      },
+      {
+        "name": "UOL",
+        "trust": 54,
+        "net": 31
+      },
+      {
+        "name": "O Estado de S. Paulo",
+        "trust": 53,
+        "net": 30
+      },
+      {
+        "name": "Valor Econômico",
+        "trust": 50,
+        "net": 29
+      },
+      {
+        "name": "Rede TV",
+        "trust": 50,
+        "net": 28
+      }
+    ],
+    "most_used": [
+      {
+        "name": "TV Globo (inc. Jornal Nacional)",
+        "weekly": 41
+      },
+      {
+        "name": "Globo News online (incl. G1)",
+        "weekly": 32
+      },
+      {
+        "name": "Record TV",
+        "weekly": 31
+      },
+      {
+        "name": "UOL online",
+        "weekly": 30
+      },
+      {
+        "name": "Globo.com",
+        "weekly": 27
+      },
+      {
+        "name": "TV SBT (incl. SBT Brasil)",
+        "weekly": 23
+      },
+      {
+        "name": "O Globo",
+        "weekly": 22
+      },
+      {
+        "name": "O Globo online",
+        "weekly": 22
+      }
+    ],
+    "year": 2025
+  },
+  "CAN": {
+    "trusted": [
+      {
+        "name": "Regional or local newspaper",
+        "trust": 62,
+        "net": 49
+      },
+      {
+        "name": "CTV News",
+        "trust": 63,
+        "net": 47
+      },
+      {
+        "name": "Global News",
+        "trust": 61,
+        "net": 46
+      },
+      {
+        "name": "BBC News",
+        "trust": 60,
+        "net": 43
+      },
+      {
+        "name": "CBC News",
+        "trust": 62,
+        "net": 43
+      },
+      {
+        "name": "CityNews",
+        "trust": 57,
+        "net": 41
+      },
+      {
+        "name": "Globe and Mail",
+        "trust": 56,
+        "net": 38
+      },
+      {
+        "name": "CP24",
+        "trust": 51,
+        "net": 34
+      }
+    ],
+    "most_used": [
+      {
+        "name": "TVA/LCN Nouvelles",
+        "weekly": 50
+      },
+      {
+        "name": "ICI Radio-Canada/ICI RDI",
+        "weekly": 39
+      },
+      {
+        "name": "TVA Nouvelles online",
+        "weekly": 27
+      },
+      {
+        "name": "La Presse",
+        "weekly": 26
+      },
+      {
+        "name": "ICI Radio-Canada/ICI RDI online",
+        "weekly": 24
+      },
+      {
+        "name": "CBC News online",
+        "weekly": 23
+      },
+      {
+        "name": "Journal de Montréal ou Journal de Québec",
+        "weekly": 21
+      },
+      {
+        "name": "Journal de Montréal ou Québec online",
+        "weekly": 21
+      }
+    ],
+    "year": 2025
+  },
+  "CHE": {
+    "trusted": [
+      {
+        "name": "RTS News",
+        "trust": 72,
+        "net": 62
+      },
+      {
+        "name": "24 heures",
+        "trust": 63,
+        "net": 50
+      },
+      {
+        "name": "Le Temps",
+        "trust": 63,
+        "net": 50
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 61,
+        "net": 48
+      },
+      {
+        "name": "Tribune de Genève",
+        "trust": 57,
+        "net": 44
+      },
+      {
+        "name": "Private TV news",
+        "trust": 57,
+        "net": 42
+      },
+      {
+        "name": "Le Matin",
+        "trust": 57,
+        "net": 41
+      },
+      {
+        "name": "Le Nouvelliste",
+        "trust": 54,
+        "net": 40
+      }
+    ],
+    "most_used": [
+      {
+        "name": "SRF News (public broadcaster)",
+        "weekly": 56
+      },
+      {
+        "name": "RTS News (public broadcaster)",
+        "weekly": 55
+      },
+      {
+        "name": "20 Minutes online",
+        "weekly": 47
+      },
+      {
+        "name": "20 Minuten online",
+        "weekly": 46
+      },
+      {
+        "name": "20 Minutes",
+        "weekly": 44
+      },
+      {
+        "name": "20 Minuten",
+        "weekly": 36
+      },
+      {
+        "name": "SRF News online",
+        "weekly": 30
+      },
+      {
+        "name": "RTS News online",
+        "weekly": 28
+      }
+    ],
+    "year": 2025
+  },
+  "CHL": {
+    "trusted": [
+      {
+        "name": "Bío Bío Chile",
+        "trust": 65,
+        "net": 52
+      },
+      {
+        "name": "Cooperativa",
+        "trust": 60,
+        "net": 46
+      },
+      {
+        "name": "CNN Chile",
+        "trust": 61,
+        "net": 45
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 52,
+        "net": 37
+      },
+      {
+        "name": "Chilevisión News (CHV)",
+        "trust": 55,
+        "net": 36
+      },
+      {
+        "name": "24 Horas (TVN)",
+        "trust": 55,
+        "net": 35
+      },
+      {
+        "name": "Tele 13 (Canal 13)",
+        "trust": 54,
+        "net": 34
+      },
+      {
+        "name": "Meganoticias (Mega)",
+        "trust": 54,
+        "net": 33
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Meganoticias (Mega)",
+        "weekly": 36
+      },
+      {
+        "name": "Chilevisión News (CHV)",
+        "weekly": 35
+      },
+      {
+        "name": "Canal 13 News",
+        "weekly": 31
+      },
+      {
+        "name": "24 Horas (TVN) (public broadcaster)",
+        "weekly": 29
+      },
+      {
+        "name": "Meganoticias (Mega) online",
+        "weekly": 25
+      },
+      {
+        "name": "Bío Bío Chile",
+        "weekly": 21
+      },
+      {
+        "name": "Bío Bío Chile online",
+        "weekly": 21
+      },
+      {
+        "name": "La Tercera online",
+        "weekly": 21
+      }
+    ],
+    "year": 2025
+  },
+  "COL": {
+    "trusted": [
+      {
+        "name": "Noticias Uno",
+        "trust": 62,
+        "net": 45
+      },
+      {
+        "name": "Señal Colombia",
+        "trust": 60,
+        "net": 43
+      },
+      {
+        "name": "Regional TV news",
+        "trust": 59,
+        "net": 42
+      },
+      {
+        "name": "El Espectador",
+        "trust": 54,
+        "net": 32
+      },
+      {
+        "name": "El Tiempo",
+        "trust": 54,
+        "net": 31
+      },
+      {
+        "name": "Regional newspapers",
+        "trust": 51,
+        "net": 30
+      },
+      {
+        "name": "La FM",
+        "trust": 50,
+        "net": 24
+      },
+      {
+        "name": "Caracol Radio",
+        "trust": 50,
+        "net": 21
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Noticias Caracol TV",
+        "weekly": 43
+      },
+      {
+        "name": "El Tiempo online",
+        "weekly": 26
+      },
+      {
+        "name": "Noticias RCN TV",
+        "weekly": 24
+      },
+      {
+        "name": "El Tiempo",
+        "weekly": 24
+      },
+      {
+        "name": "Noticias Caracol TV online",
+        "weekly": 23
+      },
+      {
+        "name": "Caracol Radio",
+        "weekly": 18
+      },
+      {
+        "name": "Pulzo",
+        "weekly": 18
+      },
+      {
+        "name": "CityTV",
+        "weekly": 17
+      }
+    ],
+    "year": 2025
+  },
+  "CZE": {
+    "trusted": [
+      {
+        "name": "Czech Radio News (public broadcaster)",
+        "trust": 59,
+        "net": 42
+      },
+      {
+        "name": "Hospodářské noviny",
+        "trust": 55,
+        "net": 40
+      },
+      {
+        "name": "CNN Prima News",
+        "trust": 57,
+        "net": 37
+      },
+      {
+        "name": "Aktualne.cz",
+        "trust": 53,
+        "net": 36
+      },
+      {
+        "name": "Czech TV News (public broadcaster)",
+        "trust": 59,
+        "net": 36
+      },
+      {
+        "name": "iDnes.cz",
+        "trust": 53,
+        "net": 34
+      },
+      {
+        "name": "Seznam Zpravy",
+        "trust": 54,
+        "net": 34
+      },
+      {
+        "name": "Deník",
+        "trust": 49,
+        "net": 32
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Czech TV News (incl. ČT1, ČT24) (public broadcaster)",
+        "weekly": 44
+      },
+      {
+        "name": "Seznam Zpravy",
+        "weekly": 44
+      },
+      {
+        "name": "TV Nova News",
+        "weekly": 37
+      },
+      {
+        "name": "Novinky.cz",
+        "weekly": 33
+      },
+      {
+        "name": "iDnes.cz",
+        "weekly": 33
+      },
+      {
+        "name": "CNN Prima News",
+        "weekly": 27
+      },
+      {
+        "name": "Prima News",
+        "weekly": 26
+      },
+      {
+        "name": "Aktualne.cz",
+        "weekly": 22
+      }
+    ],
+    "year": 2025
+  },
+  "DEU": {
+    "trusted": [
+      {
+        "name": "Eine Regional- oder Lokalzeitung",
+        "trust": 63,
+        "net": 49
+      },
+      {
+        "name": "ARD Tagesschau",
+        "trust": 65,
+        "net": 45
+      },
+      {
+        "name": "n-tv",
+        "trust": 60,
+        "net": 45
+      },
+      {
+        "name": "ZDF heute",
+        "trust": 63,
+        "net": 43
+      },
+      {
+        "name": "Die ZEIT",
+        "trust": 56,
+        "net": 39
+      },
+      {
+        "name": "Süddeutsche Zeitung",
+        "trust": 55,
+        "net": 38
+      },
+      {
+        "name": "FAZ",
+        "trust": 52,
+        "net": 34
+      },
+      {
+        "name": "WELT",
+        "trust": 53,
+        "net": 33
+      }
+    ],
+    "most_used": [
+      {
+        "name": "ARD News",
+        "weekly": 39
+      },
+      {
+        "name": "ZDF News",
+        "weekly": 32
+      },
+      {
+        "name": "RTL News",
+        "weekly": 23
+      },
+      {
+        "name": "Regional or local newspaper",
+        "weekly": 21
+      },
+      {
+        "name": "Public regional radio news",
+        "weekly": 20
+      },
+      {
+        "name": "Public regional TV news",
+        "weekly": 19
+      },
+      {
+        "name": "n-tv",
+        "weekly": 18
+      },
+      {
+        "name": "ARD News online",
+        "weekly": 17
+      }
+    ],
+    "year": 2025
+  },
+  "DNK": {
+    "trusted": [
+      {
+        "name": "DR News",
+        "trust": 85,
+        "net": 79
+      },
+      {
+        "name": "Regional TV2 News",
+        "trust": 81,
+        "net": 75
+      },
+      {
+        "name": "TV2 Nyhederne",
+        "trust": 82,
+        "net": 75
+      },
+      {
+        "name": "Børsen",
+        "trust": 73,
+        "net": 67
+      },
+      {
+        "name": "Berlingske",
+        "trust": 70,
+        "net": 62
+      },
+      {
+        "name": "Politiken",
+        "trust": 70,
+        "net": 62
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 69,
+        "net": 61
+      },
+      {
+        "name": "Jyllands-Posten",
+        "trust": 69,
+        "net": 60
+      }
+    ],
+    "most_used": [
+      {
+        "name": "DR",
+        "weekly": 60
+      },
+      {
+        "name": "TV2 Nyhederne (incl. TV2 News)",
+        "weekly": 52
+      },
+      {
+        "name": "TV2 News online (incl. regional options)",
+        "weekly": 49
+      },
+      {
+        "name": "DR News online",
+        "weekly": 46
+      },
+      {
+        "name": "Ekstra Bladet online",
+        "weekly": 29
+      },
+      {
+        "name": "Regional news via TV2 (Nord, Fyn, Lorry)",
+        "weekly": 26
+      },
+      {
+        "name": "BT online",
+        "weekly": 24
+      },
+      {
+        "name": "Free local weekly newspaper",
+        "weekly": 15
+      }
+    ],
+    "year": 2025
+  },
+  "ESP": {
+    "trusted": [
+      {
+        "name": "Regional or local newspaper",
+        "trust": 51,
+        "net": 33
+      },
+      {
+        "name": "Antena 3",
+        "trust": 50,
+        "net": 25
+      },
+      {
+        "name": "Onda Cero",
+        "trust": 46,
+        "net": 23
+      },
+      {
+        "name": "RTVE",
+        "trust": 48,
+        "net": 19
+      },
+      {
+        "name": "Cadena SER",
+        "trust": 45,
+        "net": 18
+      },
+      {
+        "name": "El País",
+        "trust": 43,
+        "net": 14
+      },
+      {
+        "name": "20 Minutos",
+        "trust": 38,
+        "net": 12
+      },
+      {
+        "name": "COPE",
+        "trust": 43,
+        "net": 12
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Antena 3 News",
+        "weekly": 38
+      },
+      {
+        "name": "RTVE",
+        "weekly": 27
+      },
+      {
+        "name": "LaSexta News",
+        "weekly": 23
+      },
+      {
+        "name": "Telecinco News",
+        "weekly": 21
+      },
+      {
+        "name": "Cuatro News",
+        "weekly": 17
+      },
+      {
+        "name": "Regional/local public TV/radio news",
+        "weekly": 17
+      },
+      {
+        "name": "Antena 3 online",
+        "weekly": 17
+      },
+      {
+        "name": "El País online",
+        "weekly": 13
+      }
+    ],
+    "year": 2025
+  },
+  "FIN": {
+    "trusted": [
+      {
+        "name": "Local newspaper",
+        "trust": 79,
+        "net": 72
+      },
+      {
+        "name": "Yle News",
+        "trust": 83,
+        "net": 72
+      },
+      {
+        "name": "Kauppalehti",
+        "trust": 78,
+        "net": 70
+      },
+      {
+        "name": "Regional newspaper",
+        "trust": 76,
+        "net": 68
+      },
+      {
+        "name": "Suomen Kuvalehti",
+        "trust": 76,
+        "net": 68
+      },
+      {
+        "name": "Talouselämä",
+        "trust": 77,
+        "net": 68
+      },
+      {
+        "name": "MTV News",
+        "trust": 78,
+        "net": 67
+      },
+      {
+        "name": "Helsingin Sanomat",
+        "trust": 78,
+        "net": 66
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Yle News",
+        "weekly": 63
+      },
+      {
+        "name": "Ilta-Sanomat online",
+        "weekly": 60
+      },
+      {
+        "name": "Iltalehti online",
+        "weekly": 55
+      },
+      {
+        "name": "MTV3 News",
+        "weekly": 51
+      },
+      {
+        "name": "Yle News online (incl. news via Areena)",
+        "weekly": 41
+      },
+      {
+        "name": "Helsingin Sanomat online",
+        "weekly": 29
+      },
+      {
+        "name": "MTV News online (incl. Katsomo News)",
+        "weekly": 25
+      },
+      {
+        "name": "Free city papers",
+        "weekly": 22
+      }
+    ],
+    "year": 2025
+  },
+  "FRA": {
+    "trusted": [
+      {
+        "name": "Regional or local newspaper",
+        "trust": 61,
+        "net": 49
+      },
+      {
+        "name": "France Télévisions News",
+        "trust": 58,
+        "net": 41
+      },
+      {
+        "name": "France Info",
+        "trust": 55,
+        "net": 38
+      },
+      {
+        "name": "France Inter",
+        "trust": 51,
+        "net": 32
+      },
+      {
+        "name": "France Bleu/ICI",
+        "trust": 47,
+        "net": 31
+      },
+      {
+        "name": "Le Monde",
+        "trust": 49,
+        "net": 30
+      },
+      {
+        "name": "Médiapart",
+        "trust": 47,
+        "net": 25
+      },
+      {
+        "name": "M6 News",
+        "trust": 45,
+        "net": 24
+      }
+    ],
+    "most_used": [
+      {
+        "name": "France Télévisions (public broadcaster)",
+        "weekly": 32
+      },
+      {
+        "name": "TF1 News (incl. TF1, LCI, TMC)",
+        "weekly": 31
+      },
+      {
+        "name": "BFM TV News",
+        "weekly": 27
+      },
+      {
+        "name": "M6 News",
+        "weekly": 22
+      },
+      {
+        "name": "Regional or local public television",
+        "weekly": 18
+      },
+      {
+        "name": "CNews",
+        "weekly": 17
+      },
+      {
+        "name": "Public radio news (France Inter, Culture, Bleu/ICI, etc.)",
+        "weekly": 17
+      },
+      {
+        "name": "Regional or local newspaper",
+        "weekly": 14
+      }
+    ],
+    "year": 2025
+  },
+  "GBR": {
+    "trusted": [
+      {
+        "name": "FT",
+        "trust": 57,
+        "net": 43
+      },
+      {
+        "name": "Channel 4",
+        "trust": 56,
+        "net": 38
+      },
+      {
+        "name": "ITV",
+        "trust": 56,
+        "net": 37
+      },
+      {
+        "name": "BBC News",
+        "trust": 60,
+        "net": 36
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 51,
+        "net": 34
+      },
+      {
+        "name": "Guardian",
+        "trust": 51,
+        "net": 30
+      },
+      {
+        "name": "Sky",
+        "trust": 51,
+        "net": 29
+      },
+      {
+        "name": "Independent",
+        "trust": 46,
+        "net": 28
+      }
+    ],
+    "most_used": [
+      {
+        "name": "BBC News",
+        "weekly": 47
+      },
+      {
+        "name": "BBC News online",
+        "weekly": 41
+      },
+      {
+        "name": "ITV News",
+        "weekly": 22
+      },
+      {
+        "name": "Sky News",
+        "weekly": 15
+      },
+      {
+        "name": "Guardian online",
+        "weekly": 15
+      },
+      {
+        "name": "Sky News online",
+        "weekly": 11
+      },
+      {
+        "name": "MailOnline",
+        "weekly": 11
+      },
+      {
+        "name": "GB News (24-hour news)",
+        "weekly": 9
+      }
+    ],
+    "year": 2025
+  },
+  "GRC": {
+    "trusted": [
+      {
+        "name": "Regional or local newspaper",
+        "trust": 49,
+        "net": 28
+      },
+      {
+        "name": "Kathimerini",
+        "trust": 43,
+        "net": 13
+      },
+      {
+        "name": "news247.gr",
+        "trust": 39,
+        "net": 11
+      },
+      {
+        "name": "in.gr",
+        "trust": 40,
+        "net": 10
+      },
+      {
+        "name": "Ta Nea",
+        "trust": 39,
+        "net": 8
+      },
+      {
+        "name": "Alpha News",
+        "trust": 40,
+        "net": 7
+      },
+      {
+        "name": "Efimerida ton Syntakton",
+        "trust": 39,
+        "net": 7
+      },
+      {
+        "name": "ERT News",
+        "trust": 42,
+        "net": 7
+      }
+    ],
+    "most_used": [
+      {
+        "name": "MEGA TV News",
+        "weekly": 35
+      },
+      {
+        "name": "SKAI",
+        "weekly": 33
+      },
+      {
+        "name": "Alpha News",
+        "weekly": 29
+      },
+      {
+        "name": "ANT1 News",
+        "weekly": 28
+      },
+      {
+        "name": "ERT",
+        "weekly": 27
+      },
+      {
+        "name": "Open News",
+        "weekly": 24
+      },
+      {
+        "name": "Star News",
+        "weekly": 24
+      },
+      {
+        "name": "Newsbomb.gr",
+        "weekly": 22
+      }
+    ],
+    "year": 2025
+  },
+  "HKG": {
+    "trusted": [
+      {
+        "name": "NOW TV News",
+        "trust": 71,
+        "net": 63
+      },
+      {
+        "name": "Commercial radio",
+        "trust": 69,
+        "net": 59
+      },
+      {
+        "name": "RTHK",
+        "trust": 71,
+        "net": 59
+      },
+      {
+        "name": "Yahoo! News",
+        "trust": 68,
+        "net": 59
+      },
+      {
+        "name": "Ming Pao",
+        "trust": 68,
+        "net": 58
+      },
+      {
+        "name": "i-CABLE News",
+        "trust": 67,
+        "net": 57
+      },
+      {
+        "name": "AM730",
+        "trust": 66,
+        "net": 56
+      },
+      {
+        "name": "Sing Tao Daily",
+        "trust": 66,
+        "net": 53
+      }
+    ],
+    "most_used": [
+      {
+        "name": "TVB News",
+        "weekly": 54
+      },
+      {
+        "name": "TVB News online",
+        "weekly": 32
+      },
+      {
+        "name": "Hk01.com",
+        "weekly": 31
+      },
+      {
+        "name": "Yahoo! News",
+        "weekly": 27
+      },
+      {
+        "name": "RTHK",
+        "weekly": 23
+      },
+      {
+        "name": "NowTV News",
+        "weekly": 20
+      },
+      {
+        "name": "Headline Daily",
+        "weekly": 18
+      },
+      {
+        "name": "Oriental Daily News online",
+        "weekly": 18
+      }
+    ],
+    "year": 2025
+  },
+  "HRV": {
+    "trusted": [
+      {
+        "name": "NovaTV",
+        "trust": 64,
+        "net": 50
+      },
+      {
+        "name": "RTL News",
+        "trust": 62,
+        "net": 47
+      },
+      {
+        "name": "Otvoreni radio",
+        "trust": 51,
+        "net": 36
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 51,
+        "net": 34
+      },
+      {
+        "name": "Jutarnji list",
+        "trust": 50,
+        "net": 29
+      },
+      {
+        "name": "Vecernji",
+        "trust": 50,
+        "net": 29
+      },
+      {
+        "name": "HTV News (public television)",
+        "trust": 52,
+        "net": 28
+      },
+      {
+        "name": "N1",
+        "trust": 46,
+        "net": 24
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Index.hr",
+        "weekly": 49
+      },
+      {
+        "name": "NovaTV News",
+        "weekly": 47
+      },
+      {
+        "name": "RTL News",
+        "weekly": 46
+      },
+      {
+        "name": "HTV & HR News (public broadcaster)",
+        "weekly": 45
+      },
+      {
+        "name": "24sata online",
+        "weekly": 43
+      },
+      {
+        "name": "Dnevnik online",
+        "weekly": 34
+      },
+      {
+        "name": "Jutarnji online",
+        "weekly": 31
+      },
+      {
+        "name": "24sata",
+        "weekly": 27
+      }
+    ],
+    "year": 2025
+  },
+  "HUN": {
+    "trusted": [
+      {
+        "name": "RTL",
+        "trust": 47,
+        "net": 18
+      },
+      {
+        "name": "HVG",
+        "trust": 44,
+        "net": 17
+      },
+      {
+        "name": "telex.hu",
+        "trust": 43,
+        "net": 15
+      },
+      {
+        "name": "24.hu",
+        "trust": 38,
+        "net": 8
+      },
+      {
+        "name": "444.hu",
+        "trust": 37,
+        "net": 3
+      },
+      {
+        "name": "ATV",
+        "trust": 35,
+        "net": 0
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 31,
+        "net": -7
+      },
+      {
+        "name": "Index.hu",
+        "trust": 31,
+        "net": -8
+      }
+    ],
+    "most_used": [
+      {
+        "name": "RTL",
+        "weekly": 36
+      },
+      {
+        "name": "telex.hu",
+        "weekly": 28
+      },
+      {
+        "name": "index.hu",
+        "weekly": 27
+      },
+      {
+        "name": "24.hu",
+        "weekly": 24
+      },
+      {
+        "name": "444.hu",
+        "weekly": 23
+      },
+      {
+        "name": "TV2",
+        "weekly": 21
+      },
+      {
+        "name": "ATV",
+        "weekly": 19
+      },
+      {
+        "name": "hvg.hu",
+        "weekly": 19
+      }
+    ],
+    "year": 2025
+  },
+  "IDN": {
+    "trusted": [
+      {
+        "name": "CNN",
+        "trust": 61,
+        "net": 55
+      },
+      {
+        "name": "Kompas",
+        "trust": 62,
+        "net": 55
+      },
+      {
+        "name": "Detik.com",
+        "trust": 59,
+        "net": 52
+      },
+      {
+        "name": "SCTV (Liputan6)",
+        "trust": 59,
+        "net": 52
+      },
+      {
+        "name": "TVOne",
+        "trust": 60,
+        "net": 51
+      },
+      {
+        "name": "TVRI",
+        "trust": 58,
+        "net": 51
+      },
+      {
+        "name": "RCTI",
+        "trust": 57,
+        "net": 49
+      },
+      {
+        "name": "Local television news",
+        "trust": 52,
+        "net": 45
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Detik.com",
+        "weekly": 46
+      },
+      {
+        "name": "TVOne",
+        "weekly": 39
+      },
+      {
+        "name": "Kompas online",
+        "weekly": 37
+      },
+      {
+        "name": "Kompas",
+        "weekly": 36
+      },
+      {
+        "name": "Metro TV",
+        "weekly": 34
+      },
+      {
+        "name": "Kompas TV",
+        "weekly": 31
+      },
+      {
+        "name": "Liputan 6 (SCTV)",
+        "weekly": 28
+      },
+      {
+        "name": "TransTV",
+        "weekly": 26
+      }
+    ],
+    "year": 2025
+  },
+  "IND": {
+    "trusted": [
+      {
+        "name": "The Times of India",
+        "trust": 69,
+        "net": 52
+      },
+      {
+        "name": "Hindustan Times",
+        "trust": 69,
+        "net": 51
+      },
+      {
+        "name": "The Hindu",
+        "trust": 66,
+        "net": 47
+      },
+      {
+        "name": "The Indian Express",
+        "trust": 66,
+        "net": 47
+      },
+      {
+        "name": "All India Radio",
+        "trust": 65,
+        "net": 45
+      },
+      {
+        "name": "DD India",
+        "trust": 64,
+        "net": 45
+      },
+      {
+        "name": "BBC News",
+        "trust": 65,
+        "net": 44
+      },
+      {
+        "name": "Economic Times",
+        "trust": 64,
+        "net": 44
+      }
+    ],
+    "most_used": [
+      {
+        "name": "NDTV (24-hour TV news)",
+        "weekly": 29
+      },
+      {
+        "name": "NDTV online",
+        "weekly": 28
+      },
+      {
+        "name": "The Times of India",
+        "weekly": 27
+      },
+      {
+        "name": "BBC News",
+        "weekly": 26
+      },
+      {
+        "name": "India.com",
+        "weekly": 25
+      },
+      {
+        "name": "BBC News online",
+        "weekly": 23
+      },
+      {
+        "name": "Hindustan Times",
+        "weekly": 22
+      },
+      {
+        "name": "Republic TV",
+        "weekly": 22
+      }
+    ],
+    "year": 2025
+  },
+  "IRL": {
+    "trusted": [
+      {
+        "name": "Local or regional radio",
+        "trust": 72,
+        "net": 62
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 71,
+        "net": 61
+      },
+      {
+        "name": "RTÉ News",
+        "trust": 72,
+        "net": 57
+      },
+      {
+        "name": "The Irish Times",
+        "trust": 70,
+        "net": 57
+      },
+      {
+        "name": "BBC",
+        "trust": 70,
+        "net": 56
+      },
+      {
+        "name": "Irish Independent",
+        "trust": 68,
+        "net": 55
+      },
+      {
+        "name": "Today FM",
+        "trust": 66,
+        "net": 54
+      },
+      {
+        "name": "Irish Examiner",
+        "trust": 65,
+        "net": 52
+      }
+    ],
+    "most_used": [
+      {
+        "name": "RTÉ News",
+        "weekly": 55
+      },
+      {
+        "name": "RTÉ News online",
+        "weekly": 36
+      },
+      {
+        "name": "Sky News",
+        "weekly": 27
+      },
+      {
+        "name": "TheJournal.ie",
+        "weekly": 26
+      },
+      {
+        "name": "BBC News",
+        "weekly": 25
+      },
+      {
+        "name": "Virgin Media TV News",
+        "weekly": 22
+      },
+      {
+        "name": "BreakingNews.ie",
+        "weekly": 22
+      },
+      {
+        "name": "Irish Independent online",
+        "weekly": 22
+      }
+    ],
+    "year": 2025
+  },
+  "ITA": {
+    "trusted": [
+      {
+        "name": "ANSA",
+        "trust": 74,
+        "net": 65
+      },
+      {
+        "name": "Il Sole 24 Ore",
+        "trust": 67,
+        "net": 56
+      },
+      {
+        "name": "SkyTG24",
+        "trust": 67,
+        "net": 55
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 60,
+        "net": 47
+      },
+      {
+        "name": "Il Corriere della Sera",
+        "trust": 60,
+        "net": 45
+      },
+      {
+        "name": "Tg La7",
+        "trust": 61,
+        "net": 45
+      },
+      {
+        "name": "La Stampa",
+        "trust": 54,
+        "net": 37
+      },
+      {
+        "name": "La Repubblica",
+        "trust": 55,
+        "net": 36
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Mediaset TV News (Tg4, Tg5, Studio Aperto)",
+        "weekly": 38
+      },
+      {
+        "name": "RAI TV News (Tg1, Tg2, Tg3, TgR)",
+        "weekly": 37
+      },
+      {
+        "name": "Fanpage",
+        "weekly": 22
+      },
+      {
+        "name": "TgCom24 (Mediaset)",
+        "weekly": 21
+      },
+      {
+        "name": "SkyTg24",
+        "weekly": 19
+      },
+      {
+        "name": "RAI News24",
+        "weekly": 19
+      },
+      {
+        "name": "ANSA online",
+        "weekly": 17
+      },
+      {
+        "name": "TgCom24 online (Mediaset)",
+        "weekly": 17
+      }
+    ],
+    "year": 2025
+  },
+  "JPN": {
+    "trusted": [
+      {
+        "name": "NHK News",
+        "trust": 54,
+        "net": 39
+      },
+      {
+        "name": "Nikkei",
+        "trust": 48,
+        "net": 35
+      },
+      {
+        "name": "Local newspaper",
+        "trust": 47,
+        "net": 34
+      },
+      {
+        "name": "TV Tokyo News",
+        "trust": 45,
+        "net": 30
+      },
+      {
+        "name": "TBS News",
+        "trust": 46,
+        "net": 29
+      },
+      {
+        "name": "Nippon TV News",
+        "trust": 45,
+        "net": 28
+      },
+      {
+        "name": "TV Asahi News",
+        "trust": 45,
+        "net": 27
+      },
+      {
+        "name": "Yahoo! News",
+        "trust": 43,
+        "net": 26
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Yahoo! News",
+        "weekly": 55
+      },
+      {
+        "name": "NHK news",
+        "weekly": 42
+      },
+      {
+        "name": "Nippon TV (NTV)",
+        "weekly": 39
+      },
+      {
+        "name": "TV Asahi News",
+        "weekly": 36
+      },
+      {
+        "name": "TBS News",
+        "weekly": 34
+      },
+      {
+        "name": "Fuji TV News",
+        "weekly": 30
+      },
+      {
+        "name": "LINE NEWS",
+        "weekly": 17
+      },
+      {
+        "name": "TV Tokyo News",
+        "weekly": 16
+      }
+    ],
+    "year": 2025
+  },
+  "KEN": {
+    "trusted": [
+      {
+        "name": "BBC News",
+        "trust": 90,
+        "net": 85
+      },
+      {
+        "name": "Citizen TV",
+        "trust": 90,
+        "net": 85
+      },
+      {
+        "name": "Daily Nation",
+        "trust": 89,
+        "net": 85
+      },
+      {
+        "name": "KTN Home",
+        "trust": 88,
+        "net": 84
+      },
+      {
+        "name": "NTV",
+        "trust": 89,
+        "net": 84
+      },
+      {
+        "name": "Citizen Radio",
+        "trust": 88,
+        "net": 83
+      },
+      {
+        "name": "The Standard",
+        "trust": 88,
+        "net": 83
+      },
+      {
+        "name": "K-24 TV",
+        "trust": 85,
+        "net": 79
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Citizen TV",
+        "weekly": 68
+      },
+      {
+        "name": "Tuko.co.ke",
+        "weekly": 61
+      },
+      {
+        "name": "Citizen TV online",
+        "weekly": 61
+      },
+      {
+        "name": "Daily Nation",
+        "weekly": 51
+      },
+      {
+        "name": "Daily Nation online",
+        "weekly": 48
+      },
+      {
+        "name": "NTV",
+        "weekly": 38
+      },
+      {
+        "name": "Opera News",
+        "weekly": 38
+      },
+      {
+        "name": "Kenyans.co.ke",
+        "weekly": 35
+      }
+    ],
+    "year": 2025
+  },
+  "KOR": {
+    "trusted": [
+      {
+        "name": "JTBC News",
+        "trust": 59,
+        "net": 40
+      },
+      {
+        "name": "MBC News",
+        "trust": 61,
+        "net": 39
+      },
+      {
+        "name": "YTN",
+        "trust": 55,
+        "net": 36
+      },
+      {
+        "name": "SBS News",
+        "trust": 54,
+        "net": 35
+      },
+      {
+        "name": "YonhapNews TV",
+        "trust": 52,
+        "net": 32
+      },
+      {
+        "name": "MBN News",
+        "trust": 46,
+        "net": 21
+      },
+      {
+        "name": "KBS News",
+        "trust": 48,
+        "net": 19
+      },
+      {
+        "name": "Kyunghyang Shinmun",
+        "trust": 43,
+        "net": 17
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Naver (news portal)",
+        "weekly": 49
+      },
+      {
+        "name": "MBC News",
+        "weekly": 42
+      },
+      {
+        "name": "KBS News",
+        "weekly": 35
+      },
+      {
+        "name": "YTN",
+        "weekly": 34
+      },
+      {
+        "name": "JTBC News",
+        "weekly": 32
+      },
+      {
+        "name": "SBS News",
+        "weekly": 31
+      },
+      {
+        "name": "YonhapNews TV",
+        "weekly": 28
+      },
+      {
+        "name": "MBC News online",
+        "weekly": 23
+      }
+    ],
+    "year": 2025
+  },
+  "MAR": {
+    "trusted": [
+      {
+        "name": "Medi 1 TV",
+        "trust": 66,
+        "net": 50
+      },
+      {
+        "name": "Al Aoula",
+        "trust": 64,
+        "net": 47
+      },
+      {
+        "name": "Medi 1 Radio",
+        "trust": 64,
+        "net": 47
+      },
+      {
+        "name": "Hespress",
+        "trust": 62,
+        "net": 43
+      },
+      {
+        "name": "2M",
+        "trust": 59,
+        "net": 41
+      },
+      {
+        "name": "SNRTNews",
+        "trust": 60,
+        "net": 39
+      },
+      {
+        "name": "Al Maghribia",
+        "trust": 59,
+        "net": 38
+      },
+      {
+        "name": "L'Economiste",
+        "trust": 55,
+        "net": 36
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Hespress",
+        "weekly": 45
+      },
+      {
+        "name": "2M (private TV)",
+        "weekly": 40
+      },
+      {
+        "name": "Al Aoula (state-owned TV)",
+        "weekly": 33
+      },
+      {
+        "name": "Medi 1 TV",
+        "weekly": 28
+      },
+      {
+        "name": "2M online",
+        "weekly": 28
+      },
+      {
+        "name": "Al Jazeera online",
+        "weekly": 25
+      },
+      {
+        "name": "Hibapress",
+        "weekly": 20
+      },
+      {
+        "name": "Al Aoula online",
+        "weekly": 20
+      }
+    ],
+    "year": 2025
+  },
+  "MEX": {
+    "trusted": [
+      {
+        "name": "CNN",
+        "trust": 66,
+        "net": 52
+      },
+      {
+        "name": "El Universal",
+        "trust": 63,
+        "net": 47
+      },
+      {
+        "name": "Imagen News",
+        "trust": 62,
+        "net": 46
+      },
+      {
+        "name": "Milenio",
+        "trust": 62,
+        "net": 46
+      },
+      {
+        "name": "Canal 22",
+        "trust": 59,
+        "net": 44
+      },
+      {
+        "name": "Radio Fórmula News",
+        "trust": 59,
+        "net": 43
+      },
+      {
+        "name": "El Financiero",
+        "trust": 57,
+        "net": 40
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 56,
+        "net": 40
+      }
+    ],
+    "most_used": [
+      {
+        "name": "N+ (Televisa)",
+        "weekly": 25
+      },
+      {
+        "name": "TV Azteca News",
+        "weekly": 25
+      },
+      {
+        "name": "Imagen News",
+        "weekly": 21
+      },
+      {
+        "name": "El Universal",
+        "weekly": 20
+      },
+      {
+        "name": "Milenio News",
+        "weekly": 20
+      },
+      {
+        "name": "El Universal News online",
+        "weekly": 19
+      },
+      {
+        "name": "UnoTV News online",
+        "weekly": 19
+      },
+      {
+        "name": "Regional or local newspaper",
+        "weekly": 18
+      }
+    ],
+    "year": 2025
+  },
+  "MYS": {
+    "trusted": [
+      {
+        "name": "Astro Awani",
+        "trust": 66,
+        "net": 56
+      },
+      {
+        "name": "Radio Televisyen Malaysia",
+        "trust": 64,
+        "net": 53
+      },
+      {
+        "name": "TV3 News",
+        "trust": 64,
+        "net": 52
+      },
+      {
+        "name": "TV9 News",
+        "trust": 62,
+        "net": 51
+      },
+      {
+        "name": "Berita Harian",
+        "trust": 62,
+        "net": 50
+      },
+      {
+        "name": "Sinar Harian",
+        "trust": 60,
+        "net": 48
+      },
+      {
+        "name": "Bernama.com",
+        "trust": 59,
+        "net": 47
+      },
+      {
+        "name": "Malaysiakini",
+        "trust": 59,
+        "net": 47
+      }
+    ],
+    "most_used": [
+      {
+        "name": "TV3",
+        "weekly": 50
+      },
+      {
+        "name": "Malaysiakini",
+        "weekly": 43
+      },
+      {
+        "name": "Astro Awani online",
+        "weekly": 37
+      },
+      {
+        "name": "Harian Metro",
+        "weekly": 30
+      },
+      {
+        "name": "Astro Awani (24-hour news)",
+        "weekly": 27
+      },
+      {
+        "name": "Berita Harian",
+        "weekly": 27
+      },
+      {
+        "name": "Berita Harian online",
+        "weekly": 26
+      },
+      {
+        "name": "Harian Metro online",
+        "weekly": 24
+      }
+    ],
+    "year": 2025
+  },
+  "NGA": {
+    "trusted": [
+      {
+        "name": "BBC News",
+        "trust": 90,
+        "net": 84
+      },
+      {
+        "name": "Channels TV",
+        "trust": 89,
+        "net": 83
+      },
+      {
+        "name": "The Punch",
+        "trust": 87,
+        "net": 80
+      },
+      {
+        "name": "The Vanguard",
+        "trust": 85,
+        "net": 78
+      },
+      {
+        "name": "Arise TV News",
+        "trust": 84,
+        "net": 76
+      },
+      {
+        "name": "The Guardian",
+        "trust": 84,
+        "net": 76
+      },
+      {
+        "name": "TVC News",
+        "trust": 83,
+        "net": 74
+      },
+      {
+        "name": "Africa Independent Television",
+        "trust": 82,
+        "net": 73
+      }
+    ],
+    "most_used": [
+      {
+        "name": "BBC News",
+        "weekly": 52
+      },
+      {
+        "name": "The Punch",
+        "weekly": 49
+      },
+      {
+        "name": "Channels TV (24-hour news)",
+        "weekly": 49
+      },
+      {
+        "name": "BBC News online",
+        "weekly": 47
+      },
+      {
+        "name": "Legit.ng",
+        "weekly": 45
+      },
+      {
+        "name": "The Vanguard",
+        "weekly": 43
+      },
+      {
+        "name": "CNN",
+        "weekly": 43
+      },
+      {
+        "name": "Daily Trust",
+        "weekly": 42
+      }
+    ],
+    "year": 2025
+  },
+  "NLD": {
+    "trusted": [
+      {
+        "name": "NOS News",
+        "trust": 77,
+        "net": 67
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 73,
+        "net": 64
+      },
+      {
+        "name": "ANP",
+        "trust": 72,
+        "net": 62
+      },
+      {
+        "name": "RTL News",
+        "trust": 71,
+        "net": 60
+      },
+      {
+        "name": "NU (Nu.nl)",
+        "trust": 69,
+        "net": 59
+      },
+      {
+        "name": "Algemeen Dagblad (AD)",
+        "trust": 68,
+        "net": 57
+      },
+      {
+        "name": "Het Financieele Dagblad",
+        "trust": 66,
+        "net": 56
+      },
+      {
+        "name": "NRC",
+        "trust": 65,
+        "net": 53
+      }
+    ],
+    "most_used": [
+      {
+        "name": "NOS Nieuws (TV & radio)",
+        "weekly": 54
+      },
+      {
+        "name": "NU.nl",
+        "weekly": 39
+      },
+      {
+        "name": "NOS Nieuws online",
+        "weekly": 31
+      },
+      {
+        "name": "RTL Nieuws (incl. RTL Z and EditieNL)",
+        "weekly": 28
+      },
+      {
+        "name": "SBS Nieuws (Hart van Nederland)",
+        "weekly": 22
+      },
+      {
+        "name": "Algemeen Dagblad (AD) online",
+        "weekly": 22
+      },
+      {
+        "name": "Local or regional newspaper",
+        "weekly": 18
+      },
+      {
+        "name": "RTL Nieuws online",
+        "weekly": 17
+      }
+    ],
+    "year": 2025
+  },
+  "NOR": {
+    "trusted": [
+      {
+        "name": "NRK News",
+        "trust": 81,
+        "net": 72
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 77,
+        "net": 69
+      },
+      {
+        "name": "TV2 News",
+        "trust": 75,
+        "net": 64
+      },
+      {
+        "name": "Dagens Næringsliv",
+        "trust": 70,
+        "net": 61
+      },
+      {
+        "name": "Aftenposten",
+        "trust": 71,
+        "net": 60
+      },
+      {
+        "name": "Local radio news",
+        "trust": 66,
+        "net": 55
+      },
+      {
+        "name": "E24",
+        "trust": 64,
+        "net": 52
+      },
+      {
+        "name": "Bergens Tidende",
+        "trust": 61,
+        "net": 51
+      }
+    ],
+    "most_used": [
+      {
+        "name": "VG Nett",
+        "weekly": 61
+      },
+      {
+        "name": "NRK",
+        "weekly": 56
+      },
+      {
+        "name": "NRK News online",
+        "weekly": 51
+      },
+      {
+        "name": "TV2 News",
+        "weekly": 43
+      },
+      {
+        "name": "TV2 News online",
+        "weekly": 38
+      },
+      {
+        "name": "Dagbladet online",
+        "weekly": 34
+      },
+      {
+        "name": "Nettavisen.no",
+        "weekly": 27
+      },
+      {
+        "name": "Regional or local newspaper online",
+        "weekly": 27
+      }
+    ],
+    "year": 2025
+  },
+  "PER": {
+    "trusted": [
+      {
+        "name": "RPP News",
+        "trust": 63,
+        "net": 46
+      },
+      {
+        "name": "El Peruano",
+        "trust": 59,
+        "net": 42
+      },
+      {
+        "name": "El Comercio",
+        "trust": 57,
+        "net": 36
+      },
+      {
+        "name": "Canal N",
+        "trust": 55,
+        "net": 33
+      },
+      {
+        "name": "Gestión",
+        "trust": 53,
+        "net": 33
+      },
+      {
+        "name": "Latina News",
+        "trust": 55,
+        "net": 33
+      },
+      {
+        "name": "Exitosa",
+        "trust": 54,
+        "net": 31
+      },
+      {
+        "name": "La República",
+        "trust": 53,
+        "net": 30
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Latina News",
+        "weekly": 45
+      },
+      {
+        "name": "América News",
+        "weekly": 43
+      },
+      {
+        "name": "ATV News",
+        "weekly": 33
+      },
+      {
+        "name": "RPP News online",
+        "weekly": 24
+      },
+      {
+        "name": "RPP News (Radio Programas del Perú)",
+        "weekly": 23
+      },
+      {
+        "name": "Latina News online",
+        "weekly": 23
+      },
+      {
+        "name": "Diario Trome",
+        "weekly": 22
+      },
+      {
+        "name": "El Comercio online",
+        "weekly": 22
+      }
+    ],
+    "year": 2025
+  },
+  "PHL": {
+    "trusted": [
+      {
+        "name": "GMA Network",
+        "trust": 67,
+        "net": 56
+      },
+      {
+        "name": "Super Radyo DZBB (Super Balita)",
+        "trust": 61,
+        "net": 53
+      },
+      {
+        "name": "Manila Bulletin",
+        "trust": 62,
+        "net": 52
+      },
+      {
+        "name": "Philippine Daily Inquirer",
+        "trust": 63,
+        "net": 52
+      },
+      {
+        "name": "The Philippine Star",
+        "trust": 61,
+        "net": 51
+      },
+      {
+        "name": "TV5",
+        "trust": 61,
+        "net": 51
+      },
+      {
+        "name": "DZRH News",
+        "trust": 59,
+        "net": 49
+      },
+      {
+        "name": "TeleRadyo",
+        "trust": 57,
+        "net": 47
+      }
+    ],
+    "most_used": [
+      {
+        "name": "GMA News online",
+        "weekly": 52
+      },
+      {
+        "name": "GMA Network (24 Oras, Saksi, GTV)",
+        "weekly": 51
+      },
+      {
+        "name": "ABS-CBN News online",
+        "weekly": 44
+      },
+      {
+        "name": "ABS-CBN (TV Patrol, ANC, Kapamilya)",
+        "weekly": 40
+      },
+      {
+        "name": "Philippine Daily Inquirer online",
+        "weekly": 29
+      },
+      {
+        "name": "Philippine Daily Inquirer",
+        "weekly": 25
+      },
+      {
+        "name": "TV5 (Frontline Pilipinas, One PH, One News)",
+        "weekly": 23
+      },
+      {
+        "name": "Rappler",
+        "weekly": 23
+      }
+    ],
+    "year": 2025
+  },
+  "POL": {
+    "trusted": [
+      {
+        "name": "RMF FM",
+        "trust": 52,
+        "net": 35
+      },
+      {
+        "name": "Radio Zet",
+        "trust": 48,
+        "net": 30
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 47,
+        "net": 29
+      },
+      {
+        "name": "Polsat News",
+        "trust": 48,
+        "net": 27
+      },
+      {
+        "name": "WP.pl",
+        "trust": 42,
+        "net": 18
+      },
+      {
+        "name": "Interia",
+        "trust": 39,
+        "net": 16
+      },
+      {
+        "name": "Onet.pl",
+        "trust": 41,
+        "net": 13
+      },
+      {
+        "name": "Newsweek Polska",
+        "trust": 38,
+        "net": 11
+      }
+    ],
+    "most_used": [
+      {
+        "name": "TVN News (incl. TVN 24)",
+        "weekly": 36
+      },
+      {
+        "name": "Onet.pl",
+        "weekly": 35
+      },
+      {
+        "name": "RMF FM",
+        "weekly": 32
+      },
+      {
+        "name": "Polsat News",
+        "weekly": 29
+      },
+      {
+        "name": "WP.pl",
+        "weekly": 28
+      },
+      {
+        "name": "TVP News (public television)",
+        "weekly": 26
+      },
+      {
+        "name": "Radio Zet",
+        "weekly": 22
+      },
+      {
+        "name": "TVN24.pl",
+        "weekly": 22
+      }
+    ],
+    "year": 2025
+  },
+  "PRT": {
+    "trusted": [
+      {
+        "name": "RTP News",
+        "trust": 75,
+        "net": 66
+      },
+      {
+        "name": "Jornal de Notícias",
+        "trust": 74,
+        "net": 65
+      },
+      {
+        "name": "Expresso",
+        "trust": 73,
+        "net": 64
+      },
+      {
+        "name": "Rádio Comercial",
+        "trust": 72,
+        "net": 64
+      },
+      {
+        "name": "SIC News",
+        "trust": 73,
+        "net": 63
+      },
+      {
+        "name": "Público",
+        "trust": 71,
+        "net": 62
+      },
+      {
+        "name": "Rádio Renascença",
+        "trust": 71,
+        "net": 62
+      },
+      {
+        "name": "TSF",
+        "trust": 69,
+        "net": 59
+      }
+    ],
+    "most_used": [
+      {
+        "name": "SIC (incl. SIC Notícias)",
+        "weekly": 55
+      },
+      {
+        "name": "CNN Portugal",
+        "weekly": 35
+      },
+      {
+        "name": "RTP (public broadcaster)",
+        "weekly": 34
+      },
+      {
+        "name": "TVI News",
+        "weekly": 32
+      },
+      {
+        "name": "SIC online (incl. SIC Notícias online)",
+        "weekly": 27
+      },
+      {
+        "name": "Notícias ao Minuto",
+        "weekly": 25
+      },
+      {
+        "name": "Correio da Manhã (newspaper)",
+        "weekly": 22
+      },
+      {
+        "name": "RFM",
+        "weekly": 22
+      }
+    ],
+    "year": 2025
+  },
+  "ROU": {
+    "trusted": [
+      {
+        "name": "ProTV",
+        "trust": 59,
+        "net": 36
+      },
+      {
+        "name": "Radio România (public broadcaster)",
+        "trust": 55,
+        "net": 35
+      },
+      {
+        "name": "TVR (public broadcaster)",
+        "trust": 51,
+        "net": 27
+      },
+      {
+        "name": "Digi 24",
+        "trust": 51,
+        "net": 24
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 44,
+        "net": 21
+      },
+      {
+        "name": "Adevărul",
+        "trust": 45,
+        "net": 19
+      },
+      {
+        "name": "HotNews",
+        "trust": 46,
+        "net": 19
+      },
+      {
+        "name": "Știri pe surse",
+        "trust": 44,
+        "net": 18
+      }
+    ],
+    "most_used": [
+      {
+        "name": "ProTV",
+        "weekly": 49
+      },
+      {
+        "name": "Antena 1",
+        "weekly": 30
+      },
+      {
+        "name": "Digi24",
+        "weekly": 28
+      },
+      {
+        "name": "ProTV News online",
+        "weekly": 26
+      },
+      {
+        "name": "Realitatea Plus",
+        "weekly": 25
+      },
+      {
+        "name": "România TV",
+        "weekly": 24
+      },
+      {
+        "name": "Digi24 online",
+        "weekly": 22
+      },
+      {
+        "name": "Adevărul online",
+        "weekly": 19
+      }
+    ],
+    "year": 2025
+  },
+  "SGP": {
+    "trusted": [
+      {
+        "name": "MediaCorp Channel News Asia",
+        "trust": 74,
+        "net": 68
+      },
+      {
+        "name": "The Straits Times",
+        "trust": 75,
+        "net": 67
+      },
+      {
+        "name": "MediaCorp Channel 5 News",
+        "trust": 73,
+        "net": 66
+      },
+      {
+        "name": "MediaCorp Channel 8 News",
+        "trust": 70,
+        "net": 63
+      },
+      {
+        "name": "MediaCorp Radio News",
+        "trust": 68,
+        "net": 61
+      },
+      {
+        "name": "BBC News",
+        "trust": 65,
+        "net": 56
+      },
+      {
+        "name": "CNN",
+        "trust": 65,
+        "net": 55
+      },
+      {
+        "name": "Lianhe Zaobao",
+        "trust": 62,
+        "net": 52
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Channel News Asia online",
+        "weekly": 47
+      },
+      {
+        "name": "Mothership.sg",
+        "weekly": 46
+      },
+      {
+        "name": "Straits Times online",
+        "weekly": 41
+      },
+      {
+        "name": "The Straits Times",
+        "weekly": 33
+      },
+      {
+        "name": "MediaCorp Channel News Asia",
+        "weekly": 33
+      },
+      {
+        "name": "MediaCorp Channel 8 News",
+        "weekly": 23
+      },
+      {
+        "name": "MediaCorp Channel 5 News",
+        "weekly": 23
+      },
+      {
+        "name": "Yahoo! News",
+        "weekly": 21
+      }
+    ],
+    "year": 2025
+  },
+  "SRB": {
+    "trusted": [
+      {
+        "name": "TV N1",
+        "trust": 49,
+        "net": 19
+      },
+      {
+        "name": "Nova.rs",
+        "trust": 46,
+        "net": 15
+      },
+      {
+        "name": "TV Nova S",
+        "trust": 44,
+        "net": 12
+      },
+      {
+        "name": "Vreme",
+        "trust": 40,
+        "net": 11
+      },
+      {
+        "name": "Danas",
+        "trust": 40,
+        "net": 7
+      },
+      {
+        "name": "NIN",
+        "trust": 36,
+        "net": 1
+      },
+      {
+        "name": "TV Prva",
+        "trust": 34,
+        "net": -8
+      },
+      {
+        "name": "Radio-televizija Srbije (RTS)",
+        "trust": 34,
+        "net": -9
+      }
+    ],
+    "most_used": [
+      {
+        "name": "RTS News (TV & radio) (public broadcaster)",
+        "weekly": 42
+      },
+      {
+        "name": "N1",
+        "weekly": 40
+      },
+      {
+        "name": "N1 online",
+        "weekly": 32
+      },
+      {
+        "name": "Blic online",
+        "weekly": 30
+      },
+      {
+        "name": "TV Pink",
+        "weekly": 25
+      },
+      {
+        "name": "NovaS",
+        "weekly": 25
+      },
+      {
+        "name": "Blic",
+        "weekly": 23
+      },
+      {
+        "name": "Telegraf.rs",
+        "weekly": 23
+      }
+    ],
+    "year": 2025
+  },
+  "SVK": {
+    "trusted": [
+      {
+        "name": "TA3",
+        "trust": 51,
+        "net": 29
+      },
+      {
+        "name": "Rádio Expres",
+        "trust": 47,
+        "net": 26
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 45,
+        "net": 25
+      },
+      {
+        "name": "STVR/RTVS (public broadcaster)",
+        "trust": 48,
+        "net": 22
+      },
+      {
+        "name": "Hospodárske noviny",
+        "trust": 44,
+        "net": 21
+      },
+      {
+        "name": "TV JOJ",
+        "trust": 44,
+        "net": 15
+      },
+      {
+        "name": "Aktuality",
+        "trust": 42,
+        "net": 12
+      },
+      {
+        "name": "Pravda",
+        "trust": 38,
+        "net": 9
+      }
+    ],
+    "most_used": [
+      {
+        "name": "TV Markíza",
+        "weekly": 41
+      },
+      {
+        "name": "TV JOJ",
+        "weekly": 39
+      },
+      {
+        "name": "STVR/RTVS (public broadcaster)",
+        "weekly": 37
+      },
+      {
+        "name": "aktuality.sk",
+        "weekly": 34
+      },
+      {
+        "name": "Rádio Expres",
+        "weekly": 27
+      },
+      {
+        "name": "TA3",
+        "weekly": 24
+      },
+      {
+        "name": "topky.sk",
+        "weekly": 23
+      },
+      {
+        "name": "tvnoviny.sk",
+        "weekly": 18
+      }
+    ],
+    "year": 2025
+  },
+  "SWE": {
+    "trusted": [
+      {
+        "name": "Sveriges Radio (SR) News",
+        "trust": 76,
+        "net": 63
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 73,
+        "net": 62
+      },
+      {
+        "name": "Sveriges Television (SVT) News",
+        "trust": 76,
+        "net": 62
+      },
+      {
+        "name": "Dagens Industri",
+        "trust": 69,
+        "net": 58
+      },
+      {
+        "name": "Dagens Nyheter",
+        "trust": 69,
+        "net": 54
+      },
+      {
+        "name": "Svenska Dagbladet",
+        "trust": 67,
+        "net": 53
+      },
+      {
+        "name": "Göteborgs-Posten",
+        "trust": 60,
+        "net": 46
+      },
+      {
+        "name": "TV4 News",
+        "trust": 62,
+        "net": 45
+      }
+    ],
+    "most_used": [
+      {
+        "name": "SVT News (public television)",
+        "weekly": 51
+      },
+      {
+        "name": "TV4",
+        "weekly": 46
+      },
+      {
+        "name": "Aftonbladet online",
+        "weekly": 44
+      },
+      {
+        "name": "SVT News online",
+        "weekly": 37
+      },
+      {
+        "name": "SR News (public radio)",
+        "weekly": 33
+      },
+      {
+        "name": "Expressen online",
+        "weekly": 31
+      },
+      {
+        "name": "TV4 News online",
+        "weekly": 21
+      },
+      {
+        "name": "Regional or local newspaper",
+        "weekly": 20
+      }
+    ],
+    "year": 2025
+  },
+  "THA": {
+    "trusted": [
+      {
+        "name": "Channel 7 HD",
+        "trust": 74,
+        "net": 69
+      },
+      {
+        "name": "Amarin",
+        "trust": 73,
+        "net": 67
+      },
+      {
+        "name": "Thai PBS (public broadcaster)",
+        "trust": 72,
+        "net": 66
+      },
+      {
+        "name": "Workpoint TV",
+        "trust": 72,
+        "net": 66
+      },
+      {
+        "name": "PPTV",
+        "trust": 70,
+        "net": 64
+      },
+      {
+        "name": "MCOT News Network",
+        "trust": 69,
+        "net": 63
+      },
+      {
+        "name": "Matichon",
+        "trust": 69,
+        "net": 62
+      },
+      {
+        "name": "Thai Rath",
+        "trust": 70,
+        "net": 62
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Thai Rath (incl. TV 32 & newspaper)",
+        "weekly": 53
+      },
+      {
+        "name": "Thai Rath online",
+        "weekly": 47
+      },
+      {
+        "name": "Channel 3 HD",
+        "weekly": 36
+      },
+      {
+        "name": "Amarin TV HD 34",
+        "weekly": 29
+      },
+      {
+        "name": "Khaosod online",
+        "weekly": 29
+      },
+      {
+        "name": "Channel 7 HD",
+        "weekly": 28
+      },
+      {
+        "name": "Channel One 31",
+        "weekly": 24
+      },
+      {
+        "name": "Workpoint TV23",
+        "weekly": 24
+      }
+    ],
+    "year": 2025
+  },
+  "TUR": {
+    "trusted": [
+      {
+        "name": "NOW TV News",
+        "trust": 61,
+        "net": 39
+      },
+      {
+        "name": "Cumhuriyet",
+        "trust": 52,
+        "net": 28
+      },
+      {
+        "name": "Halk TV",
+        "trust": 53,
+        "net": 27
+      },
+      {
+        "name": "NTV News",
+        "trust": 52,
+        "net": 27
+      },
+      {
+        "name": "Sözcü TV",
+        "trust": 54,
+        "net": 27
+      },
+      {
+        "name": "Habertürk",
+        "trust": 51,
+        "net": 25
+      },
+      {
+        "name": "CNN Türk",
+        "trust": 50,
+        "net": 21
+      },
+      {
+        "name": "Milliyet",
+        "trust": 42,
+        "net": 10
+      }
+    ],
+    "most_used": [
+      {
+        "name": "NowTV News (formerly Fox)",
+        "weekly": 44
+      },
+      {
+        "name": "CNN Türk",
+        "weekly": 27
+      },
+      {
+        "name": "Sondakika.com",
+        "weekly": 27
+      },
+      {
+        "name": "Fox TV News online",
+        "weekly": 26
+      },
+      {
+        "name": "Show TV",
+        "weekly": 25
+      },
+      {
+        "name": "Kanal D News",
+        "weekly": 23
+      },
+      {
+        "name": "ATV News",
+        "weekly": 23
+      },
+      {
+        "name": "Habertürk TV",
+        "weekly": 23
+      }
+    ],
+    "year": 2025
+  },
+  "TWN": {
+    "trusted": [
+      {
+        "name": "Business Weekly",
+        "trust": 57,
+        "net": 46
+      },
+      {
+        "name": "CommonWealth Magazine",
+        "trust": 58,
+        "net": 46
+      },
+      {
+        "name": "Economic Daily",
+        "trust": 56,
+        "net": 45
+      },
+      {
+        "name": "TVBS News",
+        "trust": 54,
+        "net": 39
+      },
+      {
+        "name": "Public Television Service (PTS)",
+        "trust": 53,
+        "net": 37
+      },
+      {
+        "name": "Eastern Broadcasting Company (EBC) News",
+        "trust": 49,
+        "net": 32
+      },
+      {
+        "name": "TTV News",
+        "trust": 48,
+        "net": 32
+      },
+      {
+        "name": "United Daily",
+        "trust": 48,
+        "net": 32
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Yahoo! News",
+        "weekly": 44
+      },
+      {
+        "name": "ETtoday online",
+        "weekly": 34
+      },
+      {
+        "name": "TVBS News online",
+        "weekly": 26
+      },
+      {
+        "name": "Easter Broadcasting Company News online",
+        "weekly": 23
+      },
+      {
+        "name": "Sanlih E-Television News online",
+        "weekly": 18
+      },
+      {
+        "name": "Liberty Times online",
+        "weekly": 17
+      },
+      {
+        "name": "Taiwan Television News online",
+        "weekly": 15
+      },
+      {
+        "name": "Storm Media",
+        "weekly": 15
+      }
+    ],
+    "year": 2025
+  },
+  "USA": {
+    "trusted": [
+      {
+        "name": "Local television news",
+        "trust": 59,
+        "net": 41
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 55,
+        "net": 36
+      },
+      {
+        "name": "BBC",
+        "trust": 52,
+        "net": 30
+      },
+      {
+        "name": "Wall Street Journal",
+        "trust": 46,
+        "net": 21
+      },
+      {
+        "name": "CBS News",
+        "trust": 48,
+        "net": 18
+      },
+      {
+        "name": "USA Today",
+        "trust": 44,
+        "net": 18
+      },
+      {
+        "name": "ABC News",
+        "trust": 47,
+        "net": 17
+      },
+      {
+        "name": "New York Times",
+        "trust": 47,
+        "net": 17
+      }
+    ],
+    "most_used": [
+      {
+        "name": "Fox News",
+        "weekly": 32
+      },
+      {
+        "name": "CNN",
+        "weekly": 28
+      },
+      {
+        "name": "Local television news",
+        "weekly": 27
+      },
+      {
+        "name": "CNN online",
+        "weekly": 23
+      },
+      {
+        "name": "Fox News online",
+        "weekly": 22
+      },
+      {
+        "name": "ABC News",
+        "weekly": 19
+      },
+      {
+        "name": "CBS News",
+        "weekly": 19
+      },
+      {
+        "name": "Yahoo! News",
+        "weekly": 18
+      }
+    ],
+    "year": 2025
+  },
+  "ZAF": {
+    "trusted": [
+      {
+        "name": "News24",
+        "trust": 81,
+        "net": 73
+      },
+      {
+        "name": "eNCA",
+        "trust": 80,
+        "net": 72
+      },
+      {
+        "name": "BBC News",
+        "trust": 75,
+        "net": 63
+      },
+      {
+        "name": "SABC News (public broadcaster)",
+        "trust": 75,
+        "net": 63
+      },
+      {
+        "name": "Sunday Times",
+        "trust": 73,
+        "net": 62
+      },
+      {
+        "name": "The Citizen",
+        "trust": 68,
+        "net": 57
+      },
+      {
+        "name": "Mail & Guardian",
+        "trust": 67,
+        "net": 55
+      },
+      {
+        "name": "Regional or local newspaper",
+        "trust": 67,
+        "net": 54
+      }
+    ],
+    "most_used": [
+      {
+        "name": "News24",
+        "weekly": 58
+      },
+      {
+        "name": "SABC News (incl SABC 1,2,3)",
+        "weekly": 46
+      },
+      {
+        "name": "eNCA online",
+        "weekly": 45
+      },
+      {
+        "name": "eNCA",
+        "weekly": 42
+      },
+      {
+        "name": "SABC News online",
+        "weekly": 40
+      },
+      {
+        "name": "Local radio news",
+        "weekly": 25
+      },
+      {
+        "name": "Sunday Times",
+        "weekly": 25
+      },
+      {
+        "name": "Daily Sun online",
+        "weekly": 25
+      }
+    ],
+    "year": 2025
+  }
+}

@@ -1,0 +1,92 @@
+{
+ "population.total": {
+  "source_type": "World Bank",
+  "cadence": "annual",
+  "stakes": "med",
+  "gate": true
+ },
+ "population.urbanization_pct": {
+  "source_type": "World Bank",
+  "cadence": "annual",
+  "stakes": "med",
+  "gate": true
+ },
+ "internet.users_pct": {
+  "source_type": "World Bank/ITU",
+  "cadence": "annual",
+  "stakes": "high",
+  "gate": true
+ },
+ "gdp_per_capita": {
+  "source_type": "World Bank/IMF",
+  "cadence": "annual",
+  "stakes": "med",
+  "gate": true
+ },
+ "communication_environment.press_freedom": {
+  "source_type": "RSF",
+  "cadence": "annual",
+  "stakes": "high",
+  "gate": true
+ },
+ "legal_framework.artemis_accords": {
+  "source_type": "NASA",
+  "cadence": "quarterly",
+  "stakes": "low",
+  "gate": true
+ },
+ "legal_framework.mtcr": {
+  "source_type": "MTCR",
+  "cadence": "quarterly",
+  "stakes": "low",
+  "gate": true
+ },
+ "legal_framework.hcoc": {
+  "source_type": "HCoC",
+  "cadence": "quarterly",
+  "stakes": "low",
+  "gate": true
+ },
+ "legal_framework.un_treaties.moon_1979": {
+  "source_type": "UNOOSA",
+  "cadence": "quarterly",
+  "stakes": "low",
+  "gate": true
+ },
+ "demographics.literacy_pct": {
+  "source_type": "World Bank/UNESCO",
+  "cadence": "annual",
+  "stakes": "low",
+  "gate": true
+ },
+ "communities": {
+  "source_type": "national census / MRG",
+  "cadence": "5y",
+  "stakes": "low",
+  "gate": true
+ },
+ "space_support.support_level_estimate": {
+  "source_type": "national/regional surveys",
+  "cadence": "4y",
+  "stakes": "med",
+  "gate": true
+ },
+ "trust.institutional_trust": {
+  "source_type": "Gallup/WVS/barometers",
+  "cadence": "4y",
+  "stakes": "high",
+  "gate": true
+ },
+ "trust.science_trust": {
+  "source_type": "Wellcome/OWID",
+  "cadence": "4y",
+  "stakes": "high",
+  "gate": true
+ },
+ "trust.media_trust": {
+  "source_type": "Reuters DNR/Edelman",
+  "cadence": "4y",
+  "stakes": "high",
+  "gate": true
+ }
+}

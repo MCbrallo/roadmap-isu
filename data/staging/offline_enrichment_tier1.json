@@ -1,0 +1,82 @@
+{
+  "USA_private_company_spacex": {
+    "country_iso3": "USA", "name": "SpaceX", "stakeholder_type": "private_company", "subtype": "upstream",
+    "description_short": "Leading commercial launch provider and spacecraft manufacturer.", "official_website": "https://www.spacex.com",
+    "priority_score": 100, "relevance_score": 100, "public_visibility_score": 100, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 9
+  },
+  "USA_private_company_blueorigin": {
+    "country_iso3": "USA", "name": "Blue Origin", "stakeholder_type": "private_company", "subtype": "upstream",
+    "description_short": "Aerospace manufacturer and sub-orbital spaceflight services company.", "official_website": "https://www.blueorigin.com",
+    "priority_score": 90, "relevance_score": 95, "public_visibility_score": 85, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 9
+  },
+  "USA_academia_mit": {
+    "country_iso3": "USA", "name": "MIT AeroAstro", "stakeholder_type": "academia", "subtype": "university",
+    "description_short": "World-leading aerospace engineering program and space research institution.", "official_website": "https://aeroastro.mit.edu",
+    "priority_score": 85, "relevance_score": 100, "public_visibility_score": 75, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 8
+  },
+  "GBR_private_company_oneweb": {
+    "country_iso3": "GBR", "name": "Eutelsat OneWeb", "stakeholder_type": "private_company", "subtype": "downstream",
+    "description_short": "Global communications network powered from space, headquartered in London.", "official_website": "https://oneweb.net",
+    "priority_score": 90, "relevance_score": 90, "public_visibility_score": 80, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 8
+  },
+  "GBR_private_company_surreysatellite": {
+    "country_iso3": "GBR", "name": "Surrey Satellite Technology Ltd (SSTL)", "stakeholder_type": "private_company", "subtype": "upstream",
+    "description_short": "Leading manufacturer of small satellites, spin-off from University of Surrey.", "official_website": "https://www.sstl.co.uk",
+    "priority_score": 85, "relevance_score": 95, "public_visibility_score": 60, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 8
+  },
+  "DEU_private_company_ohb": {
+    "country_iso3": "DEU", "name": "OHB SE", "stakeholder_type": "private_company", "subtype": "upstream",
+    "description_short": "European multinational technology corporation primarily focused on space systems.", "official_website": "https://www.ohb.de",
+    "priority_score": 85, "relevance_score": 95, "public_visibility_score": 50, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 8
+  },
+  "DEU_academia_dlr": {
+    "country_iso3": "DEU", "name": "Max Planck Institute for Extraterrestrial Physics", "stakeholder_type": "academia", "subtype": "research_institute",
+    "description_short": "Premier German research institute for astrophysics and space exploration.", "official_website": "https://www.mpe.mpg.de",
+    "priority_score": 80, "relevance_score": 95, "public_visibility_score": 40, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 7
+  },
+  "JPN_private_company_mitsubishi": {
+    "country_iso3": "JPN", "name": "Mitsubishi Heavy Industries Aerospace", "stakeholder_type": "private_company", "subtype": "upstream",
+    "description_short": "Primary launch vehicle provider (H-IIA, H3) for the Japanese space agency.", "official_website": "https://www.mhi.com/products/space",
+    "priority_score": 95, "relevance_score": 100, "public_visibility_score": 85, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 9
+  },
+  "JPN_academia_isass": {
+    "country_iso3": "JPN", "name": "Institute of Space and Astronautical Science (ISAS)", "stakeholder_type": "academia", "subtype": "research_institute",
+    "description_short": "National research organization for space science in Japan, part of JAXA.", "official_website": "https://www.isas.jaxa.jp",
+    "priority_score": 90, "relevance_score": 100, "public_visibility_score": 60, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 8
+  },
+  "CHN_private_company_casc": {
+    "country_iso3": "CHN", "name": "China Aerospace Science and Technology Corporation (CASC)", "stakeholder_type": "private_company", "subtype": "upstream",
+    "description_short": "State-owned primary contractor for the Chinese space program.", "official_website": "http://english.spacechina.com",
+    "priority_score": 100, "relevance_score": 100, "public_visibility_score": 90, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 9
+  },
+  "IND_academia_iist": {
+    "country_iso3": "IND", "name": "Indian Institute of Space Science and Technology (IIST)", "stakeholder_type": "academia", "subtype": "university",
+    "description_short": "Asia's first space university, directly functioning under the Department of Space.", "official_website": "https://www.iist.ac.in",
+    "priority_score": 85, "relevance_score": 100, "public_visibility_score": 60, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 8
+  },
+  "IND_private_company_godrej": {
+    "country_iso3": "IND", "name": "Godrej Aerospace", "stakeholder_type": "private_company", "subtype": "upstream",
+    "description_short": "Key manufacturer of liquid propulsion engines for ISRO launch vehicles.", "official_website": "https://www.godrej.com/godrej-aerospace",
+    "priority_score": 80, "relevance_score": 95, "public_visibility_score": 75, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 7
+  },
+  "ITA_private_company_avio": {
+    "country_iso3": "ITA", "name": "Avio S.p.A.", "stakeholder_type": "private_company", "subtype": "upstream",
+    "description_short": "Italian aerospace manufacturer, prime contractor for the Vega launch vehicle family.", "official_website": "https://www.avio.com",
+    "priority_score": 90, "relevance_score": 100, "public_visibility_score": 60, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 9
+  },
+  "CAN_private_company_mdacorporation": {
+    "country_iso3": "CAN", "name": "MDA Space", "stakeholder_type": "private_company", "subtype": "upstream",
+    "description_short": "Iconic Canadian space technology company, creator of the Canadarm.", "official_website": "https://mda.space",
+    "priority_score": 95, "relevance_score": 100, "public_visibility_score": 85, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 9
+  },
+  "AUS_private_company_optus": {
+    "country_iso3": "AUS", "name": "Optus Satellite", "stakeholder_type": "private_company", "subtype": "downstream",
+    "description_short": "Largest owner and operator of satellites in Australia.", "official_website": "https://www.optus.com.au/about/network/satellite",
+    "priority_score": 85, "relevance_score": 85, "public_visibility_score": 90, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 8
+  },
+  "ARG_private_company_invap": {
+    "country_iso3": "ARG", "name": "INVAP", "stakeholder_type": "private_company", "subtype": "upstream",
+    "description_short": "Argentine high-technology company, designer and builder of ARSAT and SAOCOM satellites.", "official_website": "https://www.invap.com.ar",
+    "priority_score": 90, "relevance_score": 100, "public_visibility_score": 80, "confidence_score": 100, "verification_status": "verified", "skm_box_primary": 9
+  }
+}

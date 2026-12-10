@@ -1,0 +1,93 @@
+{
+  "GRC_government_hellenicspacecenter": {
+    "country_iso3": "GRC",
+    "name": "Hellenic Space Center",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Greece's national space agency, responsible for coordinating and implementing the country's space policy and programs. It is supervised by the Ministry of Digital Governance.",
+    "official_website": "https://hsc.gov.gr/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "GRC_government_ministryofdigitalgovernance": {
+    "country_iso3": "GRC",
+    "name": "Ministry of Digital Governance",
+    "stakeholder_type": "government",
+    "subtype": "supervising_ministry",
+    "description_short": "The government ministry responsible for Greece's digital transformation, including the oversight of the Hellenic Space Center and the national space strategy.",
+    "official_website": "https://mindigital.gr/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "GRC_industry_hellenicaerospaceindustryhai": {
+    "country_iso3": "GRC",
+    "name": "Hellenic Aerospace Industry (HAI)",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_and_defense_company",
+    "description_short": "The leading state-owned aerospace and defense company in Greece, involved in the manufacturing, repair, and overhaul of aircraft and electronics, with increasing participation in space-related projects, including satellite assembly, integration, and testing.",
+    "official_website": "https://www.haicorp.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "GRC_industry_hellenicassociationofspaceindustryhasi": {
+    "country_iso3": "GRC",
+    "name": "Hellenic Association of Space Industry (HASI)",
+    "stakeholder_type": "industry",
+    "subtype": "industry_association",
+    "description_short": "A non-profit organization representing the majority of Greek companies active in the space technology and applications sector, aiming to promote their participation in European and international space programs.",
+    "official_website": "https://hellenic-asi.org/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "GRC_academia_nationalandkapodistrianuniversityofathensdepartmentofaerospacescienceandtechnology": {
+    "country_iso3": "GRC",
+    "name": "National and Kapodistrian University of Athens, Department of Aerospace Science and Technology",
+    "stakeholder_type": "academia",
+    "subtype": "university_department",
+    "description_short": "A dedicated university department offering undergraduate and postgraduate studies in aerospace science and technology, with a focus on space missions, satellite systems, and related applications.",
+    "official_website": "https://www.aerospace.uoa.gr/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "GRC_academia_universityofpatrasdepartmentofmechanicalengineeringandaeronautics": {
+    "country_iso3": "GRC",
+    "name": "University of Patras, Department of Mechanical Engineering and Aeronautics",
+    "stakeholder_type": "academia",
+    "subtype": "university_department",
+    "description_short": "A major university department in Greece with a long-standing program in mechanical engineering and a specialization in aeronautics, involved in aerospace research and education.",
+    "official_website": "https://www.mead.upatras.gr/en/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "GRC_government_hellenicnationaldefencegeneralstaffspacedirectorate": {
+    "country_iso3": "GRC",
+    "name": "Hellenic National Defence General Staff - Space Directorate",
+    "stakeholder_type": "government",
+    "subtype": "military_space_branch",
+    "description_short": "The dedicated directorate within the Hellenic National Defence General Staff responsible for space-related matters, including the operational needs of national defense in the space domain and participation in joint space operations.",
+    "official_website": "https://www.geetha.mil.gr/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 65,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

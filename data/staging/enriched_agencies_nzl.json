@@ -1,0 +1,93 @@
+{
+  "NZL_government_newzealandspaceagency": {
+    "country_iso3": "NZL",
+    "name": "New Zealand Space Agency",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The lead government agency for space policy, regulation, and sector development in New Zealand, operating within the Ministry of Business, Innovation and Employment.",
+    "official_website": "https://www.mbie.govt.nz/science-and-technology/space/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NZL_commercial_rocketlab": {
+    "country_iso3": "NZL",
+    "name": "Rocket Lab",
+    "stakeholder_type": "commercial",
+    "subtype": "launch_provider",
+    "description_short": "A major aerospace manufacturer and launch service provider, known for its Electron orbital rocket for small satellites and the development of the reusable Neutron rocket.",
+    "official_website": "https://www.rocketlabusa.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 95,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NZL_commercial_dawnaerospace": {
+    "country_iso3": "NZL",
+    "name": "Dawn Aerospace",
+    "stakeholder_type": "commercial",
+    "subtype": "spacecraft_propulsion_launch_vehicle",
+    "description_short": "A space transportation company developing reusable suborbital spaceplanes and in-space propulsion systems for satellites with non-toxic propellants.",
+    "official_website": "https://www.dawnaerospace.com/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "NZL_commercial_keaaerospace": {
+    "country_iso3": "NZL",
+    "name": "Kea Aerospace",
+    "stakeholder_type": "commercial",
+    "subtype": "aerospace_manufacturer",
+    "description_short": "A company developing a solar-powered, remotely piloted aircraft for stratospheric flight to acquire high-resolution aerial imagery and data.",
+    "official_website": "https://www.keaaerospace.com/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "NZL_academic_universityofauckland": {
+    "country_iso3": "NZL",
+    "name": "University of Auckland",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "Hosts Te Pūnaha Ātea - Auckland Space Institute, a multidisciplinary center for space science and engineering with capabilities in space mission development and satellite technology.",
+    "official_website": "https://www.auckland.ac.nz/en/science/our-research/research-institutes-and-centres/te-punaha-atea-space-institute.html",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NZL_academic_universityofcanterbury": {
+    "country_iso3": "NZL",
+    "name": "University of Canterbury",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "Offers dedicated aerospace engineering programs and is a hub for aerospace research and innovation, with collaborations with major industry players.",
+    "official_website": "https://www.canterbury.ac.nz/engineering/schools/mechanical/research/aerospace-engineering/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NZL_ngo_xerraearthobservationinstitute": {
+    "country_iso3": "NZL",
+    "name": "Xerra Earth Observation Institute",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_research",
+    "description_short": "Formerly the Centre for Space Science Technology, this institute focuses on Earth observation, remote sensing technologies, and developing products and services from satellite data.",
+    "official_website": "https://www.xerra.nz/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

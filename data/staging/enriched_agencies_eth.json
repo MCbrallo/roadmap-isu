@@ -1,0 +1,91 @@
+{
+  "ETH_government_spacescienceandgeospatialinstitutessgi": {
+    "country_iso3": "ETH",
+    "name": "Space Science and Geospatial Institute (SSGI)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Ethiopia's primary governmental body for space science, satellite technology, and geospatial information, formed by the merger of the Ethiopian Space Science and Technology Institute (ESSTI) and the Ethiopian Geospatial Information Institute (EGII).",
+    "official_website": "https://ssgi.gov.et/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ETH_company_ethiopianairlinesgroup": {
+    "country_iso3": "ETH",
+    "name": "Ethiopian Airlines Group",
+    "stakeholder_type": "company",
+    "subtype": "major_aerospace_company",
+    "description_short": "The state-owned national airline of Ethiopia, with significant and growing MRO (Maintenance, Repair, and Overhaul) capabilities and a focus on modernizing its fleet with advanced aircraft.",
+    "official_website": "https://www.ethiopianairlines.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ETH_company_skywinaeronauticsindustry": {
+    "country_iso3": "ETH",
+    "name": "SkyWin Aeronautics Industry",
+    "stakeholder_type": "company",
+    "subtype": "major_aerospace_company",
+    "description_short": "A government-owned company specializing in the manufacturing of unmanned aerial vehicles (UAVs) for both civilian and military applications, inaugurated in March 2025.",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ETH_company_geospatialanalyticalservicesgeosas": {
+    "country_iso3": "ETH",
+    "name": "Geospatial Analytical Services (GeoSAS)",
+    "stakeholder_type": "company",
+    "subtype": "downstream_company",
+    "description_short": "A private consulting company established in 2007 that specializes in the acquisition, processing, analysis, and synthesis of geospatial data using GIS and Remote Sensing for various applications.",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "ETH_university_addisababauniversityaau": {
+    "country_iso3": "ETH",
+    "name": "Addis Ababa University (AAU)",
+    "stakeholder_type": "university",
+    "subtype": "research_university",
+    "description_short": "Ethiopia's oldest and largest university, with its Addis Ababa Institute of Technology (AAiT) offering programs in engineering and being involved in national aviation development initiatives.",
+    "official_website": "http://www.aau.edu.et/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ETH_university_ethiopianaviationuniversity": {
+    "country_iso3": "ETH",
+    "name": "Ethiopian Aviation University",
+    "stakeholder_type": "university",
+    "subtype": "specialized_university",
+    "description_short": "A subsidiary of Ethiopian Airlines, this institution was upgraded from an academy to a university and offers undergraduate and postgraduate programs in aeronautical engineering, aircraft maintenance, and aviation management.",
+    "official_website": "https://www.eau.edu.et/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ETH_ngo_ethiopianspacesciencesocietyesss": {
+    "country_iso3": "ETH",
+    "name": "Ethiopian Space Science Society (ESSS)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_society",
+    "description_short": "A non-profit organization established in 2004 with a large membership base, instrumental in the establishment of the Entoto Observatory and promoting space science and technology in Ethiopia.",
+    "official_website": "https://esss.org.et/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

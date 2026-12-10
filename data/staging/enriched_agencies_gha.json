@@ -1,0 +1,80 @@
+{
+  "GHA_government_ghanaspacescienceandtechnologyinstitutegssti": {
+    "country_iso3": "GHA",
+    "name": "Ghana Space Science and Technology Institute (GSSTI)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The primary national body in Ghana for space science and technology, responsible for research, coordination of space activities, and the planned transition into the Ghana Space Agency.",
+    "official_website": "https://gssti.org/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "GHA_government_ministryofenvironmentsciencetechnologyandinnovationmesti": {
+    "country_iso3": "GHA",
+    "name": "Ministry of Environment, Science, Technology and Innovation (MESTI)",
+    "stakeholder_type": "government",
+    "subtype": "supervising_ministry",
+    "description_short": "The government ministry that oversees the Ghana Space Science and Technology Institute (GSSTI) and is responsible for formulating national policies related to science and technology, including space.",
+    "official_website": "https://mesti.gov.gh/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "GHA_company_ayejiaerospace": {
+    "country_iso3": "GHA",
+    "name": "Ayeji Aerospace",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A private Ghanaian-based aerospace company focused on developing launch systems, satellite constellations for earth observation and internet connectivity, and lunar exploration missions.",
+    "official_website": "https://www.ayejiaerospace.com/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "GHA_university_allnationsuniversityspacesystemstechnologylaboratoryanusstl": {
+    "country_iso3": "GHA",
+    "name": "All Nations University - Space Systems Technology Laboratory (ANU-SSTL)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_development",
+    "description_short": "A private university with a dedicated space systems technology laboratory that developed and launched Ghana's first satellite, GhanaSat-1, and is involved in the development of subsequent satellites.",
+    "official_website": "https://anusstl.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "GHA_university_kwamenkrumahuniversityofscienceandtechnologyknust": {
+    "country_iso3": "GHA",
+    "name": "Kwame Nkrumah University of Science and Technology (KNUST)",
+    "stakeholder_type": "university",
+    "subtype": "academic_program",
+    "description_short": "A leading public university in Ghana that offers undergraduate and postgraduate programs in Aerospace Engineering through its College of Engineering.",
+    "official_website": "https://www.knust.edu.gh/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "GHA_government_ghanaairforce": {
+    "country_iso3": "GHA",
+    "name": "Ghana Air Force",
+    "stakeholder_type": "government",
+    "subtype": "military",
+    "description_short": "The aerial warfare branch of the Ghana Armed Forces, which has a vested interest in aerospace technology and collaborates with academic institutions like the University of Ghana for aerospace engineering training.",
+    "official_website": "https://airforce.mil.gh/about-us",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

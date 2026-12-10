@@ -1,0 +1,916 @@
+{
+  "_meta": {
+    "source": "Reuters Institute Digital News Report 2025",
+    "publisher": "Reuters Institute for the Study of Journalism, University of Oxford",
+    "license": "CC BY 4.0",
+    "url": "https://www.digitalnewsreport.org/",
+    "citation": "Reuters Institute Digital News Report 2025 (CC BY 4.0)",
+    "note": "Percentage of respondents who use each platform FOR NEWS (and, where available, for any purpose). 48 markets surveyed by YouGov; honest gap elsewhere.",
+    "fields": {
+      "platforms_for_news": "% using the platform for news",
+      "platforms_for_all": "% using the platform for any purpose"
+    }
+  },
+  "ARG": {
+    "platforms_for_news": {
+      "facebook": 38,
+      "instagram": 35,
+      "youtube": 28,
+      "whatsapp": 27,
+      "tiktok": 17,
+      "x": 12
+    },
+    "platforms_for_all": {
+      "facebook": 62,
+      "instagram": 61,
+      "youtube": 65,
+      "whatsapp": 75,
+      "tiktok": 35,
+      "x": 18
+    },
+    "year": 2025
+  },
+  "AUS": {
+    "platforms_for_news": {
+      "facebook": 38,
+      "youtube": 29,
+      "instagram": 19,
+      "x": 16,
+      "tiktok": 14,
+      "whatsapp": 13
+    },
+    "platforms_for_all": {
+      "facebook": 71,
+      "youtube": 59,
+      "instagram": 46,
+      "x": 21,
+      "tiktok": 27,
+      "whatsapp": 36
+    },
+    "year": 2025
+  },
+  "AUT": {
+    "platforms_for_news": {
+      "facebook": 22,
+      "youtube": 20,
+      "whatsapp": 19,
+      "instagram": 16,
+      "tiktok": 8,
+      "x": 7
+    },
+    "platforms_for_all": {
+      "facebook": 48,
+      "youtube": 51,
+      "whatsapp": 71,
+      "instagram": 39,
+      "tiktok": 18,
+      "x": 12
+    },
+    "year": 2025
+  },
+  "BEL": {
+    "platforms_for_news": {
+      "facebook": 31,
+      "youtube": 14,
+      "instagram": 14,
+      "whatsapp": 11,
+      "messenger": 8,
+      "tiktok": 8
+    },
+    "platforms_for_all": {
+      "facebook": 67,
+      "youtube": 49,
+      "instagram": 41,
+      "whatsapp": 60,
+      "messenger": 43,
+      "tiktok": 19
+    },
+    "year": 2025
+  },
+  "BGR": {
+    "platforms_for_news": {
+      "facebook": 57,
+      "youtube": 30,
+      "tiktok": 15,
+      "viber": 14,
+      "messenger": 11,
+      "instagram": 9
+    },
+    "year": 2025
+  },
+  "BRA": {
+    "platforms_for_news": {
+      "youtube": 37,
+      "instagram": 37,
+      "whatsapp": 36,
+      "facebook": 28,
+      "tiktok": 18,
+      "x": 9
+    },
+    "platforms_for_all": {
+      "youtube": 64,
+      "instagram": 61,
+      "whatsapp": 71,
+      "facebook": 52,
+      "tiktok": 33,
+      "x": 16
+    },
+    "year": 2025
+  },
+  "CAN": {
+    "platforms_for_news": {
+      "youtube": 28,
+      "facebook": 25,
+      "instagram": 13,
+      "x": 11,
+      "messenger": 10,
+      "whatsapp": 10
+    },
+    "platforms_for_all": {
+      "youtube": 59,
+      "facebook": 62,
+      "instagram": 37,
+      "x": 18,
+      "messenger": 40,
+      "whatsapp": 29
+    },
+    "year": 2025
+  },
+  "CHE": {
+    "platforms_for_news": {
+      "whatsapp": 26,
+      "youtube": 26,
+      "facebook": 22,
+      "instagram": 20,
+      "tiktok": 14,
+      "x": 10
+    },
+    "platforms_for_all": {
+      "whatsapp": 76,
+      "youtube": 60,
+      "facebook": 51,
+      "instagram": 48,
+      "tiktok": 25,
+      "x": 16
+    },
+    "year": 2025
+  },
+  "CHL": {
+    "platforms_for_news": {
+      "facebook": 40,
+      "instagram": 32,
+      "youtube": 26,
+      "whatsapp": 26,
+      "tiktok": 23,
+      "x": 12
+    },
+    "platforms_for_all": {
+      "facebook": 65,
+      "instagram": 58,
+      "youtube": 62,
+      "whatsapp": 70,
+      "tiktok": 45,
+      "x": 19
+    },
+    "year": 2025
+  },
+  "COL": {
+    "platforms_for_news": {
+      "facebook": 47,
+      "whatsapp": 35,
+      "youtube": 34,
+      "instagram": 28,
+      "tiktok": 27,
+      "x": 13
+    },
+    "platforms_for_all": {
+      "facebook": 68,
+      "whatsapp": 73,
+      "youtube": 67,
+      "instagram": 54,
+      "tiktok": 49,
+      "x": 20
+    },
+    "year": 2025
+  },
+  "CZE": {
+    "platforms_for_news": {
+      "facebook": 32,
+      "youtube": 19,
+      "whatsapp": 14,
+      "instagram": 14,
+      "messenger": 8,
+      "x": 7
+    },
+    "platforms_for_all": {
+      "facebook": 66,
+      "youtube": 60,
+      "whatsapp": 58,
+      "instagram": 38,
+      "messenger": 43,
+      "x": 12
+    },
+    "year": 2025
+  },
+  "DEU": {
+    "platforms_for_news": {
+      "youtube": 18,
+      "whatsapp": 15,
+      "facebook": 15,
+      "instagram": 12,
+      "tiktok": 5,
+      "x": 5
+    },
+    "platforms_for_all": {
+      "youtube": 51,
+      "whatsapp": 73,
+      "facebook": 42,
+      "instagram": 37,
+      "tiktok": 15,
+      "x": 10
+    },
+    "year": 2025
+  },
+  "DNK": {
+    "platforms_for_news": {
+      "facebook": 27,
+      "instagram": 9,
+      "youtube": 7,
+      "messenger": 6,
+      "tiktok": 5,
+      "reddit": 5
+    },
+    "platforms_for_all": {
+      "facebook": 71,
+      "instagram": 46,
+      "youtube": 44,
+      "messenger": 57,
+      "tiktok": 14,
+      "reddit": 13
+    },
+    "year": 2025
+  },
+  "ESP": {
+    "platforms_for_news": {
+      "whatsapp": 24,
+      "facebook": 24,
+      "youtube": 19,
+      "instagram": 18,
+      "x": 15,
+      "tiktok": 11
+    },
+    "platforms_for_all": {
+      "whatsapp": 77,
+      "facebook": 55,
+      "youtube": 59,
+      "instagram": 55,
+      "x": 24,
+      "tiktok": 31
+    },
+    "year": 2025
+  },
+  "FIN": {
+    "platforms_for_news": {
+      "facebook": 27,
+      "youtube": 15,
+      "whatsapp": 12,
+      "instagram": 12,
+      "tiktok": 7,
+      "x": 7
+    },
+    "platforms_for_all": {
+      "facebook": 67,
+      "youtube": 64,
+      "whatsapp": 77,
+      "instagram": 50,
+      "tiktok": 22,
+      "x": 14
+    },
+    "year": 2025
+  },
+  "FRA": {
+    "platforms_for_news": {
+      "facebook": 33,
+      "youtube": 24,
+      "instagram": 21,
+      "whatsapp": 17,
+      "tiktok": 12,
+      "messenger": 11
+    },
+    "platforms_for_all": {
+      "facebook": 61,
+      "youtube": 53,
+      "instagram": 42,
+      "whatsapp": 51,
+      "tiktok": 22,
+      "messenger": 35
+    },
+    "year": 2025
+  },
+  "GBR": {
+    "platforms_for_news": {
+      "facebook": 17,
+      "youtube": 13,
+      "x": 12,
+      "whatsapp": 10,
+      "instagram": 9,
+      "tiktok": 6
+    },
+    "platforms_for_all": {
+      "facebook": 63,
+      "youtube": 54,
+      "x": 24,
+      "whatsapp": 70,
+      "instagram": 42,
+      "tiktok": 18
+    },
+    "year": 2025
+  },
+  "GRC": {
+    "platforms_for_news": {
+      "facebook": 44,
+      "youtube": 30,
+      "instagram": 21,
+      "tiktok": 17,
+      "viber": 17,
+      "messenger": 15
+    },
+    "platforms_for_all": {
+      "facebook": 74,
+      "youtube": 68,
+      "instagram": 56,
+      "tiktok": 41,
+      "viber": 62,
+      "messenger": 55
+    },
+    "year": 2025
+  },
+  "HKG": {
+    "platforms_for_news": {
+      "facebook": 46,
+      "youtube": 44,
+      "whatsapp": 25,
+      "instagram": 20,
+      "wechat": 14,
+      "x": 11
+    },
+    "platforms_for_all": {
+      "facebook": 72,
+      "youtube": 74,
+      "whatsapp": 72,
+      "instagram": 47,
+      "wechat": 46,
+      "x": 20
+    },
+    "year": 2025
+  },
+  "HRV": {
+    "platforms_for_news": {
+      "facebook": 48,
+      "youtube": 24,
+      "instagram": 14,
+      "whatsapp": 14,
+      "tiktok": 12,
+      "viber": 8
+    },
+    "platforms_for_all": {
+      "facebook": 69,
+      "youtube": 66,
+      "instagram": 45,
+      "whatsapp": 65,
+      "tiktok": 29,
+      "viber": 42
+    },
+    "year": 2025
+  },
+  "HUN": {
+    "platforms_for_news": {
+      "facebook": 43,
+      "youtube": 27,
+      "tiktok": 11,
+      "messenger": 9,
+      "instagram": 6,
+      "x": 3
+    },
+    "platforms_for_all": {
+      "facebook": 70,
+      "youtube": 67,
+      "tiktok": 34,
+      "messenger": 58,
+      "instagram": 31,
+      "x": 9
+    },
+    "year": 2025
+  },
+  "IDN": {
+    "platforms_for_news": {
+      "whatsapp": 43,
+      "youtube": 41,
+      "facebook": 39,
+      "tiktok": 34,
+      "instagram": 31,
+      "x": 13
+    },
+    "platforms_for_all": {
+      "whatsapp": 76,
+      "youtube": 67,
+      "facebook": 59,
+      "tiktok": 51,
+      "instagram": 52,
+      "x": 20
+    },
+    "year": 2025
+  },
+  "IND": {
+    "platforms_for_news": {
+      "youtube": 55,
+      "whatsapp": 46,
+      "instagram": 37,
+      "facebook": 36,
+      "telegram": 22,
+      "x": 16
+    },
+    "platforms_for_all": {
+      "youtube": 71,
+      "whatsapp": 69,
+      "instagram": 54,
+      "facebook": 50,
+      "telegram": 38,
+      "x": 23
+    },
+    "year": 2025
+  },
+  "IRL": {
+    "platforms_for_news": {
+      "facebook": 29,
+      "whatsapp": 23,
+      "youtube": 18,
+      "instagram": 16,
+      "x": 14,
+      "tiktok": 12
+    },
+    "platforms_for_all": {
+      "facebook": 59,
+      "whatsapp": 70,
+      "youtube": 51,
+      "instagram": 44,
+      "x": 23,
+      "tiktok": 26
+    },
+    "year": 2025
+  },
+  "ITA": {
+    "platforms_for_news": {
+      "facebook": 36,
+      "instagram": 22,
+      "whatsapp": 21,
+      "youtube": 20,
+      "tiktok": 10,
+      "telegram": 6
+    },
+    "platforms_for_all": {
+      "facebook": 65,
+      "instagram": 54,
+      "whatsapp": 81,
+      "youtube": 58,
+      "tiktok": 25,
+      "telegram": 26
+    },
+    "year": 2025
+  },
+  "JPN": {
+    "platforms_for_news": {
+      "youtube": 23,
+      "line": 19,
+      "x": 17,
+      "instagram": 6,
+      "tiktok": 6,
+      "facebook": 3
+    },
+    "platforms_for_all": {
+      "youtube": 56,
+      "line": 51,
+      "x": 32,
+      "instagram": 27,
+      "tiktok": 18,
+      "facebook": 11
+    },
+    "year": 2025
+  },
+  "KEN": {
+    "platforms_for_news": {
+      "youtube": 54,
+      "facebook": 52,
+      "whatsapp": 46,
+      "x": 42,
+      "tiktok": 38,
+      "instagram": 26
+    },
+    "platforms_for_all": {
+      "youtube": 78,
+      "facebook": 70,
+      "whatsapp": 74,
+      "x": 54,
+      "tiktok": 62,
+      "instagram": 53
+    },
+    "year": 2025
+  },
+  "KOR": {
+    "platforms_for_news": {
+      "youtube": 50,
+      "instagram": 11,
+      "tiktok": 9,
+      "facebook": 6,
+      "x": 6
+    },
+    "platforms_for_all": {
+      "youtube": 69,
+      "instagram": 35,
+      "tiktok": 23,
+      "facebook": 20,
+      "x": 12
+    },
+    "year": 2025
+  },
+  "MAR": {
+    "platforms_for_news": {
+      "youtube": 49,
+      "facebook": 47,
+      "instagram": 32,
+      "whatsapp": 30,
+      "tiktok": 24,
+      "telegram": 11
+    },
+    "platforms_for_all": {
+      "youtube": 70,
+      "facebook": 63,
+      "instagram": 53,
+      "whatsapp": 63,
+      "tiktok": 41,
+      "telegram": 26
+    },
+    "year": 2025
+  },
+  "MEX": {
+    "platforms_for_news": {
+      "facebook": 52,
+      "youtube": 35,
+      "whatsapp": 28,
+      "tiktok": 24,
+      "instagram": 15,
+      "x": 15
+    },
+    "platforms_for_all": {
+      "facebook": 76,
+      "youtube": 72,
+      "whatsapp": 75,
+      "tiktok": 50,
+      "instagram": 44,
+      "x": 23
+    },
+    "year": 2025
+  },
+  "MYS": {
+    "platforms_for_news": {
+      "facebook": 47,
+      "whatsapp": 42,
+      "tiktok": 40,
+      "youtube": 38,
+      "instagram": 24,
+      "telegram": 19
+    },
+    "platforms_for_all": {
+      "facebook": 65,
+      "whatsapp": 73,
+      "tiktok": 60,
+      "youtube": 67,
+      "instagram": 46,
+      "telegram": 40
+    },
+    "year": 2025
+  },
+  "NGA": {
+    "platforms_for_news": {
+      "facebook": 65,
+      "whatsapp": 53,
+      "youtube": 49,
+      "x": 49,
+      "instagram": 41,
+      "telegram": 31
+    },
+    "platforms_for_all": {
+      "facebook": 79,
+      "whatsapp": 80,
+      "youtube": 75,
+      "x": 62,
+      "instagram": 68,
+      "telegram": 65
+    },
+    "year": 2025
+  },
+  "NLD": {
+    "platforms_for_news": {
+      "facebook": 19,
+      "whatsapp": 16,
+      "youtube": 13,
+      "instagram": 12,
+      "tiktok": 7,
+      "x": 6
+    },
+    "platforms_for_all": {
+      "facebook": 52,
+      "whatsapp": 74,
+      "youtube": 48,
+      "instagram": 40,
+      "tiktok": 18,
+      "x": 12
+    },
+    "year": 2025
+  },
+  "NOR": {
+    "platforms_for_news": {
+      "facebook": 24,
+      "youtube": 13,
+      "snapchat": 12,
+      "instagram": 10,
+      "tiktok": 10,
+      "messenger": 7
+    },
+    "platforms_for_all": {
+      "facebook": 71,
+      "youtube": 49,
+      "snapchat": 58,
+      "instagram": 50,
+      "tiktok": 23,
+      "messenger": 53
+    },
+    "year": 2025
+  },
+  "PER": {
+    "platforms_for_news": {
+      "facebook": 52,
+      "youtube": 34,
+      "tiktok": 33,
+      "whatsapp": 29,
+      "instagram": 21,
+      "x": 10
+    },
+    "platforms_for_all": {
+      "facebook": 75,
+      "youtube": 69,
+      "tiktok": 57,
+      "whatsapp": 68,
+      "instagram": 51,
+      "x": 17
+    },
+    "year": 2025
+  },
+  "PHL": {
+    "platforms_for_news": {
+      "facebook": 65,
+      "youtube": 50,
+      "tiktok": 29,
+      "messenger": 27,
+      "instagram": 14,
+      "x": 11
+    },
+    "platforms_for_all": {
+      "facebook": 81,
+      "youtube": 76,
+      "tiktok": 51,
+      "messenger": 60,
+      "instagram": 36,
+      "x": 21
+    },
+    "year": 2025
+  },
+  "POL": {
+    "platforms_for_news": {
+      "facebook": 40,
+      "youtube": 32,
+      "messenger": 13,
+      "x": 13,
+      "instagram": 12,
+      "tiktok": 11
+    },
+    "platforms_for_all": {
+      "facebook": 74,
+      "youtube": 68,
+      "messenger": 55,
+      "x": 19,
+      "instagram": 37,
+      "tiktok": 29
+    },
+    "year": 2025
+  },
+  "PRT": {
+    "platforms_for_news": {
+      "facebook": 34,
+      "whatsapp": 21,
+      "instagram": 21,
+      "youtube": 17,
+      "tiktok": 9,
+      "messenger": 7
+    },
+    "platforms_for_all": {
+      "facebook": 63,
+      "whatsapp": 67,
+      "instagram": 51,
+      "youtube": 57,
+      "tiktok": 25,
+      "messenger": 33
+    },
+    "year": 2025
+  },
+  "ROU": {
+    "platforms_for_news": {
+      "facebook": 50,
+      "youtube": 31,
+      "tiktok": 25,
+      "whatsapp": 22,
+      "instagram": 13,
+      "messenger": 10
+    },
+    "platforms_for_all": {
+      "facebook": 73,
+      "youtube": 65,
+      "tiktok": 42,
+      "whatsapp": 66,
+      "instagram": 34,
+      "messenger": 38
+    },
+    "year": 2025
+  },
+  "SGP": {
+    "platforms_for_news": {
+      "whatsapp": 33,
+      "youtube": 32,
+      "facebook": 31,
+      "instagram": 24,
+      "tiktok": 18,
+      "telegram": 17
+    },
+    "platforms_for_all": {
+      "whatsapp": 79,
+      "youtube": 72,
+      "facebook": 58,
+      "instagram": 54,
+      "tiktok": 37,
+      "telegram": 42
+    },
+    "year": 2025
+  },
+  "SRB": {
+    "platforms_for_news": {
+      "facebook": 45,
+      "youtube": 33,
+      "instagram": 33,
+      "tiktok": 21,
+      "viber": 18,
+      "x": 14
+    },
+    "platforms_for_all": {
+      "facebook": 70,
+      "youtube": 75,
+      "instagram": 62,
+      "tiktok": 38,
+      "viber": 67,
+      "x": 22
+    },
+    "year": 2025
+  },
+  "SVK": {
+    "platforms_for_news": {
+      "facebook": 43,
+      "youtube": 21,
+      "instagram": 14,
+      "messenger": 12,
+      "whatsapp": 9,
+      "tiktok": 7
+    },
+    "platforms_for_all": {
+      "facebook": 67,
+      "youtube": 56,
+      "instagram": 34,
+      "messenger": 47,
+      "whatsapp": 39,
+      "tiktok": 15
+    },
+    "year": 2025
+  },
+  "SWE": {
+    "platforms_for_news": {
+      "facebook": 24,
+      "instagram": 16,
+      "youtube": 15,
+      "x": 9,
+      "messenger": 9,
+      "tiktok": 8
+    },
+    "platforms_for_all": {
+      "facebook": 69,
+      "instagram": 60,
+      "youtube": 60,
+      "x": 16,
+      "messenger": 53,
+      "tiktok": 19
+    },
+    "year": 2025
+  },
+  "THA": {
+    "platforms_for_news": {
+      "facebook": 62,
+      "youtube": 55,
+      "tiktok": 49,
+      "line": 41,
+      "messenger": 22,
+      "instagram": 18
+    },
+    "platforms_for_all": {
+      "facebook": 77,
+      "youtube": 79,
+      "tiktok": 67,
+      "line": 67,
+      "messenger": 43,
+      "instagram": 35
+    },
+    "year": 2025
+  },
+  "TUR": {
+    "platforms_for_news": {
+      "instagram": 40,
+      "youtube": 35,
+      "whatsapp": 23,
+      "x": 23,
+      "facebook": 22,
+      "tiktok": 11
+    },
+    "platforms_for_all": {
+      "instagram": 64,
+      "youtube": 61,
+      "whatsapp": 63,
+      "x": 31,
+      "facebook": 43,
+      "tiktok": 23
+    },
+    "year": 2025
+  },
+  "TWN": {
+    "platforms_for_news": {
+      "youtube": 46,
+      "line": 42,
+      "facebook": 37,
+      "instagram": 14,
+      "tiktok": 10,
+      "threads": 8
+    },
+    "platforms_for_all": {
+      "youtube": 69,
+      "line": 67,
+      "facebook": 62,
+      "instagram": 35,
+      "tiktok": 21,
+      "threads": 17
+    },
+    "year": 2025
+  },
+  "USA": {
+    "platforms_for_news": {
+      "facebook": 32,
+      "youtube": 30,
+      "x": 23,
+      "instagram": 16,
+      "tiktok": 12,
+      "whatsapp": 10
+    },
+    "platforms_for_all": {
+      "facebook": 64,
+      "youtube": 63,
+      "x": 31,
+      "instagram": 41,
+      "tiktok": 26,
+      "whatsapp": 26
+    },
+    "year": 2025
+  },
+  "ZAF": {
+    "platforms_for_news": {
+      "facebook": 50,
+      "youtube": 42,
+      "whatsapp": 41,
+      "tiktok": 33,
+      "x": 16,
+      "instagram": 15
+    },
+    "platforms_for_all": {
+      "facebook": 71,
+      "youtube": 71,
+      "whatsapp": 77,
+      "tiktok": 55,
+      "x": 25,
+      "instagram": 37
+    },
+    "year": 2025
+  }
+}

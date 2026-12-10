@@ -1,0 +1,26 @@
+# Netlify deployment for the IAC 2026 iPoster embed.
+# The canonical public deployment stays on Vercel (roadmap-isu.vercel.app);
+# this site exists because ipostersessions.com only whitelists *.netlify.app iframes.
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+  # Read by next.config.ts headers() · only Netlify builds emit the
+  # frame-ancestors CSP, so the Vercel deployment stays untouched.
+  EMBED_CSP = "true"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+# Applies to CDN/static-served responses. SSR/HTML responses get the same header
+# from next.config.ts headers() because the Next.js runtime serves those through
+# a function, where netlify.toml header rules do not apply.
+# localhost is included on purpose so the embed can be verified from a local
+# test page; 127.0.0.1 is deliberately NOT included (used as the negative test).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "frame-ancestors 'self' https://iac2026.ipostersessions.com https://*.ipostersessions.com http://localhost:*"

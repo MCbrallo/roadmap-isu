@@ -1,0 +1,93 @@
+{
+  "DEU_government_germanaerospacecenterdlr": {
+    "country_iso3": "DEU",
+    "name": "German Aerospace Center (DLR)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The German Aerospace Center (DLR) is the national center for aerospace, energy, and transportation research of the Federal Republic of Germany. It acts as the German space agency, responsible for planning and implementing the German space program on behalf of the federal government.",
+    "official_website": "https://www.dlr.de/en",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DEU_industry_airbusdefenceandspacegmbh": {
+    "country_iso3": "DEU",
+    "name": "Airbus Defence and Space GmbH",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "A division of Airbus, Airbus Defence and Space is a major player in the German and European space sector. Its activities in Germany include the development and manufacturing of satellites for telecommunications, Earth observation, and navigation, as well as space exploration systems.",
+    "official_website": "https://www.airbus.com/en/space",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DEU_industry_ohbse": {
+    "country_iso3": "DEU",
+    "name": "OHB SE",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "Headquartered in Bremen, OHB SE is a significant European space and technology group. The company specializes in developing and manufacturing low-orbit and geostationary satellites for navigation, science, communications, and Earth observation.",
+    "official_website": "https://www.ohb.de/en",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DEU_industry_arianegroupgmbh": {
+    "country_iso3": "DEU",
+    "name": "ArianeGroup GmbH",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "As a joint venture between Airbus and Safran, ArianeGroup is a key player in European space launch capabilities. The German subsidiary is involved in the development and production of Ariane launchers, including propulsion systems and upper stages.",
+    "official_website": "https://www.ariane.group/en/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DEU_academia_technicaluniversityofmunichtum": {
+    "country_iso3": "DEU",
+    "name": "Technical University of Munich (TUM)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "The Technical University of Munich is a leading technical university in Germany with a highly-ranked Department of Aerospace and Geodesy. It offers comprehensive Bachelor's and Master's programs in aerospace engineering, covering aeronautical and space design and research.",
+    "official_website": "https://www.tum.de/en/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DEU_academia_rwthaachenuniversity": {
+    "country_iso3": "DEU",
+    "name": "RWTH Aachen University",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "RWTH Aachen University is one of Germany's leading universities for engineering. Its Faculty of Mechanical Engineering offers a specialized Master's program in Aerospace Engineering, focusing on aeronautics and astronautics.",
+    "official_website": "https://www.rwth-aachen.de/go/id/a/?lidx=1",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DEU_government_bundeswehrspacecommandweltraumkommandoderbundeswehr": {
+    "country_iso3": "DEU",
+    "name": "Bundeswehr Space Command (Weltraumkommando der Bundeswehr)",
+    "stakeholder_type": "government",
+    "subtype": "space_military_branch",
+    "description_short": "Established in 2021, the Bundeswehr Space Command is responsible for military space operations. It operates the German Space Situational Awareness Center in conjunction with the DLR to protect German satellites and monitor space activities.",
+    "official_website": "https://www.bundeswehr.de/de/organisation/luftwaffe/organisation-/weltraumkommando-der-bundeswehr",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "LTU_government_ministryoftheeconomyandinnovationoftherepublicoflithuania": {
+    "country_iso3": "LTU",
+    "name": "Ministry of the Economy and Innovation of the Republic of Lithuania",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The primary governmental body responsible for the formulation and implementation of space policy in Lithuania.",
+    "official_website": "https://eimin.lrv.lt/en/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "LTU_company_nanoavionics": {
+    "country_iso3": "LTU",
+    "name": "NanoAvionics",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A leading nanosatellite bus manufacturer and mission integrator, founded after the success of Lithuania's first satellite mission.",
+    "official_website": "https://nanoavionics.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "LTU_company_astrolight": {
+    "country_iso3": "LTU",
+    "name": "Astrolight",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A company specializing in the development of advanced laser communication systems for space-to-Earth and inter-satellite links.",
+    "official_website": "https://www.astrolightspace.com/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "LTU_company_blackswanspace": {
+    "country_iso3": "LTU",
+    "name": "Blackswan Space",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "Develops an Autonomy-as-a-Service platform for space missions, focusing on autonomous navigation and in-orbit servicing.",
+    "official_website": "https://blackswan.space/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "LTU_university_vilniusuniversity": {
+    "country_iso3": "LTU",
+    "name": "Vilnius University",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading university in Lithuania that co-developed the country's first satellite, LituanicaSAT-1, and is active in space-related research.",
+    "official_website": "https://www.vu.lt/en/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "LTU_university_kaunasuniversityoftechnology": {
+    "country_iso3": "LTU",
+    "name": "Kaunas University of Technology",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A key university in Lithuania's space sector, having co-developed the LitSat-1 satellite and conducting research in areas like satellite navigation systems.",
+    "official_website": "https://en.ktu.edu/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "LTU_ngo_spaceclusterlithuania": {
+    "country_iso3": "LTU",
+    "name": "Space Cluster Lithuania",
+    "stakeholder_type": "ngo",
+    "subtype": "industry_association",
+    "description_short": "An association that brings together Lithuanian companies and research organizations operating in the field of space technologies to foster collaboration.",
+    "official_website": "https://spacecluster.lt/",
+    "priority_score": 80,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

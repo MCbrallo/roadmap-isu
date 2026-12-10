@@ -1,0 +1,89 @@
+{
+  "BLR_government_nationalacademyofsciencesofbelarus": {
+    "country_iso3": "BLR",
+    "name": "National Academy of Sciences of Belarus",
+    "stakeholder_type": "government",
+    "subtype": "National Space Agency",
+    "description_short": "The highest state scientific organization in Belarus, responsible for coordinating and implementing the country's space research programs and activities, including the operation of the National Agency for Space Research.",
+    "official_website": "http://nasb.gov.by/eng/index.php",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BLR_company_geoinformationsystems": {
+    "country_iso3": "BLR",
+    "name": "Geoinformation Systems",
+    "stakeholder_type": "company",
+    "subtype": "Downstream (Satellite Operations)",
+    "description_short": "A state-owned science and engineering enterprise that serves as the national operator of the Belarusian Space System for Earth Remote Sensing, managing satellite data reception, processing, and distribution.",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "BLR_company_558thaircraftrepairplantarz": {
+    "country_iso3": "BLR",
+    "name": "558th Aircraft Repair Plant (ARZ)",
+    "stakeholder_type": "company",
+    "subtype": "Upstream (Manufacturing)",
+    "description_short": "A major aircraft repair and modernization facility that is also involved in the joint development and production of components for regional aircraft, such as the LMS-192 Osvey, in partnership with Russia.",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "BLR_company_minskcivilaviationplantno407": {
+    "country_iso3": "BLR",
+    "name": "Minsk Civil Aviation Plant No. 407",
+    "stakeholder_type": "company",
+    "subtype": "Upstream (Manufacturing)",
+    "description_short": "An aviation plant involved in the production of components for Russian civil aircraft programs, including the MC-21 and Tu-214, indicating a role in the aerospace supply chain.",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 65,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "BLR_university_belarusianstateuniversity": {
+    "country_iso3": "BLR",
+    "name": "Belarusian State University",
+    "stakeholder_type": "university",
+    "subtype": "Research & Education",
+    "description_short": "A leading university in Belarus with academic and research programs in fields relevant to aerospace engineering and space sciences.",
+    "official_website": "https://bsu.by/en/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "BLR_university_belarusianstateacademyofaviation": {
+    "country_iso3": "BLR",
+    "name": "Belarusian State Academy of Aviation",
+    "stakeholder_type": "university",
+    "subtype": "Research & Education",
+    "description_short": "A specialized higher education institution in Belarus that trains professionals for the civil and military aviation sectors, offering programs in aeronautical and aerospace engineering.",
+    "official_website": "http://mgvak.by/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "BLR_government_stateauthorityformilitaryindustrysami": {
+    "country_iso3": "BLR",
+    "name": "State Authority for Military Industry (SAMI)",
+    "stakeholder_type": "government",
+    "subtype": "Oversight & Industrial Development",
+    "description_short": "A government body that oversees the Belarusian defense industry, which includes the development of space instrument making and other aerospace-related technologies.",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

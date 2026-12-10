@@ -1,0 +1,2082 @@
+{
+ "USA": {
+  "p": "problematic",
+  "n": 94.7,
+  "c": "tier1_leading",
+  "t": "high",
+  "median_age": 38,
+  "under_25_pct": 31,
+  "literacy_pct": 99,
+  "tier_numeric": 1
+ },
+ "GBR": {
+  "p": "satisfactory",
+  "n": 95.5,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 40,
+  "under_25_pct": 29,
+  "literacy_pct": 99,
+  "tier_numeric": 2
+ },
+ "FRA": {
+  "p": "satisfactory",
+  "n": 88.7,
+  "c": "tier1_leading",
+  "t": "high",
+  "median_age": 42,
+  "under_25_pct": 29,
+  "literacy_pct": 99,
+  "tier_numeric": 1
+ },
+ "DEU": {
+  "p": "satisfactory",
+  "n": 93.5,
+  "c": "tier1_leading",
+  "t": "high",
+  "median_age": 44,
+  "under_25_pct": 23,
+  "literacy_pct": 99,
+  "tier_numeric": 1
+ },
+ "IND": {
+  "p": "very_serious",
+  "n": 70,
+  "c": "tier1_leading",
+  "t": "moderate",
+  "median_age": 28,
+  "under_25_pct": 42,
+  "literacy_pct": 78.2,
+  "tier_numeric": 1
+ },
+ "CHN": {
+  "p": "very_serious",
+  "n": 91.6,
+  "c": "tier1_leading",
+  "t": "high",
+  "median_age": 38,
+  "under_25_pct": 28,
+  "literacy_pct": 96.7,
+  "tier_numeric": 1
+ },
+ "JPN": {
+  "p": "problematic",
+  "n": 85.5,
+  "c": "tier1_leading",
+  "t": "high",
+  "median_age": 48,
+  "under_25_pct": 21,
+  "literacy_pct": 99,
+  "tier_numeric": 1
+ },
+ "BRA": {
+  "p": "problematic",
+  "n": 84.5,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 33,
+  "under_25_pct": 36,
+  "literacy_pct": 94.7,
+  "tier_numeric": 2
+ },
+ "ZAF": {
+  "p": "satisfactory",
+  "n": 78.4,
+  "c": "tier3_emerging",
+  "t": "low",
+  "median_age": 28,
+  "under_25_pct": 42,
+  "literacy_pct": 91.2,
+  "tier_numeric": 3
+ },
+ "NGA": {
+  "p": "difficult",
+  "n": 41.2,
+  "c": "tier3_emerging",
+  "t": "moderate",
+  "median_age": 18,
+  "under_25_pct": 62,
+  "literacy_pct": 70.4,
+  "tier_numeric": 3
+ },
+ "RUS": {
+  "p": "very_serious",
+  "n": 94.4,
+  "c": "tier1_leading",
+  "t": "high",
+  "median_age": 40,
+  "under_25_pct": 28,
+  "literacy_pct": 99.9,
+  "tier_numeric": 1
+ },
+ "KOR": {
+  "p": "problematic",
+  "n": 97.9,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 43,
+  "under_25_pct": 20,
+  "literacy_pct": 98.0,
+  "tier_numeric": 2
+ },
+ "AUS": {
+  "p": "satisfactory",
+  "n": 96.1,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 38,
+  "under_25_pct": 31,
+  "literacy_pct": 99,
+  "tier_numeric": 2
+ },
+ "ARG": {
+  "p": "difficult",
+  "n": 89.7,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 32,
+  "under_25_pct": 39,
+  "literacy_pct": 99.1,
+  "tier_numeric": 3
+ },
+ "CAN": {
+  "p": "satisfactory",
+  "n": 94.4,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 41,
+  "under_25_pct": 27,
+  "literacy_pct": 99,
+  "tier_numeric": 2
+ },
+ "ESP": {
+  "p": "satisfactory",
+  "n": 95.8,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 45,
+  "under_25_pct": 26,
+  "literacy_pct": 99.7,
+  "tier_numeric": 2
+ },
+ "ITA": {
+  "p": "problematic",
+  "n": 89.2,
+  "c": "tier1_leading",
+  "t": "high",
+  "median_age": 48,
+  "under_25_pct": 24,
+  "literacy_pct": 99.3,
+  "tier_numeric": 1
+ },
+ "SWE": {
+  "p": "good",
+  "n": 95.8,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 41,
+  "under_25_pct": 28,
+  "literacy_pct": 99,
+  "tier_numeric": 2
+ },
+ "POL": {
+  "p": "satisfactory",
+  "n": 88.6,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 42,
+  "under_25_pct": 26,
+  "literacy_pct": 98.7,
+  "tier_numeric": 3
+ },
+ "MEX": {
+  "p": "difficult",
+  "n": 83.1,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 29,
+  "under_25_pct": 42,
+  "literacy_pct": 95.6,
+  "tier_numeric": 3
+ },
+ "KEN": {
+  "p": "difficult",
+  "n": 35.0,
+  "c": "tier4_nascent",
+  "t": "moderate",
+  "median_age": 20,
+  "under_25_pct": 58,
+  "literacy_pct": 82.2,
+  "tier_numeric": 4
+ },
+ "BWA": {
+  "p": "problematic",
+  "n": 57.5,
+  "c": "tier4_nascent",
+  "t": "unknown",
+  "median_age": 22,
+  "under_25_pct": 52,
+  "literacy_pct": 81.2,
+  "tier_numeric": 4
+ },
+ "ETH": {
+  "p": "very_serious",
+  "n": 21.9,
+  "c": "tier4_nascent",
+  "t": "high",
+  "median_age": 19,
+  "under_25_pct": 59,
+  "literacy_pct": 60.5,
+  "tier_numeric": 4
+ },
+ "CHL": {
+  "p": "problematic",
+  "n": 95.6,
+  "c": "tier4_nascent",
+  "t": "high",
+  "median_age": 35,
+  "under_25_pct": 31,
+  "literacy_pct": 96.4,
+  "tier_numeric": 4
+ },
+ "COL": {
+  "p": "difficult",
+  "n": 79.3,
+  "c": "tier4_nascent",
+  "t": "high",
+  "median_age": 31,
+  "under_25_pct": 37,
+  "literacy_pct": 95.3,
+  "tier_numeric": 4
+ },
+ "PER": {
+  "p": "very_serious",
+  "n": 82.0,
+  "c": "tier3_emerging",
+  "t": "moderate",
+  "median_age": 29,
+  "under_25_pct": 41,
+  "literacy_pct": 93.7,
+  "tier_numeric": 3
+ },
+ "VEN": {
+  "p": "very_serious",
+  "n": 76.7,
+  "c": "tier4_nascent",
+  "t": "moderate",
+  "median_age": 30,
+  "under_25_pct": 44,
+  "literacy_pct": 97.2,
+  "tier_numeric": 4
+ },
+ "BOL": {
+  "p": "difficult",
+  "n": 79.7,
+  "c": "tier4_user",
+  "t": "moderate",
+  "median_age": 26,
+  "under_25_pct": 51,
+  "literacy_pct": 96.7,
+  "tier_numeric": 4
+ },
+ "ECU": {
+  "p": "difficult",
+  "n": 77.2,
+  "c": "tier4_nascent",
+  "t": "high",
+  "median_age": 28,
+  "under_25_pct": 45,
+  "literacy_pct": 93.5,
+  "tier_numeric": 4
+ },
+ "PRY": {
+  "p": "difficult",
+  "n": 81.6,
+  "c": "tier4_user",
+  "t": "moderate",
+  "median_age": 27,
+  "under_25_pct": 46,
+  "literacy_pct": 94.9,
+  "tier_numeric": 4
+ },
+ "URY": {
+  "p": "problematic",
+  "n": 92.0,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 36,
+  "under_25_pct": 34,
+  "literacy_pct": 98.9,
+  "tier_numeric": 4
+ },
+ "GUY": {
+  "p": "problematic",
+  "n": 83.0,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 23,
+  "under_25_pct": 45,
+  "literacy_pct": 85.6,
+  "tier_numeric": 5
+ },
+ "SUR": {
+  "p": "satisfactory",
+  "n": 87.4,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 30,
+  "under_25_pct": 42,
+  "literacy_pct": 92.9,
+  "tier_numeric": 5
+ },
+ "CRI": {
+  "p": "satisfactory",
+  "n": 87.2,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 33,
+  "under_25_pct": 34,
+  "literacy_pct": 97.4,
+  "tier_numeric": 4
+ },
+ "PAN": {
+  "p": "problematic",
+  "n": 72.8,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 30,
+  "under_25_pct": 42,
+  "literacy_pct": 96.2,
+  "tier_numeric": 5
+ },
+ "GTM": {
+  "p": "difficult",
+  "n": 60.2,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 23,
+  "under_25_pct": 56,
+  "literacy_pct": 82.1,
+  "tier_numeric": 4
+ },
+ "HND": {
+  "p": "difficult",
+  "n": 58.6,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 24,
+  "under_25_pct": 53,
+  "literacy_pct": 88.2,
+  "tier_numeric": 5
+ },
+ "SLV": {
+  "p": "very_serious",
+  "n": 66.5,
+  "c": "tier5_no_agency",
+  "t": "moderate",
+  "median_age": 28,
+  "under_25_pct": 44,
+  "literacy_pct": 89.8,
+  "tier_numeric": 5
+ },
+ "NIC": {
+  "p": "very_serious",
+  "n": 61.4,
+  "c": "tier5_no_agency",
+  "t": "high",
+  "median_age": 27,
+  "under_25_pct": 48,
+  "literacy_pct": 87.3,
+  "tier_numeric": 5
+ },
+ "BLZ": {
+  "p": "problematic",
+  "n": 80.0,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 24,
+  "under_25_pct": 50,
+  "literacy_pct": 87.9,
+  "tier_numeric": 5
+ },
+ "CUB": {
+  "p": "very_serious",
+  "n": 70.5,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 42,
+  "under_25_pct": 25,
+  "literacy_pct": 97.7,
+  "tier_numeric": 4
+ },
+ "DOM": {
+  "p": "problematic",
+  "n": 91.0,
+  "c": "tier5_no_agency",
+  "t": "high",
+  "median_age": 28,
+  "under_25_pct": 44,
+  "literacy_pct": 94.0,
+  "tier_numeric": 5
+ },
+ "HTI": {
+  "p": "difficult",
+  "n": 47.9,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 24,
+  "under_25_pct": 52,
+  "literacy_pct": 68.0,
+  "tier_numeric": 5
+ },
+ "PRI": {
+  "p": null,
+  "n": 87.3,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 44,
+  "under_25_pct": 25,
+  "literacy_pct": 92.4,
+  "tier_numeric": 4
+ },
+ "GUF": {
+  "p": null,
+  "n": 79,
+  "c": "tier2_advanced",
+  "t": "unknown",
+  "median_age": 26,
+  "under_25_pct": 30.59,
+  "literacy_pct": 83,
+  "tier_numeric": 2
+ },
+ "EGY": {
+  "p": "very_serious",
+  "n": 72.7,
+  "c": "tier3_emerging",
+  "t": "moderate",
+  "median_age": 24,
+  "under_25_pct": 50,
+  "literacy_pct": 79.5,
+  "tier_numeric": 3
+ },
+ "DZA": {
+  "p": "very_serious",
+  "n": 77.4,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 26,
+  "under_25_pct": 44,
+  "literacy_pct": 75.1,
+  "tier_numeric": 3
+ },
+ "MAR": {
+  "p": "difficult",
+  "n": 91.2,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 30,
+  "under_25_pct": 42,
+  "literacy_pct": 64.3,
+  "tier_numeric": 3
+ },
+ "GHA": {
+  "p": "satisfactory",
+  "n": 72.2,
+  "c": "tier4_nascent",
+  "t": "moderate",
+  "median_age": 22,
+  "under_25_pct": 55,
+  "literacy_pct": 76.5,
+  "tier_numeric": 4
+ },
+ "TZA": {
+  "p": "difficult",
+  "n": 31.2,
+  "c": "tier5_no_agency",
+  "t": "high",
+  "median_age": 18,
+  "under_25_pct": 62,
+  "literacy_pct": 78.2,
+  "tier_numeric": 5
+ },
+ "UGA": {
+  "p": "difficult",
+  "n": 8.9,
+  "c": "tier4_nascent",
+  "t": "moderate",
+  "median_age": 16,
+  "under_25_pct": 68,
+  "literacy_pct": 77.0,
+  "tier_numeric": 4
+ },
+ "RWA": {
+  "p": "very_serious",
+  "n": 31.7,
+  "c": "tier4_nascent",
+  "t": "unknown",
+  "median_age": 21,
+  "under_25_pct": 58,
+  "literacy_pct": 78.8,
+  "tier_numeric": 4
+ },
+ "DJI": {
+  "p": "very_serious",
+  "n": 65.3,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 26,
+  "under_25_pct": 49,
+  "literacy_pct": 67.9,
+  "tier_numeric": 5
+ },
+ "SDN": {
+  "p": "very_serious",
+  "n": 18.6,
+  "c": "tier4_nascent",
+  "t": "unknown",
+  "median_age": 20,
+  "under_25_pct": 58,
+  "literacy_pct": 53.5,
+  "tier_numeric": 4
+ },
+ "SOM": {
+  "p": "difficult",
+  "n": 27.9,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 18,
+  "under_25_pct": 64,
+  "literacy_pct": 54.1,
+  "tier_numeric": 5
+ },
+ "SSD": {
+  "p": "difficult",
+  "n": 6.7,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 18,
+  "under_25_pct": 63,
+  "literacy_pct": 26.8,
+  "tier_numeric": 5
+ },
+ "ERI": {
+  "p": "very_serious",
+  "n": 14.3,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 20,
+  "under_25_pct": 57,
+  "literacy_pct": 64.7,
+  "tier_numeric": 5
+ },
+ "BDI": {
+  "p": "difficult",
+  "n": 8.6,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 17,
+  "under_25_pct": 66,
+  "literacy_pct": 71.3,
+  "tier_numeric": 5
+ },
+ "MOZ": {
+  "p": "difficult",
+  "n": 20.5,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 17,
+  "under_25_pct": 64,
+  "literacy_pct": 61.7,
+  "tier_numeric": 5
+ },
+ "ZWE": {
+  "p": "difficult",
+  "n": 41.6,
+  "c": "tier4_nascent",
+  "t": "moderate",
+  "median_age": 20,
+  "under_25_pct": 57,
+  "literacy_pct": 93.2,
+  "tier_numeric": 4
+ },
+ "ZMB": {
+  "p": "problematic",
+  "n": 17.1,
+  "c": "tier4_user",
+  "t": "moderate",
+  "median_age": 18,
+  "under_25_pct": 64,
+  "literacy_pct": 71.8,
+  "tier_numeric": 4
+ },
+ "SWZ": {
+  "p": "difficult",
+  "n": 63.4,
+  "c": "tier4_user",
+  "t": "moderate",
+  "median_age": 22,
+  "under_25_pct": 55,
+  "literacy_pct": 90.8,
+  "tier_numeric": 4
+ },
+ "LSO": {
+  "p": "difficult",
+  "n": 51.8,
+  "c": "tier5_no_agency",
+  "t": "moderate",
+  "median_age": 23,
+  "under_25_pct": 52,
+  "literacy_pct": 90.4,
+  "tier_numeric": 5
+ },
+ "MDG": {
+  "p": "difficult",
+  "n": 18.7,
+  "c": "tier5_no_agency",
+  "t": "moderate",
+  "median_age": 19,
+  "under_25_pct": 61,
+  "literacy_pct": 74.7,
+  "tier_numeric": 5
+ },
+ "MWI": {
+  "p": "problematic",
+  "n": 19.0,
+  "c": "tier4_user",
+  "t": "moderate",
+  "median_age": 17,
+  "under_25_pct": 67,
+  "literacy_pct": 70.2,
+  "tier_numeric": 4
+ },
+ "COM": {
+  "p": "problematic",
+  "n": 32.5,
+  "c": "tier5_no_agency",
+  "t": "low",
+  "median_age": 20,
+  "under_25_pct": 57,
+  "literacy_pct": 75.6,
+  "tier_numeric": 5
+ },
+ "SYC": {
+  "p": "satisfactory",
+  "n": 87.8,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 36,
+  "under_25_pct": 42,
+  "literacy_pct": 93.9,
+  "tier_numeric": 4
+ },
+ "CMR": {
+  "p": "difficult",
+  "n": 46.3,
+  "c": "tier4_user",
+  "t": "low",
+  "median_age": 19,
+  "under_25_pct": 62,
+  "literacy_pct": 72.6,
+  "tier_numeric": 4
+ },
+ "CAF": {
+  "p": "problematic",
+  "n": 13.8,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 18,
+  "under_25_pct": 64,
+  "literacy_pct": 42.4,
+  "tier_numeric": 5
+ },
+ "TCD": {
+  "p": "difficult",
+  "n": 12.6,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 17,
+  "under_25_pct": 66,
+  "literacy_pct": 30.6,
+  "tier_numeric": 4
+ },
+ "COG": {
+  "p": "problematic",
+  "n": 47.3,
+  "c": "tier4_user",
+  "t": "low",
+  "median_age": 20,
+  "under_25_pct": 59,
+  "literacy_pct": 76.1,
+  "tier_numeric": 4
+ },
+ "COD": {
+  "p": "difficult",
+  "n": 19.7,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 17,
+  "under_25_pct": 67,
+  "literacy_pct": 68.5,
+  "tier_numeric": 4
+ },
+ "GNQ": {
+  "p": "difficult",
+  "n": 63.3,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 21,
+  "under_25_pct": 57,
+  "literacy_pct": 88.3,
+  "tier_numeric": 5
+ },
+ "GAB": {
+  "p": "satisfactory",
+  "n": 68.7,
+  "c": "tier4_nascent",
+  "t": "low",
+  "median_age": 22,
+  "under_25_pct": 57,
+  "literacy_pct": 88.9,
+  "tier_numeric": 4
+ },
+ "STP": {
+  "p": null,
+  "n": 59.1,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 20,
+  "under_25_pct": 59,
+  "literacy_pct": 87.4,
+  "tier_numeric": 5
+ },
+ "LBY": {
+  "p": "difficult",
+  "n": 82.0,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 30,
+  "under_25_pct": 44,
+  "literacy_pct": 60.2,
+  "tier_numeric": 4
+ },
+ "ESH": {
+  "p": null,
+  "n": 67.1,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": null,
+  "under_25_pct": 43,
+  "literacy_pct": null,
+  "tier_numeric": 5
+ },
+ "BEN": {
+  "p": "difficult",
+  "n": 34.0,
+  "c": "tier5_no_agency",
+  "t": "low",
+  "median_age": 18,
+  "under_25_pct": 62,
+  "literacy_pct": 51.4,
+  "tier_numeric": 5
+ },
+ "BFA": {
+  "p": "difficult",
+  "n": 28.3,
+  "c": "tier4_user",
+  "t": "moderate",
+  "median_age": 17,
+  "under_25_pct": 65,
+  "literacy_pct": 41.6,
+  "tier_numeric": 4
+ },
+ "CPV": {
+  "p": "satisfactory",
+  "n": 74.7,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 27,
+  "under_25_pct": 51,
+  "literacy_pct": 88.5,
+  "tier_numeric": 5
+ },
+ "CIV": {
+  "p": "problematic",
+  "n": 41.4,
+  "c": "tier4_nascent",
+  "t": "low",
+  "median_age": 19,
+  "under_25_pct": 60,
+  "literacy_pct": 50,
+  "tier_numeric": 4
+ },
+ "GMB": {
+  "p": "problematic",
+  "n": 49.5,
+  "c": "tier5_no_agency",
+  "t": "moderate",
+  "median_age": 22,
+  "under_25_pct": 55,
+  "literacy_pct": 51.6,
+  "tier_numeric": 5
+ },
+ "GIN": {
+  "p": "difficult",
+  "n": 33.3,
+  "c": "tier5_no_agency",
+  "t": "moderate",
+  "median_age": 19,
+  "under_25_pct": 63,
+  "literacy_pct": 39.6,
+  "tier_numeric": 5
+ },
+ "GNB": {
+  "p": "difficult",
+  "n": 29.8,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 18,
+  "under_25_pct": 64,
+  "literacy_pct": 63.9,
+  "tier_numeric": 5
+ },
+ "LBR": {
+  "p": "problematic",
+  "n": 32.2,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 19,
+  "under_25_pct": 64,
+  "literacy_pct": 59.4,
+  "tier_numeric": 5
+ },
+ "MLI": {
+  "p": "difficult",
+  "n": 36.8,
+  "c": "tier4_user",
+  "t": "moderate",
+  "median_age": 17,
+  "under_25_pct": 67,
+  "literacy_pct": 35.6,
+  "tier_numeric": 4
+ },
+ "MRT": {
+  "p": "problematic",
+  "n": 45.8,
+  "c": "tier4_nascent",
+  "t": "unknown",
+  "median_age": 20,
+  "under_25_pct": 60,
+  "literacy_pct": 59.5,
+  "tier_numeric": 4
+ },
+ "NER": {
+  "p": "difficult",
+  "n": 15.6,
+  "c": "tier5_no_agency",
+  "t": "moderate",
+  "median_age": 15,
+  "under_25_pct": 68,
+  "literacy_pct": 35.6,
+  "tier_numeric": 5
+ },
+ "SEN": {
+  "p": "problematic",
+  "n": 60.1,
+  "c": "tier4_nascent",
+  "t": "moderate",
+  "median_age": 19,
+  "under_25_pct": 59,
+  "literacy_pct": 50.4,
+  "tier_numeric": 4
+ },
+ "SLE": {
+  "p": "problematic",
+  "n": 25.1,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 20,
+  "under_25_pct": 62,
+  "literacy_pct": 43.6,
+  "tier_numeric": 5
+ },
+ "TGO": {
+  "p": "difficult",
+  "n": 39.5,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 19,
+  "under_25_pct": 60,
+  "literacy_pct": 72.6,
+  "tier_numeric": 5
+ },
+ "TUN": {
+  "p": "difficult",
+  "n": 76.5,
+  "c": "tier4_nascent",
+  "t": "moderate",
+  "median_age": 33,
+  "under_25_pct": 38,
+  "literacy_pct": 86.2,
+  "tier_numeric": 4
+ },
+ "MUS": {
+  "p": "satisfactory",
+  "n": 73.3,
+  "c": "tier4_nascent",
+  "t": "high",
+  "median_age": 37,
+  "under_25_pct": 29,
+  "literacy_pct": 94.3,
+  "tier_numeric": 4
+ },
+ "NAM": {
+  "p": "satisfactory",
+  "n": 64.9,
+  "c": "tier4_user",
+  "t": "low",
+  "median_age": 21,
+  "under_25_pct": 53,
+  "literacy_pct": 87.6,
+  "tier_numeric": 4
+ },
+ "AGO": {
+  "p": "difficult",
+  "n": 40.7,
+  "c": "tier4_nascent",
+  "t": "unknown",
+  "median_age": 17,
+  "under_25_pct": 64,
+  "literacy_pct": 68.2,
+  "tier_numeric": 4
+ },
+ "XSL": {
+  "p": null,
+  "n": null,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": null,
+  "under_25_pct": null,
+  "literacy_pct": null,
+  "tier_numeric": 5
+ },
+ "JAM": {
+  "p": "satisfactory",
+  "n": 90.1,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 30,
+  "under_25_pct": 43,
+  "literacy_pct": 79.9,
+  "tier_numeric": 5
+ },
+ "TTO": {
+  "p": "satisfactory",
+  "n": 82.2,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 36,
+  "under_25_pct": 35,
+  "literacy_pct": 96.9,
+  "tier_numeric": 5
+ },
+ "BRB": {
+  "p": null,
+  "n": 70.4,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 40,
+  "under_25_pct": 30,
+  "literacy_pct": 99.3,
+  "tier_numeric": 5
+ },
+ "BHS": {
+  "p": null,
+  "n": 92.5,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 33,
+  "under_25_pct": 39,
+  "literacy_pct": 95.6,
+  "tier_numeric": 5
+ },
+ "ATG": {
+  "p": null,
+  "n": 72.7,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 33,
+  "under_25_pct": 38,
+  "literacy_pct": 98.9,
+  "tier_numeric": 5
+ },
+ "DMA": {
+  "p": null,
+  "n": 82.0,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 35,
+  "under_25_pct": 37,
+  "literacy_pct": 91.8,
+  "tier_numeric": 5
+ },
+ "GRD": {
+  "p": null,
+  "n": 70.2,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 31,
+  "under_25_pct": 41,
+  "literacy_pct": 97.8,
+  "tier_numeric": 5
+ },
+ "KNA": {
+  "p": null,
+  "n": 76.9,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 36,
+  "under_25_pct": 34,
+  "literacy_pct": 97.8,
+  "tier_numeric": 5
+ },
+ "LCA": {
+  "p": null,
+  "n": 68.2,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 34,
+  "under_25_pct": 38,
+  "literacy_pct": 90.1,
+  "tier_numeric": 5
+ },
+ "VCT": {
+  "p": null,
+  "n": 76.2,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 32,
+  "under_25_pct": 41,
+  "literacy_pct": 95.6,
+  "tier_numeric": 5
+ },
+ "NZL": {
+  "p": "satisfactory",
+  "n": 93.5,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 37,
+  "under_25_pct": 31,
+  "literacy_pct": 99,
+  "tier_numeric": 2
+ },
+ "IDN": {
+  "p": "difficult",
+  "n": 72.8,
+  "c": "tier3_emerging",
+  "t": "moderate",
+  "median_age": 30,
+  "under_25_pct": 42,
+  "literacy_pct": 96,
+  "tier_numeric": 3
+ },
+ "MYS": {
+  "p": "difficult",
+  "n": 98.0,
+  "c": "tier3_emerging",
+  "t": "moderate",
+  "median_age": 30,
+  "under_25_pct": 38,
+  "literacy_pct": 95.8,
+  "tier_numeric": 3
+ },
+ "PHL": {
+  "p": "difficult",
+  "n": 67.3,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 25,
+  "under_25_pct": 47,
+  "literacy_pct": 98.5,
+  "tier_numeric": 3
+ },
+ "SGP": {
+  "p": "difficult",
+  "n": 94.4,
+  "c": "tier3_emerging",
+  "t": "unknown",
+  "median_age": 42,
+  "under_25_pct": 24,
+  "literacy_pct": 97.7,
+  "tier_numeric": 3
+ },
+ "THA": {
+  "p": "difficult",
+  "n": 90.9,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 40,
+  "under_25_pct": 33,
+  "literacy_pct": 91.1,
+  "tier_numeric": 3
+ },
+ "VNM": {
+  "p": "very_serious",
+  "n": 84.2,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 31,
+  "under_25_pct": 38,
+  "literacy_pct": 96.1,
+  "tier_numeric": 3
+ },
+ "TWN": {
+  "p": "satisfactory",
+  "n": 90.7,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 43,
+  "under_25_pct": 25,
+  "literacy_pct": 98.5,
+  "tier_numeric": 3
+ },
+ "HKG": {
+  "p": "very_serious",
+  "n": 95.8,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 46,
+  "under_25_pct": 20,
+  "literacy_pct": 93.5,
+  "tier_numeric": 4
+ },
+ "MNG": {
+  "p": "problematic",
+  "n": 85.1,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 28,
+  "under_25_pct": 48,
+  "literacy_pct": 98.6,
+  "tier_numeric": 4
+ },
+ "PAK": {
+  "p": "very_serious",
+  "n": 57.3,
+  "c": "tier3_emerging",
+  "t": "unknown",
+  "median_age": 22,
+  "under_25_pct": 54,
+  "literacy_pct": 58.9,
+  "tier_numeric": 3
+ },
+ "BGD": {
+  "p": "very_serious",
+  "n": 53.4,
+  "c": "tier3_emerging",
+  "t": "moderate",
+  "median_age": 28,
+  "under_25_pct": 45,
+  "literacy_pct": 79,
+  "tier_numeric": 3
+ },
+ "LKA": {
+  "p": "difficult",
+  "n": 54.6,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 33,
+  "under_25_pct": 37,
+  "literacy_pct": 92.7,
+  "tier_numeric": 4
+ },
+ "NPL": {
+  "p": "difficult",
+  "n": 46.3,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 24,
+  "under_25_pct": 52,
+  "literacy_pct": 68.7,
+  "tier_numeric": 4
+ },
+ "KAZ": {
+  "p": "very_serious",
+  "n": 93.4,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 29,
+  "under_25_pct": 42,
+  "literacy_pct": 99.7,
+  "tier_numeric": 2
+ },
+ "UZB": {
+  "p": "very_serious",
+  "n": 89.5,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 27,
+  "under_25_pct": 46,
+  "literacy_pct": 100,
+  "tier_numeric": 3
+ },
+ "AFG": {
+  "p": "very_serious",
+  "n": 16.1,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 18,
+  "under_25_pct": 63,
+  "literacy_pct": 37.3,
+  "tier_numeric": 5
+ },
+ "BTN": {
+  "p": "very_serious",
+  "n": 91.3,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 28,
+  "under_25_pct": 40,
+  "literacy_pct": 64.9,
+  "tier_numeric": 4
+ },
+ "BRN": {
+  "p": "difficult",
+  "n": 96.3,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 32,
+  "under_25_pct": 35,
+  "literacy_pct": 96.1,
+  "tier_numeric": 4
+ },
+ "KHM": {
+  "p": "very_serious",
+  "n": 68.5,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 27,
+  "under_25_pct": 43,
+  "literacy_pct": 71.9,
+  "tier_numeric": 4
+ },
+ "LAO": {
+  "p": "very_serious",
+  "n": 65.6,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 24,
+  "under_25_pct": 48,
+  "literacy_pct": 75.6,
+  "tier_numeric": 4
+ },
+ "MDV": {
+  "p": "difficult",
+  "n": 85.2,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 30,
+  "under_25_pct": 36,
+  "literacy_pct": 98.2,
+  "tier_numeric": 5
+ },
+ "MMR": {
+  "p": "very_serious",
+  "n": 45.4,
+  "c": "tier5_no_agency",
+  "t": "high",
+  "median_age": 29,
+  "under_25_pct": 41,
+  "literacy_pct": 93.5,
+  "tier_numeric": 5
+ },
+ "PRK": {
+  "p": "very_serious",
+  "n": 0.0,
+  "c": "tier2_advanced",
+  "t": "unknown",
+  "median_age": 35,
+  "under_25_pct": 35,
+  "literacy_pct": 100,
+  "tier_numeric": 2
+ },
+ "KGZ": {
+  "p": "very_serious",
+  "n": 92.0,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 26,
+  "under_25_pct": 47,
+  "literacy_pct": 99.2,
+  "tier_numeric": 4
+ },
+ "TJK": {
+  "p": "very_serious",
+  "n": 55.8,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 23,
+  "under_25_pct": 53,
+  "literacy_pct": 99.7,
+  "tier_numeric": 4
+ },
+ "TKM": {
+  "p": "very_serious",
+  "n": 18.0,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 27,
+  "under_25_pct": 42,
+  "literacy_pct": 99.9,
+  "tier_numeric": 4
+ },
+ "TLS": {
+  "p": "satisfactory",
+  "n": 35.0,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 20,
+  "under_25_pct": 55,
+  "literacy_pct": 69.4,
+  "tier_numeric": 5
+ },
+ "PNG": {
+  "p": "problematic",
+  "n": 18.8,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 22,
+  "under_25_pct": 55,
+  "literacy_pct": 87.0,
+  "tier_numeric": 4
+ },
+ "FJI": {
+  "p": "satisfactory",
+  "n": 74.7,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 28,
+  "under_25_pct": 40,
+  "literacy_pct": 99.1,
+  "tier_numeric": 4
+ },
+ "WSM": {
+  "p": "problematic",
+  "n": 21.2,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 22,
+  "under_25_pct": 52,
+  "literacy_pct": 98.0,
+  "tier_numeric": 5
+ },
+ "VUT": {
+  "p": null,
+  "n": 22.4,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 21,
+  "under_25_pct": 55,
+  "literacy_pct": 88.0,
+  "tier_numeric": 5
+ },
+ "SLB": {
+  "p": null,
+  "n": 29.0,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 20,
+  "under_25_pct": 57,
+  "literacy_pct": 76.6,
+  "tier_numeric": 5
+ },
+ "TON": {
+  "p": "problematic",
+  "n": 67.4,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 22,
+  "under_25_pct": 50,
+  "literacy_pct": 99.5,
+  "tier_numeric": 5
+ },
+ "KIR": {
+  "p": null,
+  "n": 89.4,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 23,
+  "under_25_pct": 50,
+  "literacy_pct": 98.6,
+  "tier_numeric": 5
+ },
+ "TUV": {
+  "p": null,
+  "n": 35.2,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 24,
+  "under_25_pct": 48,
+  "literacy_pct": 100,
+  "tier_numeric": 5
+ },
+ "NRU": {
+  "p": null,
+  "n": 83.0,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 26,
+  "under_25_pct": 45,
+  "literacy_pct": 96.6,
+  "tier_numeric": 5
+ },
+ "PLW": {
+  "p": null,
+  "n": 83.9,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 34,
+  "under_25_pct": 32,
+  "literacy_pct": 99.8,
+  "tier_numeric": 5
+ },
+ "MHL": {
+  "p": null,
+  "n": 65.9,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 23,
+  "under_25_pct": 48,
+  "literacy_pct": 95.8,
+  "tier_numeric": 4
+ },
+ "FSM": {
+  "p": null,
+  "n": 39.5,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 23,
+  "under_25_pct": 48,
+  "literacy_pct": 89,
+  "tier_numeric": 5
+ },
+ "NCL": {
+  "p": null,
+  "n": 82.0,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 33,
+  "under_25_pct": 35,
+  "literacy_pct": 96.1,
+  "tier_numeric": 4
+ },
+ "PYF": {
+  "p": null,
+  "n": 72.7,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 34,
+  "under_25_pct": 35,
+  "literacy_pct": 98,
+  "tier_numeric": 4
+ },
+ "MAC": {
+  "p": null,
+  "n": 89.8,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 40,
+  "under_25_pct": 18,
+  "literacy_pct": 96.5,
+  "tier_numeric": 4
+ },
+ "PRT": {
+  "p": "satisfactory",
+  "n": 88.5,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 46,
+  "under_25_pct": 24,
+  "literacy_pct": 94.5,
+  "tier_numeric": 3
+ },
+ "CHE": {
+  "p": "satisfactory",
+  "n": 97.3,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 43,
+  "under_25_pct": 26,
+  "literacy_pct": 99,
+  "tier_numeric": 2
+ },
+ "NLD": {
+  "p": "good",
+  "n": 97.0,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 42,
+  "under_25_pct": 28,
+  "literacy_pct": 99,
+  "tier_numeric": 2
+ },
+ "BEL": {
+  "p": "satisfactory",
+  "n": 95.8,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 42,
+  "under_25_pct": 28,
+  "literacy_pct": 99,
+  "tier_numeric": 2
+ },
+ "AUT": {
+  "p": "satisfactory",
+  "n": 91.9,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 44,
+  "under_25_pct": 26,
+  "literacy_pct": 98,
+  "tier_numeric": 3
+ },
+ "IRL": {
+  "p": "good",
+  "n": 97.2,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 38,
+  "under_25_pct": 32,
+  "literacy_pct": 99,
+  "tier_numeric": 3
+ },
+ "NOR": {
+  "p": "good",
+  "n": 99,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 40,
+  "under_25_pct": 30,
+  "literacy_pct": 100,
+  "tier_numeric": 2
+ },
+ "ISL": {
+  "p": "satisfactory",
+  "n": 98.2,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 37,
+  "under_25_pct": 30,
+  "literacy_pct": 99,
+  "tier_numeric": 4
+ },
+ "DNK": {
+  "p": "good",
+  "n": 99.8,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 42,
+  "under_25_pct": 28,
+  "literacy_pct": 99,
+  "tier_numeric": 3
+ },
+ "FIN": {
+  "p": "good",
+  "n": 93.7,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 43,
+  "under_25_pct": 26,
+  "literacy_pct": 100,
+  "tier_numeric": 3
+ },
+ "CZE": {
+  "p": "satisfactory",
+  "n": 87.7,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 43,
+  "under_25_pct": 26,
+  "literacy_pct": 99,
+  "tier_numeric": 3
+ },
+ "ROU": {
+  "p": "problematic",
+  "n": 91.3,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 43,
+  "under_25_pct": 28,
+  "literacy_pct": 99.2,
+  "tier_numeric": 3
+ },
+ "GRC": {
+  "p": "problematic",
+  "n": 86.3,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 46,
+  "under_25_pct": 24,
+  "literacy_pct": 93.9,
+  "tier_numeric": 3
+ },
+ "LUX": {
+  "p": "satisfactory",
+  "n": 99.1,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 40,
+  "under_25_pct": 28,
+  "literacy_pct": null,
+  "tier_numeric": 2
+ },
+ "HUN": {
+  "p": "problematic",
+  "n": 93.8,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 44,
+  "under_25_pct": 26,
+  "literacy_pct": 98.9,
+  "tier_numeric": 3
+ },
+ "SVK": {
+  "p": "satisfactory",
+  "n": 89.8,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 42,
+  "under_25_pct": 28,
+  "literacy_pct": 99.6,
+  "tier_numeric": 4
+ },
+ "SVN": {
+  "p": "satisfactory",
+  "n": 90.8,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 44,
+  "under_25_pct": 26,
+  "literacy_pct": 99.5,
+  "tier_numeric": 4
+ },
+ "HRV": {
+  "p": "problematic",
+  "n": 83.6,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 44,
+  "under_25_pct": 26,
+  "literacy_pct": 98.2,
+  "tier_numeric": 4
+ },
+ "EST": {
+  "p": "good",
+  "n": 92.2,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 42,
+  "under_25_pct": 26,
+  "literacy_pct": 99.9,
+  "tier_numeric": 4
+ },
+ "LVA": {
+  "p": "satisfactory",
+  "n": 92.7,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 44,
+  "under_25_pct": 26,
+  "literacy_pct": 99.9,
+  "tier_numeric": 4
+ },
+ "LTU": {
+  "p": "satisfactory",
+  "n": 89.2,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 44,
+  "under_25_pct": 26,
+  "literacy_pct": 99.8,
+  "tier_numeric": 4
+ },
+ "BGR": {
+  "p": "problematic",
+  "n": 82.4,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 46,
+  "under_25_pct": 24,
+  "literacy_pct": 98.3,
+  "tier_numeric": 3
+ },
+ "MLT": {
+  "p": "problematic",
+  "n": 93.9,
+  "c": "tier4_user",
+  "t": "moderate",
+  "median_age": 42,
+  "under_25_pct": 26,
+  "literacy_pct": 93.3,
+  "tier_numeric": 4
+ },
+ "CYP": {
+  "p": "problematic",
+  "n": 89.6,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 38,
+  "under_25_pct": 28,
+  "literacy_pct": 98.7,
+  "tier_numeric": 4
+ },
+ "SRB": {
+  "p": "difficult",
+  "n": 87.7,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 43,
+  "under_25_pct": 26,
+  "literacy_pct": 99.3,
+  "tier_numeric": 4
+ },
+ "BIH": {
+  "p": "difficult",
+  "n": 86.1,
+  "c": "tier5_no_agency",
+  "t": "high",
+  "median_age": 43,
+  "under_25_pct": 26,
+  "literacy_pct": 97.0,
+  "tier_numeric": 5
+ },
+ "MNE": {
+  "p": "satisfactory",
+  "n": 88.9,
+  "c": "tier5_no_agency",
+  "t": "moderate",
+  "median_age": 39,
+  "under_25_pct": 28,
+  "literacy_pct": 98.5,
+  "tier_numeric": 5
+ },
+ "MKD": {
+  "p": "problematic",
+  "n": 93.1,
+  "c": "tier5_no_agency",
+  "t": "moderate",
+  "median_age": 39,
+  "under_25_pct": 28,
+  "literacy_pct": 96.1,
+  "tier_numeric": 5
+ },
+ "ALB": {
+  "p": "problematic",
+  "n": 85.9,
+  "c": "tier5_no_agency",
+  "t": "moderate",
+  "median_age": 37,
+  "under_25_pct": 30,
+  "literacy_pct": 97.7,
+  "tier_numeric": 5
+ },
+ "TUR": {
+  "p": "very_serious",
+  "n": 89.8,
+  "c": "tier3_emerging",
+  "t": "moderate",
+  "median_age": 32,
+  "under_25_pct": 35,
+  "literacy_pct": 97.3,
+  "tier_numeric": 3
+ },
+ "UKR": {
+  "p": "problematic",
+  "n": 82.5,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 41,
+  "under_25_pct": 28,
+  "literacy_pct": 99.4,
+  "tier_numeric": 2
+ },
+ "BLR": {
+  "p": "very_serious",
+  "n": 94.3,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 41,
+  "under_25_pct": 28,
+  "literacy_pct": 99.9,
+  "tier_numeric": 4
+ },
+ "MDA": {
+  "p": "satisfactory",
+  "n": 77.4,
+  "c": "tier5_no_agency",
+  "t": "moderate",
+  "median_age": 38,
+  "under_25_pct": 28,
+  "literacy_pct": 99.4,
+  "tier_numeric": 5
+ },
+ "AND": {
+  "p": "problematic",
+  "n": 94.4,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 45,
+  "under_25_pct": 24,
+  "literacy_pct": 100,
+  "tier_numeric": 5
+ },
+ "MCO": {
+  "p": null,
+  "n": 99.0,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 55,
+  "under_25_pct": 22,
+  "literacy_pct": 99,
+  "tier_numeric": 5
+ },
+ "SMR": {
+  "p": null,
+  "n": 97.4,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 46,
+  "under_25_pct": 24,
+  "literacy_pct": 99.9,
+  "tier_numeric": 5
+ },
+ "VAT": {
+  "p": null,
+  "n": 87.0,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 60,
+  "under_25_pct": 5,
+  "literacy_pct": null,
+  "tier_numeric": 5
+ },
+ "XKX": {
+  "p": "problematic",
+  "n": 89.4,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 30,
+  "under_25_pct": 40,
+  "literacy_pct": 91.9,
+  "tier_numeric": 5
+ },
+ "LIE": {
+  "p": "satisfactory",
+  "n": 98.3,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 44,
+  "under_25_pct": 26,
+  "literacy_pct": 100,
+  "tier_numeric": 5
+ },
+ "GEO": {
+  "p": "difficult",
+  "n": 83.8,
+  "c": "tier5_no_agency",
+  "t": "high",
+  "median_age": 38,
+  "under_25_pct": 24,
+  "literacy_pct": 99.7,
+  "tier_numeric": 5
+ },
+ "ARM": {
+  "p": "problematic",
+  "n": 81.3,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 37,
+  "under_25_pct": 28,
+  "literacy_pct": 99.8,
+  "tier_numeric": 4
+ },
+ "AZE": {
+  "p": "very_serious",
+  "n": 90.8,
+  "c": "tier3_emerging",
+  "t": "unknown",
+  "median_age": 33,
+  "under_25_pct": 30,
+  "literacy_pct": 99.8,
+  "tier_numeric": 3
+ },
+ "GIB": {
+  "p": null,
+  "n": 94.4,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 35,
+  "under_25_pct": 26,
+  "literacy_pct": null,
+  "tier_numeric": 5
+ },
+ "ARE": {
+  "p": "very_serious",
+  "n": 100,
+  "c": "tier2_advanced",
+  "t": "moderate",
+  "median_age": 33,
+  "under_25_pct": 28,
+  "literacy_pct": 98.8,
+  "tier_numeric": 2
+ },
+ "SAU": {
+  "p": "very_serious",
+  "n": 100,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 31,
+  "under_25_pct": 37,
+  "literacy_pct": 97.9,
+  "tier_numeric": 3
+ },
+ "ISR": {
+  "p": "difficult",
+  "n": 88.2,
+  "c": "tier2_advanced",
+  "t": "high",
+  "median_age": 30,
+  "under_25_pct": 37,
+  "literacy_pct": 91.8,
+  "tier_numeric": 2
+ },
+ "QAT": {
+  "p": "problematic",
+  "n": 98.1,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 33,
+  "under_25_pct": 27,
+  "literacy_pct": 97.8,
+  "tier_numeric": 4
+ },
+ "JOR": {
+  "p": "very_serious",
+  "n": 95.6,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 24,
+  "under_25_pct": 40,
+  "literacy_pct": 94.4,
+  "tier_numeric": 4
+ },
+ "LBN": {
+  "p": "difficult",
+  "n": 80.6,
+  "c": "tier4_user",
+  "t": "low",
+  "median_age": 30,
+  "under_25_pct": 38,
+  "literacy_pct": 92.0,
+  "tier_numeric": 4
+ },
+ "IRQ": {
+  "p": "very_serious",
+  "n": 81.5,
+  "c": "tier5_no_agency",
+  "t": "moderate",
+  "median_age": 21,
+  "under_25_pct": 52,
+  "literacy_pct": 84.1,
+  "tier_numeric": 5
+ },
+ "IRN": {
+  "p": "very_serious",
+  "n": 85.3,
+  "c": "tier3_emerging",
+  "t": "high",
+  "median_age": 32,
+  "under_25_pct": 37,
+  "literacy_pct": 88.9,
+  "tier_numeric": 3
+ },
+ "BHR": {
+  "p": "very_serious",
+  "n": 100,
+  "c": "tier4_user",
+  "t": "high",
+  "median_age": 32,
+  "under_25_pct": 29,
+  "literacy_pct": 97.8,
+  "tier_numeric": 4
+ },
+ "KWT": {
+  "p": "difficult",
+  "n": 99.7,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 34,
+  "under_25_pct": 28,
+  "literacy_pct": 96.5,
+  "tier_numeric": 5
+ },
+ "OMN": {
+  "p": "difficult",
+  "n": 95.3,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 31,
+  "under_25_pct": 38,
+  "literacy_pct": 97.3,
+  "tier_numeric": 4
+ },
+ "PSE": {
+  "p": "very_serious",
+  "n": 86.6,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 20,
+  "under_25_pct": 46,
+  "literacy_pct": 97.9,
+  "tier_numeric": 5
+ },
+ "YEM": {
+  "p": "very_serious",
+  "n": 17.5,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": 19,
+  "under_25_pct": 55,
+  "literacy_pct": 37.1,
+  "tier_numeric": 5
+ },
+ "SYR": {
+  "p": "very_serious",
+  "n": 33.8,
+  "c": "tier5_no_agency",
+  "t": "unknown",
+  "median_age": "~23",
+  "under_25_pct": 48,
+  "literacy_pct": 94.4,
+  "tier_numeric": 5
+ },
+ "GRL": {
+  "p": null,
+  "n": 69.5,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 35,
+  "under_25_pct": 28,
+  "literacy_pct": 100,
+  "tier_numeric": 4
+ },
+ "ATA": {
+  "p": null,
+  "n": null,
+  "c": "tier4_user",
+  "t": "unknown",
+  "median_age": 35,
+  "under_25_pct": 10,
+  "literacy_pct": null,
+  "tier_numeric": 4
+ }
+}

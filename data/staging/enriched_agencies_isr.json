@@ -1,0 +1,92 @@
+{
+  "ISR_government_israelspaceagency": {
+    "country_iso3": "ISR",
+    "name": "Israel Space Agency",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The Israel Space Agency (ISA) is a governmental body that coordinates all Israeli space research programs with scientific and commercial goals. It operates under the Ministry of Innovation, Science and Technology.",
+    "official_website": "https://www.space.gov.il/en",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ISR_company_israelaerospaceindustriesiai": {
+    "country_iso3": "ISR",
+    "name": "Israel Aerospace Industries (IAI)",
+    "stakeholder_type": "company",
+    "subtype": "major_aerospace_company",
+    "description_short": "Israel's largest state-owned aerospace and aviation manufacturer, producing a wide range of systems for both military and civilian use, including satellites, launch vehicles, and various space-based systems.",
+    "official_website": "https://www.iai.co.il/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ISR_company_elbitsystems": {
+    "country_iso3": "ISR",
+    "name": "Elbit Systems",
+    "stakeholder_type": "company",
+    "subtype": "major_aerospace_company",
+    "description_short": "A major Israeli defense electronics company that provides a wide range of airborne, land, and naval systems. Their space division is a key player in space electro-optics and observation systems.",
+    "official_website": "https://elbitsystems.com/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ISR_company_rafaeladvanceddefensesystems": {
+    "country_iso3": "ISR",
+    "name": "Rafael Advanced Defense Systems",
+    "stakeholder_type": "company",
+    "subtype": "major_aerospace_company",
+    "description_short": "An Israeli defense technology company that develops and produces a wide range of advanced defense systems, including satellite propulsion systems and other space technologies.",
+    "official_website": "https://www.rafael.co.il/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ISR_university_technionisraelinstituteoftechnology": {
+    "country_iso3": "ISR",
+    "name": "Technion – Israel Institute of Technology",
+    "stakeholder_type": "university",
+    "subtype": "aerospace_program",
+    "description_short": "A leading public research university in Haifa, its Faculty of Aerospace Engineering is a top-ranked institution for research and education in aerospace sciences and engineering.",
+    "official_website": "https://www.technion.ac.il/en/home-2/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ISR_university_telavivuniversity": {
+    "country_iso3": "ISR",
+    "name": "Tel Aviv University",
+    "stakeholder_type": "university",
+    "subtype": "aerospace_program",
+    "description_short": "A major Israeli university with a Space Engineering Center that engages in research, development, and education in space technology, including nano-satellite projects.",
+    "official_website": "https://english.tau.ac.il/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ISR_government_idfspacedirectorate": {
+    "country_iso3": "ISR",
+    "name": "IDF Space Directorate",
+    "stakeholder_type": "government",
+    "subtype": "military_space_branch",
+    "description_short": "The space warfare unit of the Israel Defense Forces (IDF), administered by the Israeli Air Force, established to consolidate and advance Israel's military space capabilities.",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

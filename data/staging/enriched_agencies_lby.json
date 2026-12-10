@@ -1,0 +1,67 @@
+{
+  "LBY_government_libyancenterforremotesensingandspacescience": {
+    "country_iso3": "LBY",
+    "name": "Libyan Center for Remote Sensing and Space Science",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Established in 1989, LCRSSS is a governmental research organization focused on remote sensing, space sciences, and seismology. It is the primary national body for space-related activities.",
+    "official_website": "http://www.lcrsss.org.ly/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "LBY_government_aeronauticsspaceresearchcenter": {
+    "country_iso3": "LBY",
+    "name": "Aeronautics & Space Research Center",
+    "stakeholder_type": "government",
+    "subtype": "military_space_branch",
+    "description_short": "A research center under the Ministry of Defense established in 2013, focused on research and development in aviation and space for defense applications, including unmanned aircraft systems and satellite studies.",
+    "official_website": "https://ardo.gov.ly/en/aeronautics-space-research-center/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "LBY_university_universityoftripoliaeronauticalengineeringdepartment": {
+    "country_iso3": "LBY",
+    "name": "University of Tripoli - Aeronautical Engineering Department",
+    "stakeholder_type": "university",
+    "subtype": "aerospace_program",
+    "description_short": "Established in 1975, the department within the Faculty of Engineering offers undergraduate and postgraduate degrees in aeronautical and aerospace disciplines.",
+    "official_website": "https://uot.edu.ly/eng/ae",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "LBY_company_libyaaeroaviationtechnologycoltd": {
+    "country_iso3": "LBY",
+    "name": "Libya Aero Aviation Technology Co. Ltd.",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "An aviation services company established in 2015, providing technical support, logistics, and consultancy for the aviation sector in Libya. While primarily aviation-focused, its name 'الفضاء لتكنولوجيا الطيران' translates to 'Space and Aviation Technology Co.'.",
+    "official_website": "https://libyaaero.com/",
+    "priority_score": 70,
+    "relevance_score": 70,
+    "public_visibility_score": 60,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  },
+  "LBY_ngo_roayaforastronomyandspaceapplications": {
+    "country_iso3": "LBY",
+    "name": "Roaya for Astronomy and Space Applications",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "A non-governmental organization that promotes STEM education through astronomy and space science outreach, including running astronomical clubs in Libyan schools with the support of the Ministry of Education.",
+    "official_website": "https://roaya-ly.org/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 65,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

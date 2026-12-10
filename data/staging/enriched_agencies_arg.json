@@ -1,0 +1,93 @@
+{
+  "ARG_government_comisinnacionaldeactividadesespacialesconae": {
+    "country_iso3": "ARG",
+    "name": "Comisión Nacional de Actividades Espaciales (CONAE)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Argentina's national space agency, responsible for planning, executing, and managing the country's space activities for peaceful purposes.",
+    "official_website": "https://www.argentina.gob.ar/ciencia/conae",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ARG_industry_invapse": {
+    "country_iso3": "ARG",
+    "name": "INVAP S.E.",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_company_upstream",
+    "description_short": "A high-tech company that designs, manufactures, and integrates satellites, payloads, and ground stations. It is a key contractor for CONAE and has developed numerous satellites, including the SAC and ARSAT series.",
+    "official_website": "https://www.invap.com.ar/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ARG_industry_vengsa": {
+    "country_iso3": "ARG",
+    "name": "VENG S.A.",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_company_upstream",
+    "description_short": "A company specializing in space activities, including the development of the Tronador II satellite launch vehicle. It also provides services and technological developments for the space sector.",
+    "official_website": "https://veng.com.ar/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ARG_industry_fbricaargentinadeavionesbrigadiersanmartnsafadea": {
+    "country_iso3": "ARG",
+    "name": "Fábrica Argentina de Aviones \"Brigadier San Martín\" S.A. (FAdeA)",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_company_upstream",
+    "description_short": "Argentina's main aircraft manufacturer, involved in the design, production, and maintenance of civil and military aircraft.",
+    "official_website": "https://www.fadeasa.com.ar/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ARG_academia_universidadnacionaldelaplataunlp": {
+    "country_iso3": "ARG",
+    "name": "Universidad Nacional de La Plata (UNLP)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A leading public university in Argentina with a Faculty of Engineering that offers a degree in Aerospace Engineering and is involved in national satellite projects.",
+    "official_website": "https://unlp.edu.ar/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ARG_academia_universidadnacionaldecrdobaunc": {
+    "country_iso3": "ARG",
+    "name": "Universidad Nacional de Córdoba (UNC)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A major public university with a Faculty of Exact, Physical and Natural Sciences that houses a Department of Aerospace Engineering and is involved in aerospace research and development, including nanosatellite projects.",
+    "official_website": "https://www.unc.edu.ar/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ARG_ngo_asociacinargentinadetecnologaespacialaate": {
+    "country_iso3": "ARG",
+    "name": "Asociación Argentina de Tecnología Espacial (AATE)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "A non-governmental, non-profit organization dedicated to promoting and developing space activities in Argentina for peaceful purposes.",
+    "official_website": "http://www.aate.org/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

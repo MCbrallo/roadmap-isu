@@ -1,0 +1,78 @@
+{
+  "KWT_government_kuwaitnationalspaceresearchcenter": {
+    "country_iso3": "KWT",
+    "name": "Kuwait National Space Research Center",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Established in September 2024, the Kuwait National Space Research Center (Kuwait-NSRC) is the primary national institution for space science and technology research, aiming to advance Kuwait's contributions to the global space sector.",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "KWT_commercial_kuwaitspacecompany": {
+    "country_iso3": "KWT",
+    "name": "Kuwait Space Company",
+    "stakeholder_type": "commercial",
+    "subtype": "satellite_operator",
+    "description_short": "A recently formed company focused on satellite-based telecommunications, with plans to launch a geostationary (GEO) communications satellite to provide sovereign bandwidth for critical sectors.",
+    "official_website": "https://kuwaitspace.com/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "KWT_commercial_gulfsatcommunications": {
+    "country_iso3": "KWT",
+    "name": "Gulfsat Communications",
+    "stakeholder_type": "commercial",
+    "subtype": "satellite_service_provider",
+    "description_short": "Established in 1995, Gulfsat is a prominent satellite communications service provider in Kuwait, offering advanced satellite solutions for enterprise and government organizations.",
+    "official_website": "https://www.gulfsat.com/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "KWT_commercial_samax": {
+    "country_iso3": "KWT",
+    "name": "Sama X",
+    "stakeholder_type": "commercial",
+    "subtype": "satellite_service_provider",
+    "description_short": "A subsidiary of Alghanim Industries, Sama X is the exclusive provider of Starlink satellite internet services in Kuwait, offering advanced connectivity solutions.",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "KWT_academic_kuwaituniversity": {
+    "country_iso3": "KWT",
+    "name": "Kuwait University",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "A leading academic institution in Kuwait with active space-related programs, including a B.Sc. in Engineering Physics (Remote Sensing). The university was a key leader in the development and launch of Kuwait's first satellite, KuwaitSat-1.",
+    "official_website": "http://www.kuniv.edu.kw/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "KWT_government_kuwaitfoundationfortheadvancementofsciences": {
+    "country_iso3": "KWT",
+    "name": "Kuwait Foundation for the Advancement of Sciences",
+    "stakeholder_type": "government",
+    "subtype": "research_funding_agency",
+    "description_short": "A key governmental organization that funds and supports scientific research and development in Kuwait, including space-related projects like KuwaitSat-1 and the establishment of the Kuwait National Space Research Center.",
+    "official_website": "https://www.kfas.org/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "BEN_government_ministredunumriqueetdeladigitalisation": {
+    "country_iso3": "BEN",
+    "name": "Ministère du Numérique et de la Digitalisation",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The Ministry of Digital Affairs and Digitalization is responsible for implementing and monitoring the state's policy in the digital economy and communications. It plays a key role in the country's digital transformation, including the adoption of space-based technologies like satellite internet.",
+    "official_website": "https://numerique.gouv.bj/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BEN_government_agencedessystmesdinformationetdunumriqueasin": {
+    "country_iso3": "BEN",
+    "name": "Agence des Systèmes d'Information et du Numérique (ASIN)",
+    "stakeholder_type": "government",
+    "subtype": "agency",
+    "description_short": "The Information Systems and Digital Agency is the operational arm of the Ministry of Digital Affairs and Digitalization, responsible for implementing digital projects. It manages the national e-services portal and is involved in the country's cybersecurity efforts.",
+    "official_website": "https://asin.bj/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BEN_scientific_clubastronomiqueorionbnin": {
+    "country_iso3": "BEN",
+    "name": "Club Astronomique Orion Bénin",
+    "stakeholder_type": "scientific",
+    "subtype": "ngo",
+    "description_short": "A grassroots association in Benin focused on promoting astronomy and space science among the youth through various outreach and educational activities.",
+    "priority_score": 60,
+    "relevance_score": 70,
+    "public_visibility_score": 50,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  },
+  "BEN_scientific_siriusspaceassociation": {
+    "country_iso3": "BEN",
+    "name": "Sirius Space Association",
+    "stakeholder_type": "scientific",
+    "subtype": "ngo",
+    "description_short": "A local association in Benin dedicated to fostering interest in space science and related fields through educational initiatives.",
+    "priority_score": 60,
+    "relevance_score": 70,
+    "public_visibility_score": 50,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  }
+}

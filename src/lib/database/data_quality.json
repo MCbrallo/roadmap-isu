@@ -1,0 +1,1618 @@
+{
+ "generated_at": "2026-06-01",
+ "countries": 208,
+ "gate_fields": 15,
+ "totals": {
+  "claims": 3525,
+  "by_status": {
+   "triangulated": 203,
+   "sourced": 2482,
+   "gap": 605,
+   "verified": 235
+  },
+  "distinct_sources": 1394,
+  "tier": {
+   "tier1": 2189,
+   "tier2": 708,
+   "tier4": 531,
+   "tier3": 97
+  },
+  "weak_citations": 19,
+  "stale_sources": 36,
+  "refresh_due": 419
+ },
+ "top_sources": [
+  [
+   "World Bank Open Data",
+   768
+  ],
+  [
+   "No authoritative trust survey covers thi",
+   254
+  ],
+  [
+   "NASA",
+   209
+  ],
+  [
+   "UNOOSA",
+   209
+  ],
+  [
+   "Missile Technology Control Regime",
+   208
+  ],
+  [
+   "Hague Code of Conduct (Austrian Federal ",
+   208
+  ],
+  [
+   "World Bank / ITU",
+   199
+  ],
+  [
+   "Reporters Without Borders (RSF)",
+   178
+  ],
+  [
+   "No direct survey of public space attitud",
+   125
+  ],
+  [
+   "Wellcome / Gallup via OWID",
+   106
+  ],
+  [
+   "Minority Rights Group",
+   94
+  ],
+  [
+   "No national readership survey for this m",
+   84
+  ]
+ ],
+ "methods": [
+  [
+   "worldbank_api",
+   967
+  ],
+  [
+   "authoritative_list",
+   832
+  ],
+  [
+   "honest_gap",
+   447
+  ],
+  [
+   "survey_grounding",
+   349
+  ],
+  [
+   "narrative_set",
+   185
+  ],
+  [
+   "rsf_index_2026",
+   178
+  ],
+  [
+   "official_census",
+   113
+  ],
+  [
+   "curated_directory",
+   95
+  ],
+  [
+   "removed_fabrication",
+   84
+  ],
+  [
+   "survey",
+   83
+  ],
+  [
+   "reuters_dnr_market",
+   47
+  ],
+  [
+   "cia_factbook",
+   36
+  ],
+  [
+   "web_verify",
+   28
+  ],
+  [
+   "freedom_house_proxy",
+   20
+  ],
+  [
+   "web_backfill",
+   17
+  ],
+  [
+   "narrative_delete",
+   15
+  ],
+  [
+   "narrative_remove_array_item",
+   9
+  ],
+  [
+   "web_remove",
+   9
+  ],
+  [
+   "conflict_resolved",
+   5
+  ],
+  [
+   "web_remove_fabrication",
+   5
+  ],
+  [
+   "succession_rule",
+   1
+  ]
+ ],
+ "per_country": [
+  {
+   "iso": "AUS",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "AUT",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "BEL",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "BGR",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "BRA",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "CAN",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "CZE",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "DEU",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "DNK",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "ESP",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "FIN",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "FRA",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "GBR",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "GHA",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "GRC",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "HRV",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "HUN",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "IND",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "IRL",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "ITA",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "JPN",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "KEN",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "LVA",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "MAR",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "MLI",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "MLT",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "NGA",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "NLD",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "POL",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "PRT",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "ROU",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "SVK",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "SWE",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "USA",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "ZAF",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "ZWE",
+   "sourced": 15,
+   "gap": 0,
+   "triangulated": 1,
+   "coverage": 100
+  },
+  {
+   "iso": "ALB",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "ARE",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "ARG",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "BEN",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "BFA",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "BIH",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "BOL",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "CHE",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "CHL",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "CHN",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "CIV",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "CMR",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "COL",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "COM",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "CRI",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "CYP",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "DOM",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "DZA",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "ECU",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "EGY",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "EST",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "ETH",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "GAB",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "GEO",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "GIN",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "GMB",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "HKG",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "IDN",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "KGZ",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "KOR",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "LBR",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "LSO",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "LTU",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "LUX",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "MDG",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "MEX",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "MKD",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "MNE",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "MRT",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "MUS",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "MWI",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "MYS",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "NAM",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "NER",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "NIC",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "NOR",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "NZL",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "PER",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "PHL",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "SAU",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "SEN",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "SLV",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "SRB",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "SVN",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "SWZ",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "THA",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "TUN",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "TUR",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "TZA",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "UGA",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "UKR",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "ZMB",
+   "sourced": 14,
+   "gap": 1,
+   "triangulated": 1,
+   "coverage": 93
+  },
+  {
+   "iso": "ARM",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "AZE",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "BDI",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "BGD",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "BWA",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "COG",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "CPV",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "GTM",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "HND",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "IRN",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "IRQ",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "ISL",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "ISR",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "JAM",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "JOR",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "KAZ",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "KHM",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "LAO",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "LBN",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "LBY",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "LKA",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "MDA",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "MMR",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "MNG",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "MOZ",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "NPL",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "PRY",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "PSE",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "RUS",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "SDN",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "SLE",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "SYC",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "TGO",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "TJK",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "TWN",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "URY",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "UZB",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "VEN",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "WSM",
+   "sourced": 13,
+   "gap": 2,
+   "triangulated": 1,
+   "coverage": 87
+  },
+  {
+   "iso": "AFG",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "AGO",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "BHR",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "BLR",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "CAF",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 0,
+   "coverage": 80
+  },
+  {
+   "iso": "COD",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "GNB",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "HTI",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "KWT",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "LIE",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "MDV",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "PAN",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "QAT",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "RWA",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "SGP",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "STP",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "TCD",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "TTO",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "VNM",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "XKX",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 0,
+   "coverage": 80
+  },
+  {
+   "iso": "YEM",
+   "sourced": 12,
+   "gap": 3,
+   "triangulated": 1,
+   "coverage": 80
+  },
+  {
+   "iso": "AND",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "BLZ",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "BRN",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "BTN",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "CUB",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "DJI",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "ERI",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "FJI",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "GNQ",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "GRD",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "GUY",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "OMN",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "PAK",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "PNG",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "PRK",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "SOM",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "SSD",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 0,
+   "coverage": 73
+  },
+  {
+   "iso": "SUR",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "SYR",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "TKM",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "TLS",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "TON",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "VUT",
+   "sourced": 11,
+   "gap": 4,
+   "triangulated": 1,
+   "coverage": 73
+  },
+  {
+   "iso": "ATG",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "BHS",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "BRB",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "DMA",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "FSM",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "GRL",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "KIR",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "KNA",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "LCA",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "MAC",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "MCO",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "MHL",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "NCL",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "NRU",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "PLW",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "PRI",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "PYF",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "SLB",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "SMR",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "TUV",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "VCT",
+   "sourced": 10,
+   "gap": 5,
+   "triangulated": 1,
+   "coverage": 67
+  },
+  {
+   "iso": "GIB",
+   "sourced": 9,
+   "gap": 6,
+   "triangulated": 1,
+   "coverage": 60
+  },
+  {
+   "iso": "GUF",
+   "sourced": 9,
+   "gap": 6,
+   "triangulated": 1,
+   "coverage": 60
+  },
+  {
+   "iso": "ESH",
+   "sourced": 7,
+   "gap": 8,
+   "triangulated": 1,
+   "coverage": 47
+  },
+  {
+   "iso": "VAT",
+   "sourced": 7,
+   "gap": 8,
+   "triangulated": 1,
+   "coverage": 47
+  },
+  {
+   "iso": "XSL",
+   "sourced": 6,
+   "gap": 9,
+   "triangulated": 0,
+   "coverage": 40
+  },
+  {
+   "iso": "ATA",
+   "sourced": 5,
+   "gap": 10,
+   "triangulated": 0,
+   "coverage": 33
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "UZB_government_agencyforspaceresearchandtechnologiesuzbekcosmos": {
+    "country_iso3": "UZB",
+    "name": "Agency for Space Research and Technologies (Uzbekcosmos)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The authorized state body responsible for the development and implementation of state policy in the field of space research and technology in Uzbekistan.",
+    "official_website": "https://uzbekcosmos.uz/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "UZB_company_tashkentmechanicalplanttmz": {
+    "country_iso3": "UZB",
+    "name": "Tashkent Mechanical Plant (TMZ)",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A leading high-technology company with a history in aircraft production (formerly Tashkent Aviation Production Association). Currently focuses on aircraft maintenance, repair, and manufacturing of components. Its direct involvement in the space sector is not fully verified but it represents a significant domestic aerospace manufacturing capability.",
+    "official_website": "http://www.tmz.uz/",
+    "priority_score": 75,
+    "relevance_score": 70,
+    "public_visibility_score": 80,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  },
+  "UZB_university_newuzbekistanuniversity": {
+    "country_iso3": "UZB",
+    "name": "New Uzbekistan University",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "Offers a Bachelor of Science in Aerospace Engineering program, developed in cooperation with the Technical University of Munich, focusing on aircraft, spacecraft, and satellite technologies.",
+    "official_website": "https://newuu.uz/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "UZB_university_turinpolytechnicuniversityintashkent": {
+    "country_iso3": "UZB",
+    "name": "Turin Polytechnic University in Tashkent",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "Provides a Bachelor's degree program in Aerospace Engineering and has a Department of Mechanical and Aerospace Engineering.",
+    "official_website": "https://polito.uz/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

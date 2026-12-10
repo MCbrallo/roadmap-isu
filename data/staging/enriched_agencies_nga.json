@@ -1,0 +1,93 @@
+{
+  "NGA_government_nationalspaceresearchanddevelopmentagencynasrda": {
+    "country_iso3": "NGA",
+    "name": "National Space Research and Development Agency (NASRDA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The primary civilian space agency of Nigeria, responsible for the development and application of space science and technology.",
+    "official_website": "https://nasrda.gov.ng/en/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NGA_company_nigeriancommunicationssatellitenigcomsatltd": {
+    "country_iso3": "NGA",
+    "name": "Nigerian Communications Satellite (NigComSat) Ltd.",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A government-owned company responsible for the operation and management of Nigeria's communication satellites, including NigComSat-1R. [4, 5, 10, 16, 17]",
+    "official_website": "https://nigcomsat.gov.ng/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NGA_government_defencespaceadministrationdsa": {
+    "country_iso3": "NGA",
+    "name": "Defence Space Administration (DSA)",
+    "stakeholder_type": "government",
+    "subtype": "military_space",
+    "description_short": "The military organization responsible for harnessing space products and services to support the Nigerian Armed Forces and other security agencies. [9, 18, 30, 40]",
+    "official_website": "https://dsa.mil.ng/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NGA_company_geoinfotechresourceslimited": {
+    "country_iso3": "NGA",
+    "name": "Geoinfotech Resources Limited",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A private company specializing in geospatial technology solutions, including GIS, drone surveying, mapping, and remote sensing data analysis. [3, 4]",
+    "official_website": "https://geoinfotech.ng/",
+    "priority_score": 75,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "NGA_university_africanuniversityofscienceandtechnologyaust": {
+    "country_iso3": "NGA",
+    "name": "African University of Science and Technology (AUST)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A private Pan-African university in Abuja offering postgraduate programs in Space & Aerospace Sciences through its Institute of Space Science and Technology. [13, 31, 34, 46]",
+    "official_website": "https://aust.edu.ng/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NGA_university_federaluniversityoftechnologyakurefuta": {
+    "country_iso3": "NGA",
+    "name": "Federal University of Technology, Akure (FUTA)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A federal university with a focus on technology that offers programs and conducts research related to space science and technology, including remote sensing and GIS.",
+    "official_website": "https://www.futa.edu.ng/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NGA_ngo_astronomicalsocietyofnigeriaasn": {
+    "country_iso3": "NGA",
+    "name": "Astronomical Society of Nigeria (ASN)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_society",
+    "description_short": "A professional organization for Nigerians involved in the teaching and research of astronomy, space science, and related disciplines.",
+    "official_website": "http://www.astronomicalsocietynigeria.org/",
+    "priority_score": 65,
+    "relevance_score": 75,
+    "public_visibility_score": 60,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

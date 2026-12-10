@@ -1,0 +1,93 @@
+{
+  "DNK_government_ministryofhighereducationandscience": {
+    "country_iso3": "DNK",
+    "name": "Ministry of Higher Education and Science",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The primary government body responsible for Denmark's space policy, strategy, and international cooperation in space activities, including with the European Space Agency (ESA).",
+    "official_website": "https://ufm.dk/en",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DNK_company_termaas": {
+    "country_iso3": "DNK",
+    "name": "Terma A/S",
+    "stakeholder_type": "company",
+    "subtype": "major_aerospace",
+    "description_short": "A major Danish defense and aerospace company with significant involvement in space, providing mission-critical electronics, software, and services for satellites and space missions.",
+    "official_website": "https://www.terma.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DNK_company_gomspace": {
+    "country_iso3": "DNK",
+    "name": "GomSpace",
+    "stakeholder_type": "company",
+    "subtype": "major_aerospace",
+    "description_short": "A leading global manufacturer and supplier of nanosatellites (CubeSats) for academic, government, and commercial customers, offering platforms, systems, and services.",
+    "official_website": "https://gomspace.com/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DNK_company_danishaerospacecompanyas": {
+    "country_iso3": "DNK",
+    "name": "Danish Aerospace Company A/S",
+    "stakeholder_type": "company",
+    "subtype": "major_aerospace",
+    "description_short": "A high-tech company specializing in advanced medical instrumentation and other engineering solutions for space applications, with a long history of providing equipment for human spaceflight.",
+    "official_website": "https://danishaerospace.com/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DNK_university_technicaluniversityofdenmarkdtunationalspaceinstitute": {
+    "country_iso3": "DNK",
+    "name": "Technical University of Denmark (DTU) - National Space Institute",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "Denmark's national space institute, conducting research, developing technology, and providing education in the fields of space science and engineering. It is a leading institution for space research in Denmark.",
+    "official_website": "https://www.space.dtu.dk/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DNK_university_aalborguniversityaauaauspace": {
+    "country_iso3": "DNK",
+    "name": "Aalborg University (AAU) - AAU Space",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A university with a strong focus on space-related research and education, particularly known for its student-led CubeSat projects and the AAU Space Tech Center.",
+    "official_website": "https://www.space.aau.dk/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DNK_ngo_copenhagensuborbitals": {
+    "country_iso3": "DNK",
+    "name": "Copenhagen Suborbitals",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "A crowdfunded, amateur-based organization with the goal of achieving human suborbital spaceflight. It is a significant player in the non-governmental space sector in Denmark.",
+    "official_website": "https://copenhagensuborbitals.com/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 85,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

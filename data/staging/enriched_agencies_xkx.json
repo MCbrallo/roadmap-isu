@@ -1,0 +1,41 @@
+{
+  "XKX_government_ministryofeducationsciencetechnologyandinnovation": {
+    "country_iso3": "XKX",
+    "name": "Ministry of Education, Science, Technology and Innovation",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The Ministry of Education, Science, Technology and Innovation is the primary government body in Kosovo responsible for shaping and implementing policies related to science, technology, and innovation. While it does not have a dedicated space agency, it is the key national entity that would oversee and support the development of any space-related activities and research.",
+    "official_website": "https://masht.rks-gov.net/",
+    "priority_score": 90,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "XKX_ngo_astronomyoutreachofkosovoaok": {
+    "country_iso3": "XKX",
+    "name": "Astronomy Outreach of Kosovo (AOK)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "Astronomy Outreach of Kosovo is a non-governmental organization dedicated to promoting astronomy and space science education and outreach in Kosovo. Founded in 2015, AOK has been instrumental in establishing the first national observatory and planetarium in the country, which opened in 2024, indicating a strong grassroots movement and public interest in space sciences.",
+    "official_website": "https://www.facebook.com/AstronomyOutreachofKosovo/",
+    "priority_score": 80,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "XKX_university_universityofprishtinahasanprishtina": {
+    "country_iso3": "XKX",
+    "name": "University of Prishtina \"Hasan Prishtina\"",
+    "stakeholder_type": "university",
+    "subtype": "public_university",
+    "description_short": "The University of Prishtina is the largest public university in Kosovo. While it does not have a specific aerospace or satellite engineering program, its faculties of Electrical and Computer Engineering, Mechanical Engineering, and Mathematics and Natural Sciences provide the foundational education and research capabilities that could support future space-related endeavors.",
+    "official_website": "https://www.uni-pr.edu/",
+    "priority_score": 75,
+    "relevance_score": 70,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

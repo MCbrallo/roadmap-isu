@@ -1,0 +1,54 @@
+{
+  "KHM_government_ministryofpostandtelecommunicationsmptc": {
+    "country_iso3": "KHM",
+    "name": "Ministry of Post and Telecommunications (MPTC)",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The primary government body responsible for the development of Cambodia's telecommunications and space sector, including the formulation of a national space policy.",
+    "official_website": "https://www.mptc.gov.kh/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "KHM_university_instituteoftechnologyofcambodiaitc": {
+    "country_iso3": "KHM",
+    "name": "Institute of Technology of Cambodia (ITC)",
+    "stakeholder_type": "university",
+    "subtype": "research_institute",
+    "description_short": "A leading technical university in Cambodia, actively involved in the nation's first satellite project, the Apsara-1 CubeSat, in collaboration with the University of Tokyo.",
+    "official_website": "https://www.itc.edu.kh/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "KHM_company_arunatechnologyltd": {
+    "country_iso3": "KHM",
+    "name": "Aruna Technology Ltd.",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A leading Cambodian company specializing in downstream space applications, including remote sensing, GIS, and satellite imagery services for various sectors.",
+    "official_website": "https://arunatechnology.com/",
+    "priority_score": 75,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "KHM_company_royalgroup": {
+    "country_iso3": "KHM",
+    "name": "Royal Group",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A major Cambodian conglomerate with interests in telecommunications that has explored the development of a national satellite for communication services, although the project has faced delays.",
+    "official_website": "https://www.royalgroup.com.kh/",
+    "priority_score": 70,
+    "relevance_score": 80,
+    "public_visibility_score": 85,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

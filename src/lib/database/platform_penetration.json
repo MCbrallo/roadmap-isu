@@ -1,0 +1,18 @@
+{
+ "_note": "MODELLED reach factors, not measured data. Each channel reaches a fraction of a population base. Used by src/lib/reachModel.ts. Estimates only - reports must label reach numbers as modelled.",
+ "as_of": "2026-06",
+ "channels": {
+  "short_video":      { "base": "digital_youth", "factor": 0.55, "label": "Short video" },
+  "social_media":     { "base": "digital",       "factor": 0.62, "label": "Social media" },
+  "broadcast_tv":     { "base": "population",     "factor": 0.68, "label": "Broadcast TV" },
+  "radio":            { "base": "population",     "factor": 0.45, "label": "Radio" },
+  "print_offline":    { "base": "population",     "factor": 0.12, "label": "Print / offline" },
+  "school_university":{ "base": "youth",          "factor": 0.20, "label": "School / university" },
+  "policy_briefing":  { "base": "population",     "factor": 0.005, "label": "Policy briefing" },
+  "community_led":    { "base": "rural",          "factor": 0.30, "label": "Community-led" }
+ },
+ "cpm_usd": {
+  "short_video": 6, "social_media": 8, "broadcast_tv": 15, "radio": 4,
+  "print_offline": 20, "school_university": 3, "policy_briefing": 50, "community_led": 5
+ }
+}

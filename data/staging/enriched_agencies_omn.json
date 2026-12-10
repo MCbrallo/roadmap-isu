@@ -1,0 +1,79 @@
+{
+  "OMN_government_ministryoftransportcommunicationsandinformationtechnology": {
+    "country_iso3": "OMN",
+    "name": "Ministry of Transport, Communications and Information Technology",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The primary government body overseeing Oman's National Space Program and developing the country's space policy and strategy in line with Oman Vision 2040.",
+    "official_website": "https://www.mtcit.gov.om/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "OMN_company_spacecommunicationtechnologiessct": {
+    "country_iso3": "OMN",
+    "name": "Space Communication Technologies (SCT)",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "Oman's national satellite operator, a government-owned company under the Oman Investment Authority. It is responsible for the OmanSat-1 communications satellite project.",
+    "official_website": "https://www.omansat.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "OMN_company_nationalaerospaceservicescompanynascom": {
+    "country_iso3": "OMN",
+    "name": "National Aerospace Services Company (NASCOM)",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A key private sector company focused on developing fundamental infrastructure for space exploration in Oman, including the ETLAQ commercial spaceport project in Duqm.",
+    "official_website": "https://www.nascom.om/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "OMN_company_globalspacetechnologycompanygstc": {
+    "country_iso3": "OMN",
+    "name": "Global Space & Technology Company (GSTC)",
+    "stakeholder_type": "company",
+    "subtype": "hybrid",
+    "description_short": "The first private space company in Oman, involved in space sector services, advanced technology, consultations, and educational initiatives. They are also developing 'ZONE 88' in Duqm for space industries.",
+    "official_website": "https://gstc.space/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "OMN_university_sultanqaboosuniversity": {
+    "country_iso3": "OMN",
+    "name": "Sultan Qaboos University",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "The leading public university in Oman, actively developing its space-related educational and research capabilities, including a Space Engineering Laboratory and a Student Rocketry Club in collaboration with the National Space Programme.",
+    "official_website": "https://www.squ.edu.om/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "OMN_ngo_omanastronomicalandspacesociety": {
+    "country_iso3": "OMN",
+    "name": "Oman Astronomical and Space Society",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_society",
+    "description_short": "A scientific society that promotes astronomy and space science in Oman through public outreach, educational programs, and collaboration with relevant authorities to support the National Space Policy.",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 65,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

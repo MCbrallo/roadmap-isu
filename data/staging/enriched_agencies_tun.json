@@ -1,0 +1,92 @@
+{
+  "TUN_government_nationalcommissionforouterspaceaffairs": {
+    "country_iso3": "TUN",
+    "name": "National Commission for Outer Space Affairs",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The primary national body responsible for coordinating Tunisia's space activities and developing the national space strategy.",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "TUN_company_telnetholding": {
+    "country_iso3": "TUN",
+    "name": "TELNET Holding",
+    "stakeholder_type": "company",
+    "subtype": "satellite_operator_and_manufacturer",
+    "description_short": "A high-tech engineering company that developed and launched Tunisia's first satellite, Challenge-One, and is planning a constellation of 30 satellites.",
+    "official_website": "https://www.groupe-telnet.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "TUN_company_avionav": {
+    "country_iso3": "TUN",
+    "name": "Avionav",
+    "stakeholder_type": "company",
+    "subtype": "aerospace_manufacturer",
+    "description_short": "A Tunisian company specializing in the manufacture and export of two and four-seat light sport aircraft.",
+    "official_website": "http://www.avionav.net/",
+    "priority_score": 75,
+    "relevance_score": 70,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "TUN_university_nationalengineeringschoolofsfaxenis": {
+    "country_iso3": "TUN",
+    "name": "National Engineering School of Sfax (ENIS)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_development",
+    "description_short": "An engineering school involved in research and development of micro-satellites and other space-related components.",
+    "official_website": "http://www.enis.rnu.tn/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "TUN_university_universityofsfax": {
+    "country_iso3": "TUN",
+    "name": "University of Sfax",
+    "stakeholder_type": "university",
+    "subtype": "research_and_development",
+    "description_short": "A key university within the UNISEC Tunisia consortium, with laboratories for CubeSat assembly.",
+    "official_website": "https://www.uss.rnu.tn/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "TUN_ngo_tunisianspaceassociationtunsa": {
+    "country_iso3": "TUN",
+    "name": "Tunisian Space Association (TUNSA)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_association",
+    "description_short": "A scientific association created to promote the aerospace field in Tunisia through events, projects, and international cooperation.",
+    "official_website": "http://tunispacedays.com/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "TUN_government_nationalcenterforcartographyandremotesensingcnct": {
+    "country_iso3": "TUN",
+    "name": "National Center for Cartography and Remote Sensing (CNCT)",
+    "stakeholder_type": "government",
+    "subtype": "research_and_development",
+    "description_short": "A national center established in 1988, involved in geomatics, remote sensing, and Earth observation projects.",
+    "official_website": "http://www.cnct.nat.tn/",
+    "priority_score": 88,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

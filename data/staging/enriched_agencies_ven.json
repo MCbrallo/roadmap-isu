@@ -1,0 +1,80 @@
+{
+  "VEN_government_agenciabolivarianaparaactividadesespacialesabae": {
+    "country_iso3": "VEN",
+    "name": "Agencia Bolivariana para Actividades Espaciales (ABAE)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Venezuela's national space agency, responsible for developing and implementing the country's space policies and programs, including the operation of satellites.",
+    "official_website": "http://www.abae.gob.ve/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "VEN_company_empresaaeronuticanacionalsaeansa": {
+    "country_iso3": "VEN",
+    "name": "Empresa Aeronáutica Nacional S.A. (EANSA)",
+    "stakeholder_type": "company",
+    "subtype": "state_owned_enterprise",
+    "description_short": "A state-owned company involved in the manufacturing and assembly of aircraft and unmanned aerial vehicles (UAVs), some of which are developed in cooperation with other countries.",
+    "official_website": "https://mppt.gob.ve/category/eansa/",
+    "priority_score": 85,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "VEN_company_compaaannimavenezolanadeindustriasmilitarescavim": {
+    "country_iso3": "VEN",
+    "name": "Compañía Anónima Venezolana de Industrias Militares (CAVIM)",
+    "stakeholder_type": "company",
+    "subtype": "state_owned_enterprise",
+    "description_short": "A state-owned military-industrial company that, among other activities, is involved in the assembly of unmanned aerial vehicles (UAVs), indicating a role in the domestic aerospace sector.",
+    "official_website": "https://www.cavim.com.ve",
+    "priority_score": 75,
+    "relevance_score": 70,
+    "public_visibility_score": 65,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "VEN_academic_universidadcentraldevenezuelaucv": {
+    "country_iso3": "VEN",
+    "name": "Universidad Central de Venezuela (UCV)",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "The oldest university in Venezuela, with a Faculty of Engineering that includes research institutes such as the Institute of Materials and Structural Models (IMME), which has collaborated with ABAE on space-related topics.",
+    "official_website": "http://www.ucv.ve/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "VEN_academic_universidadsimnbolvarusb": {
+    "country_iso3": "VEN",
+    "name": "Universidad Simón Bolívar (USB)",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "A leading public university in science and technology that offers an undergraduate program in Aeronautical Maintenance and has a Department of Mechanics, indicating a focus on aerospace-related education.",
+    "official_website": "http://www.usb.ve/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "VEN_government_fundacincentrodeinvestigacionesdeastronomafranciscojduartecida": {
+    "country_iso3": "VEN",
+    "name": "Fundación Centro de Investigaciones de Astronomía \"Francisco J. Duarte\" (CIDA)",
+    "stakeholder_type": "government",
+    "subtype": "research_center",
+    "description_short": "A government foundation dedicated to the promotion and research of astronomy and related space sciences in Venezuela. It operates the National Astronomical Observatory.",
+    "official_website": "http://www.cida.gob.ve/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

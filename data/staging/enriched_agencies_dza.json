@@ -1,0 +1,93 @@
+{
+  "DZA_government_agencespatialealgrienneasal": {
+    "country_iso3": "DZA",
+    "name": "Agence Spatiale Algérienne (ASAL)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The Algerian Space Agency is the national body responsible for the Algerian space program, including the development and operation of earth observation and telecommunication satellites.",
+    "official_website": "https://www.asal.dz/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DZA_company_algrietlcomsatelliteats": {
+    "country_iso3": "DZA",
+    "name": "Algérie Télécom Satellite (ATS)",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A subsidiary of the state-owned Algérie Télécom Group, ATS is a major provider of satellite telecommunications services in Algeria, utilizing both national and international satellite capacities.",
+    "official_website": "https://www.ats.dz/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "DZA_government_centrededveloppementdessatellitescds": {
+    "country_iso3": "DZA",
+    "name": "Centre de Développement des Satellites (CDS)",
+    "stakeholder_type": "government",
+    "subtype": "research_and_development",
+    "description_short": "An operational entity of the Algerian Space Agency (ASAL), the Satellite Development Center is responsible for the design, development, and integration of Algerian satellite systems.",
+    "official_website": "https://www.asal.dz/entites-operationnelles/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "DZA_company_etablissementdeconstructionaronautiqueeca": {
+    "country_iso3": "DZA",
+    "name": "Etablissement de Construction Aéronautique (ECA)",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A state-owned enterprise focused on the construction and maintenance of aircraft. While primarily aeronautical, its manufacturing and engineering capabilities have relevance to the upstream space sector.",
+    "official_website": "http://www.mdn.dz/site_principal/sommaire/forces/air/pages/fabmili.php#eca",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "DZA_university_universityofsaaddahlabblida1": {
+    "country_iso3": "DZA",
+    "name": "University of Saad Dahlab Blida 1",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A major Algerian university with an Institute of Aeronautics and Space Studies, offering undergraduate and postgraduate programs in aerospace engineering and related fields.",
+    "official_website": "https://www.univ-blida.dz/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "DZA_university_universityofscienceandtechnologyhouariboumedieneusthb": {
+    "country_iso3": "DZA",
+    "name": "University of Science and Technology Houari Boumediene (USTHB)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading technical university in Algeria with faculties in engineering and sciences that contribute to the national space program through research and the training of engineers and scientists.",
+    "official_website": "https://www.usthb.dz/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "DZA_government_centrederecherchesurlinformationscientifiqueettechniquecerist": {
+    "country_iso3": "DZA",
+    "name": "Centre de Recherche sur l'Information Scientifique et Technique (CERIST)",
+    "stakeholder_type": "government",
+    "subtype": "research_and_development",
+    "description_short": "A national research center under the Ministry of Higher Education and Scientific Research that plays a role in the technical and informational infrastructure supporting space-related activities and research.",
+    "official_website": "http://www.cerist.dz/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

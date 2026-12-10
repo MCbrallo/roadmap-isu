@@ -1,0 +1,54 @@
+{
+  "PYF_government_servicedtatdelaviationcivileenpolynsiefranaiseseacpf": {
+    "country_iso3": "PYF",
+    "name": "Service d'État de l'Aviation Civile en Polynésie française (SEAC/PF)",
+    "stakeholder_type": "government",
+    "subtype": "agency",
+    "description_short": "The State Civil Aviation Service in French Polynesia, responsible for civil aviation safety and security. It operates under the dual authority of the High Commissioner of the Republic in French Polynesia and the French Directorate General for Civil Aviation.",
+    "official_website": "https://www.polynesie-francaise.pref.gouv.fr/Services-de-l-Etat/Espace-maritime-et-aerien/L-aviation-civile-en-Polynesie-francaise",
+    "priority_score": 85,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PYF_company_lookupspace": {
+    "country_iso3": "PYF",
+    "name": "Look up Space",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A French space surveillance company establishing a radar site in French Polynesia to track orbital debris and satellites. This represents a significant emerging commercial space activity in the territory.",
+    "official_website": "https://www.lookupspace.com",
+    "priority_score": 80,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PYF_university_universityoffrenchpolynesiaupf": {
+    "country_iso3": "PYF",
+    "name": "University of French Polynesia (UPF)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A key academic institution in French Polynesia involved in space-related research through its Geodetic Observatory of Tahiti (OGT) and its GEPASUD laboratory, in partnership with CNES and NASA.",
+    "official_website": "https://www.upf.pf/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PYF_scientific_geodeticobservatoryoftahitiogt": {
+    "country_iso3": "PYF",
+    "name": "Geodetic Observatory of Tahiti (OGT)",
+    "stakeholder_type": "scientific",
+    "subtype": "research_institute",
+    "description_short": "A geodetic reference station located at the University of French Polynesia, involved in satellite laser ranging and other geodetic measurements. It is a partnership between the University of French Polynesia, CNES (the French Space Agency), and NASA.",
+    "official_website": "https://recherche.upf.pf/observatoire-geodesique-de-tahiti-ogt/",
+    "priority_score": 90,
+    "relevance_score": 95,
+    "public_visibility_score": 65,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "ZWE_government_zimbabwenationalgeospatialandspaceagencyzingsa": {
+    "country_iso3": "ZWE",
+    "name": "Zimbabwe National Geospatial and Space Agency (ZINGSA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The primary government agency responsible for promoting the peaceful use of space, and applying geospatial and space technologies for national development. ZINGSA oversees the country's satellite programs, including the launch of ZimSat-1 and ZimSat-2.",
+    "official_website": "https://www.zingsa.ac.zw/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ZWE_government_ministryofhigherandtertiaryeducationinnovationscienceandtechnologydevelopment": {
+    "country_iso3": "ZWE",
+    "name": "Ministry of Higher and Tertiary Education, Innovation, Science and Technology Development",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The parent ministry that oversees the Zimbabwe National Geospatial and Space Agency (ZINGSA) and is responsible for national policy on science, technology, and innovation, including the space sector.",
+    "official_website": "http://www.mhtestd.gov.zw/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ZWE_academia_universityofzimbabweuz": {
+    "country_iso3": "ZWE",
+    "name": "University of Zimbabwe (UZ)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A leading national university with a Department of Space Science and Applied Physics and a Department of Geography Geospatial Sciences and Earth Observation. It plays a key role in supporting ZINGSA's activities and offers related degree programs.",
+    "official_website": "https://www.uz.ac.zw/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ZWE_academia_nationaluniversityofscienceandtechnologynust": {
+    "country_iso3": "ZWE",
+    "name": "National University of Science and Technology (NUST)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A major public research university in Zimbabwe with a focus on science, technology, engineering, and mathematics (STEM). It is recognized for its research performance in aerospace engineering.",
+    "official_website": "https://www.nust.ac.zw/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ZWE_government_zimbabwenationaldefenceuniversityzndu": {
+    "country_iso3": "ZWE",
+    "name": "Zimbabwe National Defence University (ZNDU)",
+    "stakeholder_type": "government",
+    "subtype": "military_academic",
+    "description_short": "A state university that offers a Bachelor of Science (Hons) in Aerospace Engineering, covering both aviation mechanics and avionics. It serves as a key academic institution for developing aerospace expertise within the country.",
+    "official_website": "https://www.zndu.ac.zw/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ZWE_ngo_thezimbabweanastronomicalsocietyzas": {
+    "country_iso3": "ZWE",
+    "name": "The Zimbabwean Astronomical Society (ZAS)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_society",
+    "description_short": "A collective of astronomers dedicated to promoting astronomy in Zimbabwe through education and outreach programs in partnership with local universities.",
+    "official_website": "https://www.zimbabweanastronomicalsociety.com/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "ZWE_government_researchcouncilofzimbabwercz": {
+    "country_iso3": "ZWE",
+    "name": "Research Council of Zimbabwe (RCZ)",
+    "stakeholder_type": "government",
+    "subtype": "research_council",
+    "description_short": "A governmental body that promotes and coordinates research across various scientific fields in Zimbabwe, including a standing committee on remote sensing. It advises the government on research for sustainable development.",
+    "official_website": "https://www.rcz.ac.zw/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 65,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

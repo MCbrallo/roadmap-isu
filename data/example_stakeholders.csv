@@ -1,0 +1,11 @@
+country_iso3,name,name_local,stakeholder_type,subtype,description_short,official_website,priority_score,relevance_score,public_visibility_score,confidence_score,verification_status,engagement_phase,skm_box_primary,notes,active_status
+USA,National Aeronautics and Space Administration,,space_agency,national_agency,Primary US civil space agency responsible for aeronautics and space research,https://www.nasa.gov,95,100,100,95,verified,1,9,Established 1958,true
+USA,Federal Aviation Administration,,government,regulator,US government agency regulating commercial space launches and reentry,https://www.faa.gov,75,80,70,85,verified,1,6,Office of Commercial Space Transportation (AST),true
+USA,SpaceX,,private_company,upstream,Leading commercial launch provider and spacecraft manufacturer,https://www.spacex.com,85,95,100,90,verified,2,9,,true
+USA,MIT Space Resources,,academia,university,Leading US university with space technology and policy research programs,https://web.mit.edu,60,70,55,70,verified,2,8,,true
+DEU,German Aerospace Center (DLR),,space_agency,national_agency,German government research centre for aeronautics and space,https://www.dlr.de,90,95,85,90,verified,1,9,Established 1969,true
+DEU,OHB SE,,private_company,midstream,Leading German space company specializing in satellite systems,https://www.ohb.de,65,75,50,70,verified,2,6,,true
+BRA,Agência Espacial Brasileira (AEB),,space_agency,national_agency,Brazilian government space agency coordinating national space policy,https://www.gov.br/aeb,80,90,65,75,verified,1,9,Established 1994,true
+EGY,Egyptian Space Agency (EgSA),,space_agency,national_agency,Egyptian national space agency established to manage space activities,https://www.egsa.gov.eg,75,85,50,65,verified,1,6,Established 2019,true
+RWA,Rwanda Space Agency (RSA),,space_agency,national_agency,Rwandan government space agency promoting space science and technology,https://rsa.gov.rw,70,80,40,55,pending_review,1,3,Established 2021,true
+JPN,Japan Aerospace Exploration Agency (JAXA),,space_agency,national_agency,Japan national agency for aviation and space exploration,https://www.jaxa.jp,90,95,85,90,verified,1,9,Established 2003,true

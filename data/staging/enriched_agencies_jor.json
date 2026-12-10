@@ -1,0 +1,93 @@
+{
+  "JOR_governmental_regionalcenterforspacescienceandtechnologyeducationforwesternasiarcsstewa": {
+    "country_iso3": "JOR",
+    "name": "Regional Center for Space Science and Technology Education for Western Asia (RCSSTEWA)",
+    "stakeholder_type": "governmental",
+    "subtype": "National Space Agency",
+    "description_short": "A UN-affiliated center hosted by Jordan, serving as the primary national entity for space science and technology education and regional cooperation.",
+    "official_website": "http://www.rcsstewa.com/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "JOR_commercial_joramco": {
+    "country_iso3": "JOR",
+    "name": "Joramco",
+    "stakeholder_type": "commercial",
+    "subtype": "Aerospace Company",
+    "description_short": "A leading independent commercial aircraft maintenance, repair, and overhaul (MRO) facility based in Amman.",
+    "official_website": "https://www.joramco.com/",
+    "priority_score": 85,
+    "relevance_score": 80,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "JOR_commercial_jordanaeronauticalsystemscojac": {
+    "country_iso3": "JOR",
+    "name": "Jordan Aeronautical Systems CO (JAC)",
+    "stakeholder_type": "commercial",
+    "subtype": "Aerospace Company",
+    "description_short": "An aircraft maintenance, repair, and overhaul (MRO) center with experience in both military and commercial aviation.",
+    "official_website": "http://www.jac.com.jo/",
+    "priority_score": 80,
+    "relevance_score": 75,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "JOR_academia_alhusseintechnicaluniversityhtu": {
+    "country_iso3": "JOR",
+    "name": "Al-Hussein Technical University (HTU)",
+    "stakeholder_type": "academia",
+    "subtype": "University",
+    "description_short": "A leading technical university in Jordan, actively involved in space technology through student-led satellite projects like the Al-Rhim Sat CubeSat. [3, 7, 11, 15]",
+    "official_website": "https://htu.edu.jo/en",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "JOR_academia_jordanuniversityofscienceandtechnologyjust": {
+    "country_iso3": "JOR",
+    "name": "Jordan University of Science and Technology (JUST)",
+    "stakeholder_type": "academia",
+    "subtype": "University",
+    "description_short": "A major public university with students and faculty participating in national space projects, including the Al-Rhim Sat CubeSat. [3, 7, 11, 15]",
+    "official_website": "https://www.just.edu.jo/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "JOR_ngo_jordanspaceresearchinitiativejsri": {
+    "country_iso3": "JOR",
+    "name": "Jordan Space Research Initiative (JSRI)",
+    "stakeholder_type": "ngo",
+    "subtype": "Scientific NGO",
+    "description_short": "A non-governmental initiative focused on advancing space research and exploration in Jordan, known for its analog astronaut missions in Wadi Rum. [4, 8, 9, 14]",
+    "official_website": "https://www.jsri.jo/",
+    "priority_score": 88,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "JOR_governmental_royaljordaniangeographiccenterrjgc": {
+    "country_iso3": "JOR",
+    "name": "Royal Jordanian Geographic Center (RJGC)",
+    "stakeholder_type": "governmental",
+    "subtype": "Governmental Agency",
+    "description_short": "A national agency responsible for surveying and mapping, which hosts and collaborates closely with RCSSTEWA on space science and technology initiatives. [4]",
+    "official_website": "http://www.rjgc.gov.jo/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

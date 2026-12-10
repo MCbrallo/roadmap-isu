@@ -1,0 +1,93 @@
+{
+  "CYP_government_departmentofelectroniccommunications": {
+    "country_iso3": "CYP",
+    "name": "Department of Electronic Communications",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency_equivalent",
+    "description_short": "The Department of Electronic Communications, under the Deputy Ministry of Research, Innovation and Digital Policy, is the governmental body responsible for formulating and implementing Cyprus's national space strategy.",
+    "official_website": "https://dec.dmrid.gov.cy/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CYP_ngo_cyprusspaceexplorationorganisationcseo": {
+    "country_iso3": "CYP",
+    "name": "Cyprus Space Exploration Organisation (CSEO)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "A non-governmental, non-profit organization that is a central actor in the Cypriot space sector, promoting research, development, and international cooperation in space exploration and astronomy.",
+    "official_website": "https://www.space.org.cy/",
+    "priority_score": 90,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CYP_company_spacesystemssolutionss3ltd": {
+    "country_iso3": "CYP",
+    "name": "Space Systems Solutions (S3) Ltd",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A spin-off of the Cyprus Space Exploration Organisation (CSEO), S3 focuses on providing high-level solutions, engineering, and management services for the space industry, contributing to the development of the space sector in Cyprus.",
+    "official_website": "https://www.s3.com.cy/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "CYP_company_hellassat": {
+    "country_iso3": "CYP",
+    "name": "Hellas Sat",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A major satellite owner and operator offering services in Europe, the Middle East, and Africa. A Greek-Cypriot consortium that has significantly placed Cyprus on the global satellite communications map.",
+    "official_website": "https://www.hellas-sat.net/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CYP_university_universityofcyprus": {
+    "country_iso3": "CYP",
+    "name": "University of Cyprus",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "The leading public university in Cyprus with a Faculty of Engineering that is recognized among the top in Europe and is involved in aerospace-related research and education.",
+    "official_website": "https://www.ucy.ac.cy/eng/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CYP_university_frederickuniversity": {
+    "country_iso3": "CYP",
+    "name": "Frederick University",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A private university with a long history in engineering education in Cyprus, offering a range of programs in its School of Engineering, including those relevant to aerospace.",
+    "official_website": "https://www.frederick.ac.cy/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "CYP_ngo_kitionplanetariumobservatory": {
+    "country_iso3": "CYP",
+    "name": "KITION PLANETARIUM & OBSERVATORY",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "A scientific and educational organization in Cyprus that promotes astronomy and space science to the public through its planetarium and observatory facilities and participates in international and national research projects.",
+    "official_website": "https://www.kitionobservatory.org/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

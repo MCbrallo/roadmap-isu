@@ -1,0 +1,93 @@
+{
+  "SVN_government_slovenianspaceoffice": {
+    "country_iso3": "SVN",
+    "name": "Slovenian Space Office",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The central body for coordinating space technology issues within Slovenia, managing cooperation with the European Space Agency (ESA) and supporting national stakeholders in the space sector.",
+    "official_website": "https://www.gov.si/en/state-authorities/ministries/ministry-of-economic-development-and-technology/about-the-ministry/slovenian-space-office/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SVN_company_skylabsdoo": {
+    "country_iso3": "SVN",
+    "name": "SkyLabs d.o.o.",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A key Slovenian aerospace company that, in collaboration with the University of Maribor, developed and manufactured Slovenia's first satellites, Trisat and Nemo HD.",
+    "official_website": "https://www.skylabs.si/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SVN_company_pipistreldoo": {
+    "country_iso3": "SVN",
+    "name": "Pipistrel d.o.o.",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A leading Slovenian aircraft manufacturer, now part of Textron, specializing in light aircraft, electric and hybrid propulsion systems, and developing eVTOL solutions.",
+    "official_website": "https://www.pipistrel-aircraft.com/",
+    "priority_score": 85,
+    "relevance_score": 80,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SVN_company_sinergise": {
+    "country_iso3": "SVN",
+    "name": "Sinergise",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A Slovenian company specializing in developing and marketing software for processing and distributing spatial data, with a focus on Earth observation data.",
+    "official_website": "https://www.sinergise.com/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "SVN_university_universityofmaribor": {
+    "country_iso3": "SVN",
+    "name": "University of Maribor",
+    "stakeholder_type": "university",
+    "subtype": "research_and_development",
+    "description_short": "A leading Slovenian university in space technology, having co-developed the country's first satellites, Trisat and Nemo HD, in partnership with SkyLabs.",
+    "official_website": "https://www.um.si/en/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SVN_university_universityofljubljana": {
+    "country_iso3": "SVN",
+    "name": "University of Ljubljana",
+    "stakeholder_type": "university",
+    "subtype": "research_and_development",
+    "description_short": "Actively involved in numerous space-related research projects with the European Space Agency, spanning areas like astrophysics, mechanical and electrical engineering, and Earth observation.",
+    "official_website": "https://www.uni-lj.si/eng/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SVN_research_institute_joefstefaninstitute": {
+    "country_iso3": "SVN",
+    "name": "Jožef Stefan Institute",
+    "stakeholder_type": "research_institute",
+    "subtype": "research_and_development",
+    "description_short": "Slovenia's leading scientific research institute, involved in space-related research, particularly in human physiology in space through its 'bed rest studies' and the PlanHab facility.",
+    "official_website": "https://www.ijs.si/ijsw/V001/JSI",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

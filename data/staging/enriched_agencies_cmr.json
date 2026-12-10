@@ -1,0 +1,67 @@
+{
+  "CMR_government_ministryofpostsandtelecommunicationsminpostel": {
+    "country_iso3": "CMR",
+    "name": "Ministry of Posts and Telecommunications (MINPOSTEL)",
+    "stakeholder_type": "government",
+    "subtype": "Ministry",
+    "description_short": "Overseeing the development of Cameroon's space program, including feasibility studies for a national satellite program often referred to as 'Camspace' or 'Camsat'.",
+    "official_website": "https://www.minpostel.gov.cm/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CMR_government_ministryofscientificresearchandinnovationminresi": {
+    "country_iso3": "CMR",
+    "name": "Ministry of Scientific Research and Innovation (MINRESI)",
+    "stakeholder_type": "government",
+    "subtype": "Ministry",
+    "description_short": "Involved in the implementation of Cameroon's science and technology policy, and plays a role in the national space program initiative.",
+    "official_website": "https://www.minresi.gov.cm/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CMR_company_nanosatellitemissionsdesignnmd": {
+    "country_iso3": "CMR",
+    "name": "Nanosatellite Missions Design (NMD)",
+    "stakeholder_type": "company",
+    "subtype": "Upstream",
+    "description_short": "Identifies as Cameroon's first SpaceTech company, specializing in the design of nanosatellites and the development of space missions tailored for the African market.",
+    "official_website": "https://nanosatellitemissions.com/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CMR_university_universityofbueafacultyofengineeringandtechnology": {
+    "country_iso3": "CMR",
+    "name": "University of Buea, Faculty of Engineering and Technology",
+    "stakeholder_type": "university",
+    "subtype": "Research",
+    "description_short": "A leading technical university in Cameroon with a Faculty of Engineering and Technology. While not confirmed to have a dedicated aerospace program, it is a potential center for related research and training.",
+    "official_website": "https://www.ubuea.cm/faculty-of-engineering-and-technology-fet/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 70,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  },
+  "CMR_university_universityofyaoundinationaladvancedschoolofengineering": {
+    "country_iso3": "CMR",
+    "name": "University of Yaoundé I, National Advanced School of Engineering",
+    "stakeholder_type": "university",
+    "subtype": "Research",
+    "description_short": "A major university with a National Advanced School of Engineering. It is a potential contributor to the development of a domestic space-related workforce, although specific aerospace programs are not prominent.",
+    "official_website": "https://www.uy1.uninet.cm/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 70,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  }
+}

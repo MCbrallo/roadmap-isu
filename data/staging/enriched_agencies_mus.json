@@ -1,0 +1,41 @@
+{
+  "MUS_government_mauritiusresearchandinnovationcouncilmric": {
+    "country_iso3": "MUS",
+    "name": "Mauritius Research and Innovation Council (MRIC)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_program",
+    "description_short": "The MRIC is the national body responsible for overseeing and managing Mauritius's space-related initiatives, including the development and launch of the country's first satellite, MIR-SAT1.",
+    "official_website": "https://www.mric.mu/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MUS_academic_universityofmauritius": {
+    "country_iso3": "MUS",
+    "name": "University of Mauritius",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "The University of Mauritius offers courses and short programs related to satellite technology, including satellite communication systems and satellite-based earth observation.",
+    "official_website": "https://www.uom.ac.mu/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MUS_academic_universityoftechnologymauritius": {
+    "country_iso3": "MUS",
+    "name": "University of Technology, Mauritius",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "The University of Technology, Mauritius provides courses in satellite communication systems as part of its engineering and technology programs.",
+    "official_website": "https://www.utm.ac.mu/",
+    "priority_score": 75,
+    "relevance_score": 75,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

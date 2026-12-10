@@ -1,0 +1,66 @@
+{
+  "QAT_government_qataraeronauticsandspaceagencyqasa": {
+    "country_iso3": "QAT",
+    "name": "Qatar Aeronautics and Space Agency (QASA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Mentioned in multiple reports as the national space agency of Qatar, responsible for advancing the country's aeronautical and aerospace development. However, an official, active website has not been identified, suggesting the agency may be in a formative or non-public-facing stage.",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 40,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  },
+  "QAT_company_eshailsattheqatarsatellitecompany": {
+    "country_iso3": "QAT",
+    "name": "Es'hailSat - The Qatar Satellite Company",
+    "stakeholder_type": "company",
+    "subtype": "satellite_operator",
+    "description_short": "Qatar's national satellite operator, established in 2010. It owns and operates geostationary communication satellites, Es'hail-1 and Es'hail-2, providing broadcast, telecommunication, and government services across the Middle East and North Africa.",
+    "official_website": "https://eshailsat.qa/en/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "QAT_university_qataruniversitycollegeofengineering": {
+    "country_iso3": "QAT",
+    "name": "Qatar University - College of Engineering",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "The primary national university of Qatar with a College of Engineering that offers various programs relevant to aerospace and satellite technology. The university is involved in nanosatellite projects, such as the QUbeSat1.",
+    "official_website": "http://www.qu.edu.qa/engineering/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "QAT_university_texasamuniversityatqatarmechanicalengineeringprogram": {
+    "country_iso3": "QAT",
+    "name": "Texas A&M University at Qatar - Mechanical Engineering Program",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A branch campus of Texas A&M University located in Education City, offering top-ranked engineering programs, including Mechanical Engineering, which is foundational for aerospace studies. The university is slated to close by 2028.",
+    "official_website": "https://www.qatar.tamu.edu/programs/mechanical-engineering/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "QAT_ngo_althurayaplanetarium": {
+    "country_iso3": "QAT",
+    "name": "Al Thuraya Planetarium",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_and_educational",
+    "description_short": "Located in the Katara Cultural Village, it is Qatar's first astronomical dome. It serves as a major public outreach and educational center for space science and astronomy, hosting shows, events, and exhibits.",
+    "official_website": "https://www.katara.net/en/whats-on/events/al-thuraya-planetarium",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 85,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

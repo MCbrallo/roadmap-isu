@@ -1,0 +1,93 @@
+{
+  "AZE_national_space_agency_spaceagencyoftherepublicofazerbaijanazercosmos": {
+    "country_iso3": "AZE",
+    "name": "Space Agency of the Republic of Azerbaijan (Azercosmos)",
+    "stakeholder_type": "national_space_agency",
+    "subtype": "government_civilian",
+    "description_short": "The national space agency of Azerbaijan, responsible for the operation and development of the country's satellite fleet (Azerspace-1, Azerspace-2) and promoting the space industry.",
+    "official_website": "https://azercosmos.az/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "AZE_government_ministry_ministryofdigitaldevelopmentandtransport": {
+    "country_iso3": "AZE",
+    "name": "Ministry of Digital Development and Transport",
+    "stakeholder_type": "government_ministry",
+    "subtype": "government_civilian",
+    "description_short": "The central executive authority that implements state policy and regulation in the fields of digital development, transport, and space activities, under which Azercosmos operates.",
+    "official_website": "https://mincom.gov.az/en",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "AZE_government_research_agency_azerbaijannationalaerospaceagencyanasamaka": {
+    "country_iso3": "AZE",
+    "name": "Azerbaijan National Aerospace Agency (ANASA/MAKA)",
+    "stakeholder_type": "government_research_agency",
+    "subtype": "government_military_aligned",
+    "description_short": "A governmental body under the Ministry of Defence Industry that coordinates space research programs with scientific and commercial goals. It has a historical role in Azerbaijan's space activities.",
+    "official_website": "http://www.mdi.gov.az/ru/uchrezhdeniya-4/nacionalnoe-aerokosmicheskoe-agentstvo-naka-7",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "AZE_major_domestic_aerospace_company_deftechllc": {
+    "country_iso3": "AZE",
+    "name": "DEFTECH LLC",
+    "stakeholder_type": "major_domestic_aerospace_company",
+    "subtype": "upstream",
+    "description_short": "A private company specializing in the research, development, and production of Unmanned Aerial Vehicles (UAVs) and tactical combat flight simulators, with a cooperation agreement with the National Aerospace Agency.",
+    "official_website": "https://deftech.az/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "AZE_university_nationalaviationacademy": {
+    "country_iso3": "AZE",
+    "name": "National Aviation Academy",
+    "stakeholder_type": "university",
+    "subtype": "aerospace_engineering",
+    "description_short": "A key higher education institution in Azerbaijan with an Aerospace faculty, training specialists in aviation and aerospace technologies. It actively participates in space-related events and collaborates with Azercosmos.",
+    "official_website": "https://naa.edu.az/en/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "AZE_university_azerbaijantechnicaluniversityaztu": {
+    "country_iso3": "AZE",
+    "name": "Azerbaijan Technical University (AzTU)",
+    "stakeholder_type": "university",
+    "subtype": "satellite_program",
+    "description_short": "A public technical university that has developed a prototype of a 'CUBESAT' nano-satellite, indicating active involvement in satellite technology research and development.",
+    "official_website": "https://aztu.edu.az/en",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "AZE_university_bakustateuniversitybsu": {
+    "country_iso3": "AZE",
+    "name": "Baku State University (BSU)",
+    "stakeholder_type": "university",
+    "subtype": "aerospace_research",
+    "description_short": "A public university whose students have actively participated in international aerospace symposiums, including designing and building CanSat model satellites for atmospheric data collection.",
+    "official_website": "http://bsu.edu.az/en/",
+    "priority_score": 75,
+    "relevance_score": 75,
+    "public_visibility_score": 80,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

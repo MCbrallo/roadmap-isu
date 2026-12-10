@@ -1,0 +1,93 @@
+{
+  "POL_government_polishspaceagency": {
+    "country_iso3": "POL",
+    "name": "Polish Space Agency",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The Polish Space Agency (POLSA) is the executive agency of the Ministry of Economic Development and Technology, tasked with supporting the Polish space industry and implementing the national space strategy.",
+    "official_website": "https://polsa.gov.pl/en/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "POL_industry_creotechinstrumentssa": {
+    "country_iso3": "POL",
+    "name": "Creotech Instruments S.A.",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "A leading Polish provider of space technologies, specializing in satellite platforms, Earth observation systems, and advanced electronics for space and quantum applications.",
+    "official_website": "https://creotech.pl/en/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "POL_industry_pzlmielecalockheedmartincompany": {
+    "country_iso3": "POL",
+    "name": "PZL Mielec, a Lockheed Martin Company",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "One of the largest aircraft manufacturers in Poland, producing aircraft and helicopters, including the S-70 Black Hawk. It is a significant contributor to Poland's defense and aerospace sector.",
+    "official_website": "https://www.pzlmielec.pl/en/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 85,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "POL_academia_warsawuniversityoftechnologyfacultyofpowerandaeronauticalengineering": {
+    "country_iso3": "POL",
+    "name": "Warsaw University of Technology, Faculty of Power and Aeronautical Engineering",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A leading technical university in Poland offering specialized programs in Aerospace Engineering and Astronautics, with a strong focus on research and development in aeronautics and space technologies.",
+    "official_website": "https://www.meil.pw.edu.pl/eng",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "POL_academia_gdaskuniversityoftechnology": {
+    "country_iso3": "POL",
+    "name": "Gdańsk University of Technology",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A major technical university in Poland offering programs in space and satellite technologies, including a joint Master's program in Engineering and Management of Space Systems with Hochschule Bremen.",
+    "official_website": "https://pg.edu.pl/en",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "POL_ngo_polishspaceindustryassociation": {
+    "country_iso3": "POL",
+    "name": "Polish Space Industry Association",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "An organization representing and supporting the Polish space sector by fostering cooperation between companies, research institutions, and government bodies to enhance the industry's competitiveness.",
+    "official_website": "https://space.biz.pl/en/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "POL_government_geospatialreconnaissanceandsatelliteservicesagency": {
+    "country_iso3": "POL",
+    "name": "Geospatial Reconnaissance and Satellite Services Agency",
+    "stakeholder_type": "government",
+    "subtype": "space_military_branch",
+    "description_short": "A Polish military organization responsible for geospatial intelligence and the operational use of satellite systems for the armed forces, including satellite operations and space situational awareness.",
+    "official_website": "https://argus.wp.mil.pl/en/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

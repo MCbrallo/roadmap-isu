@@ -1,0 +1,41 @@
+{
+  "BTN_government_govtechagencydivisionoftelecomandspace": {
+    "country_iso3": "BTN",
+    "name": "GovTech Agency, Division of Telecom and Space",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The Division of Telecom and Space, under the GovTech Agency, is the primary government body responsible for Bhutan's space activities, including satellite development, international cooperation, and promoting space science and technology.",
+    "official_website": "https://www.govtech.gov.bt/telecom-and-space-division/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BTN_company_aerotechbhutan": {
+    "country_iso3": "BTN",
+    "name": "Aero-TECH Bhutan",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A private company focused on UAV and IoT services, representing the nascent downstream aerospace sector in Bhutan. Their mission includes introducing advancements in the multirotor industry and educating youth in the aerospace domain.",
+    "official_website": "https://www.aerotechbht.com/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 60,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  },
+  "BTN_university_royaluniversityofbhutancollegeofscienceandtechnology": {
+    "country_iso3": "BTN",
+    "name": "Royal University of Bhutan, College of Science and Technology",
+    "stakeholder_type": "university",
+    "subtype": "research_center",
+    "description_short": "The College of Science and Technology, a constituent college of the Royal University of Bhutan, is actively involved in the country's space endeavors, with students participating in the development of payloads for satellites in collaboration with the GovTech Agency.",
+    "official_website": "https://www.cst.edu.bt/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

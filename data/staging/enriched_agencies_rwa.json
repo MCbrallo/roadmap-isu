@@ -1,0 +1,80 @@
+{
+  "RWA_government_rwandaspaceagencyrsa": {
+    "country_iso3": "RWA",
+    "name": "Rwanda Space Agency (RSA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The national space agency of Rwanda, established in 2020, is responsible for coordinating and implementing the country's space activities to drive socio-economic development.",
+    "official_website": "https://space.gov.rw/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "RWA_company_trlspacerwanda": {
+    "country_iso3": "RWA",
+    "name": "TRL Space Rwanda",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A subsidiary of the Czech company TRL Space, TRL Space Rwanda is involved in building Rwanda's first hyperspectral satellite and aims to establish a satellite and equatorial constellation hub in the country.",
+    "official_website": "https://www.trlspace.com/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "RWA_company_geosltd": {
+    "country_iso3": "RWA",
+    "name": "GEOS Ltd",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A Rwandan company specializing in geospatial technology, offering services that include satellite data, land surveying, GIS data collection, and mapping.",
+    "official_website": "https://www.geosltd.net/",
+    "priority_score": 70,
+    "relevance_score": 80,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "RWA_company_wandasphereltd": {
+    "country_iso3": "RWA",
+    "name": "Wanda Sphere Ltd",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A provider of surveying, geomatics engineering, and geospatial solutions, utilizing advanced technology for land management, infrastructure development, and urban planning.",
+    "official_website": "https://wandasphere.com/",
+    "priority_score": 70,
+    "relevance_score": 80,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "RWA_company_shescoltd": {
+    "country_iso3": "RWA",
+    "name": "Shesco Ltd",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A Kigali-based consultancy that integrates geospatial technologies with environmental planning, hydrological design, and infrastructure innovation.",
+    "official_website": "https://shescoltd.com/",
+    "priority_score": 70,
+    "relevance_score": 80,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "RWA_university_universityofrwandacollegeofscienceandtechnology": {
+    "country_iso3": "RWA",
+    "name": "University of Rwanda, College of Science and Technology",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "The College of Science and Technology at the University of Rwanda is in the final stages of launching undergraduate programs in aeronautics and aerospace engineering.",
+    "official_website": "https://cst.ur.ac.rw/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

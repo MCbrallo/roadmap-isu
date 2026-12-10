@@ -1,0 +1,93 @@
+{
+  "ROU_government_romanianspaceagencyrosa": {
+    "country_iso3": "ROU",
+    "name": "Romanian Space Agency (ROSA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The Romanian Space Agency (ROSA) is a public institution that coordinates Romania's national space technology and research programs. It represents Romania in international collaborations with organizations like the European Space Agency (ESA).",
+    "official_website": "https://www.rosa.ro",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ROU_industry_romaerosa": {
+    "country_iso3": "ROU",
+    "name": "ROMAERO S.A.",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_company",
+    "description_short": "ROMAERO is a major Romanian aerospace company involved in the manufacturing of aerostructures, as well as maintenance and repair services for civil and military aircraft.",
+    "official_website": "https://www.romaero.com",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ROU_industry_iarsabraov": {
+    "country_iso3": "ROU",
+    "name": "IAR S.A. Brașov",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_company",
+    "description_short": "Industria Aeronautică Română (IAR) is a long-standing Romanian aerospace manufacturer based in Ghimbav, near Brașov. It has a history of producing aircraft and helicopters, and is involved in maintenance, repair, and overhaul services.",
+    "official_website": "https://www.iar.ro",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ROU_government_nationalinstituteforaerospaceresearcheliecarafoliincas": {
+    "country_iso3": "ROU",
+    "name": "National Institute for Aerospace Research \"Elie Carafoli\" (INCAS)",
+    "stakeholder_type": "government",
+    "subtype": "research_institute",
+    "description_short": "INCAS is Romania's leading research establishment in aerospace sciences, with a long tradition in aerospace engineering, flow physics, and applied aerodynamics.",
+    "official_website": "https://www.incas.ro",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ROU_academia_politehnicauniversityofbucharestfacultyofaerospaceengineering": {
+    "country_iso3": "ROU",
+    "name": "Politehnica University of Bucharest - Faculty of Aerospace Engineering",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "The Faculty of Aerospace Engineering at the Politehnica University of Bucharest is a leading Romanian higher education institution in the field, offering bachelor's, master's, and doctoral programs in aerospace engineering.",
+    "official_website": "https://www.aero.pub.ro",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ROU_academia_transilvaniauniversityofbraovfacultyofmechanicalengineering": {
+    "country_iso3": "ROU",
+    "name": "Transilvania University of Brașov - Faculty of Mechanical Engineering",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "The Faculty of Mechanical Engineering at the Transilvania University of Brașov offers undergraduate and postgraduate programs in mechanical engineering, with connections to the aerospace industry.",
+    "official_website": "https://www.unitbv.ro/en/faculties/faculty-of-mechanical-engineering.html",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ROU_ngo_romanianspaceinitiativerospin": {
+    "country_iso3": "ROU",
+    "name": "Romanian Space Initiative (ROSPIN)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "The Romanian Space Initiative (ROSPIN) is a non-governmental organization focused on developing the Romanian space ecosystem through educational programs, technical projects, and community events.",
+    "official_website": "https://www.rospin.org",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

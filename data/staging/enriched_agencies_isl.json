@@ -1,0 +1,80 @@
+{
+  "ISL_government_ministryofhighereducationscienceandinnovation": {
+    "country_iso3": "ISL",
+    "name": "Ministry of Higher Education, Science and Innovation",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The primary government ministry responsible for overseeing science, innovation, and space-related affairs in Iceland.",
+    "official_website": "https://www.government.is/ministries/ministry-of-higher-education-science-and-innovation/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ISL_government_icelandresearchinstituteforspacescienceiriss": {
+    "country_iso3": "ISL",
+    "name": "Iceland Research Institute for Space Science (IRISS)",
+    "stakeholder_type": "government",
+    "subtype": "research_institute",
+    "description_short": "A national space research and innovation hub launched with government support, managed by the University of Iceland in collaboration with the Iceland Space Agency, serving as a primary point of contact for space activities.",
+    "official_website": "https://www.iriss.is/",
+    "priority_score": 90,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ISL_ngo_icelandspaceagencyisa": {
+    "country_iso3": "ISL",
+    "name": "Iceland Space Agency (ISA)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "A private organization that facilitates and provides logistical support for space-related research, testing, and training in Iceland, working in close collaboration with government, academia, and international partners like NASA.",
+    "official_website": "https://www.icelandspaceagency.is/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ISL_university_universityoficeland": {
+    "country_iso3": "ISL",
+    "name": "University of Iceland",
+    "stakeholder_type": "university",
+    "subtype": "public_university",
+    "description_short": "Iceland's leading research university, which manages the Iceland Research Institute for Space Science (IRISS) and hosts the Centre for Remote Sensing (CRS), with strong programs in earth sciences and remote sensing.",
+    "official_website": "https://www.hi.is/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ISL_university_reykjavikuniversity": {
+    "country_iso3": "ISL",
+    "name": "Reykjavik University",
+    "stakeholder_type": "university",
+    "subtype": "private_university",
+    "description_short": "A major university in Iceland with a strong Department of Engineering offering programs relevant to aerospace and technology, contributing to the nation's technical workforce.",
+    "official_website": "https://www.ru.is/",
+    "priority_score": 75,
+    "relevance_score": 70,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ISL_company_svarmi": {
+    "country_iso3": "ISL",
+    "name": "Svarmi",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A company specializing in nature and geospatial data management, utilizing sources including satellite data to provide insights for environmental monitoring and risk assessment.",
+    "official_website": "https://www.svarmi.com/",
+    "priority_score": 60,
+    "relevance_score": 70,
+    "public_visibility_score": 65,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

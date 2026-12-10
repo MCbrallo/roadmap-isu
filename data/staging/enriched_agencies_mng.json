@@ -1,0 +1,93 @@
+{
+  "MNG_government_ministryofdigitaldevelopmentandcommunications": {
+    "country_iso3": "MNG",
+    "name": "Ministry of Digital Development and Communications",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The primary government body responsible for national ICT policy, including the development and implementation of Mongolia's national satellite program and fostering the domestic space economy.",
+    "official_website": "https://mdc.gov.mn/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MNG_company_ondospacellc": {
+    "country_iso3": "MNG",
+    "name": "Ondo Space LLC",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "Mongolia's first private space technology company, focused on providing satellite-based IoT communication services. They have successfully launched their own 'Ondosat-Owl' nanosatellites.",
+    "official_website": "https://ondospace.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MNG_university_nationaluniversityofmongolia": {
+    "country_iso3": "MNG",
+    "name": "National University of Mongolia",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading university in Mongolia with active involvement in space technology. Students and researchers from the university designed and built Mongolia's first satellite, 'Mazaalai', as part of the BIRDS-1 project.",
+    "official_website": "https://www.num.edu.mn/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MNG_university_mongolianuniversityofscienceandtechnology": {
+    "country_iso3": "MNG",
+    "name": "Mongolian University of Science and Technology",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A major technical university in Mongolia with programs related to aerospace and satellite communications. It has been involved in national efforts to develop a domestic workforce skilled in space engineering.",
+    "official_website": "https://www.must.edu.mn/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MNG_ngo_mongolianaerospaceresearchandscienceassociationmarsa": {
+    "country_iso3": "MNG",
+    "name": "Mongolian Aerospace Research and Science Association (MARSA)",
+    "stakeholder_type": "ngo",
+    "subtype": "research_and_education",
+    "description_short": "A non-governmental organization promoting space science and research in Mongolia. MARSA is notably leading the 'Mars V' project, which aims to establish a Mars analog research station in the Gobi Desert.",
+    "official_website": "https://mars-v.com/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MNG_government_instituteofastronomyandgeophysics": {
+    "country_iso3": "MNG",
+    "name": "Institute of Astronomy and Geophysics",
+    "stakeholder_type": "government",
+    "subtype": "research_and_education",
+    "description_short": "A research institute under the Mongolian Academy of Sciences that conducts fundamental research in astronomy and geophysics, and is involved in space-related scientific activities.",
+    "official_website": "http://www.iag.ac.mn/",
+    "priority_score": 75,
+    "relevance_score": 75,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MNG_government_nationalremotesensingcenterofmongolia": {
+    "country_iso3": "MNG",
+    "name": "National Remote Sensing Center of Mongolia",
+    "stakeholder_type": "government",
+    "subtype": "downstream",
+    "description_short": "A government center responsible for coordinating remote sensing activities in Mongolia, utilizing satellite data for natural resource management and environmental monitoring.",
+    "official_website": "http://www.icc.mn/",
+    "priority_score": 70,
+    "relevance_score": 80,
+    "public_visibility_score": 65,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

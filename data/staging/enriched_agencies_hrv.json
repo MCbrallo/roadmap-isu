@@ -1,0 +1,67 @@
+{
+  "HRV_government_ministryofscienceandeducation": {
+    "country_iso3": "HRV",
+    "name": "Ministry of Science and Education",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The Croatian Ministry of Science and Education is the primary government body responsible for implementing the cooperation agreement with the European Space Agency (ESA). [15, 31]",
+    "official_website": "https://mzo.gov.hr/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "HRV_ngo_adriaticaerospaceassociationa3": {
+    "country_iso3": "HRV",
+    "name": "Adriatic Aerospace Association (A3)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_society",
+    "description_short": "A non-governmental, non-profit association founded in 2017 to foster research, development, and international cooperation in the aerospace sector. [6, 8] It is actively developing Croatia's first satellite, Perun, and initiated the country's membership process with the European Space Agency. [6, 14]",
+    "official_website": "https://a3-space.hr/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "HRV_company_amphinicytechnologies": {
+    "country_iso3": "HRV",
+    "name": "Amphinicy Technologies",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A leading global provider of software solutions for the satellite industry for over two decades, offering products for satellite ground station monitoring and control. [9, 19, 23, 24]",
+    "official_website": "https://www.amphinicy.com/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "HRV_university_universityofzagreb": {
+    "country_iso3": "HRV",
+    "name": "University of Zagreb",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "The top-ranked university in Croatia for aerospace engineering, with dedicated programs at the Faculty of Mechanical Engineering and Naval Architecture and the Faculty of Transport and Traffic Sciences. [5, 11, 17] Its Faculty of Electrical Engineering and Computing also collaborates on projects with the European Space Agency. [10]",
+    "official_website": "http://www.unizg.hr/homepage/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "HRV_university_universityofsplit": {
+    "country_iso3": "HRV",
+    "name": "University of Split",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A major Croatian university with strong programs in technical sciences. Its Faculty of Electrical Engineering, Mechanical Engineering and Naval Architecture (FESB) is a leading technical faculty in the region. [5, 44]",
+    "official_website": "https://www.unist.hr/en/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

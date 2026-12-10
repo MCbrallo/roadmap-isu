@@ -1,0 +1,78 @@
+{
+  "KGZ_government_kyrgyzsatellite": {
+    "country_iso3": "KGZ",
+    "name": "Kyrgyz Satellite",
+    "stakeholder_type": "government",
+    "subtype": "national_space_program",
+    "description_short": "A state-owned company established by the Cabinet of Ministers to implement space technologies and create a national system for aerospace data.",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "KGZ_government_ministryofdigitaldevelopmentofthekyrgyzrepublic": {
+    "country_iso3": "KGZ",
+    "name": "Ministry of Digital Development of the Kyrgyz Republic",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "Assigned responsibility for overseeing the development of innovative technologies, including satellite technologies and spatial data.",
+    "official_website": "https://digital.gov.kg/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "KGZ_ngo_kyrgyzspaceprogram": {
+    "country_iso3": "KGZ",
+    "name": "Kyrgyz Space Program",
+    "stakeholder_type": "ngo",
+    "subtype": "research_and_development",
+    "description_short": "A non-governmental, all-female initiative aiming to build and launch Kyrgyzstan's first satellite, with a strong focus on STEM education and empowerment.",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 85,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "KGZ_university_kyrgyzstatetechnicaluniversitynamedafterirazzakov": {
+    "country_iso3": "KGZ",
+    "name": "Kyrgyz State Technical University named after I. Razzakov",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A technical university in Bishkek that is listed as having an aerospace engineering program.",
+    "official_website": "https://kstu.kg/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "KGZ_government_nationalacademyofsciencesofthekyrgyzrepublic": {
+    "country_iso3": "KGZ",
+    "name": "National Academy of Sciences of the Kyrgyz Republic",
+    "stakeholder_type": "government",
+    "subtype": "research_institute",
+    "description_short": "The national academy of sciences with a history of involvement in Soviet space projects and has expressed interest in creating a joint center for space research.",
+    "official_website": "http://www.naskr.kg/",
+    "priority_score": 65,
+    "relevance_score": 70,
+    "public_visibility_score": 60,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  },
+  "KGZ_university_kyrgyzinternationaluniversity": {
+    "country_iso3": "KGZ",
+    "name": "Kyrgyz International University",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A university in Bishkek that includes an Institute of Aeronautical Engineering among its faculties.",
+    "official_website": "https://kiu.kg/",
+    "priority_score": 60,
+    "relevance_score": 65,
+    "public_visibility_score": 50,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  }
+}

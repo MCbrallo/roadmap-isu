@@ -1,0 +1,93 @@
+{
+  "NLD_government_netherlandsspaceagency": {
+    "country_iso3": "NLD",
+    "name": "Netherlands Space Agency",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The central agency for the Dutch government's space activities, responsible for developing and implementing national space policy and representing the Netherlands in international space organizations.",
+    "official_website": "https://www.nlsa.nl",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NLD_industry_airbusdefenceandspacenetherlands": {
+    "country_iso3": "NLD",
+    "name": "Airbus Defence and Space Netherlands",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "A major Dutch aerospace company specializing in the design, development, and production of high-tech space products, including solar arrays, launcher structures, and satellite instruments.",
+    "official_website": "https://www.airbus.com/en/our-presence/netherlands",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "NLD_industry_innovativesolutionsinspaceisispace": {
+    "country_iso3": "NLD",
+    "name": "Innovative Solutions in Space (ISISPACE)",
+    "stakeholder_type": "industry",
+    "subtype": "major_aerospace_company",
+    "description_short": "A leading company in the small satellite market, specializing in the design, manufacturing, and operation of CubeSats and providing launch services for small spacecraft.",
+    "official_website": "https://www.isispace.nl",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "NLD_academia_delftuniversityoftechnologytudelftfacultyofaerospaceengineering": {
+    "country_iso3": "NLD",
+    "name": "Delft University of Technology (TU Delft) - Faculty of Aerospace Engineering",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "One of the world's leading universities in aerospace engineering, with extensive research and education programs in areas such as space systems engineering, earth observation, and propulsion.",
+    "official_website": "https://www.tudelft.nl/en/ae",
+    "priority_score": 90,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NLD_academia_leidenuniversityinternationalinstituteofairandspacelaw": {
+    "country_iso3": "NLD",
+    "name": "Leiden University - International Institute of Air and Space Law",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "Home to one of the world's leading academic institutes for air and space law, offering specialized master's programs and conducting research on the legal and policy aspects of space activities.",
+    "official_website": "https://www.universiteitleiden.nl/en/law/institute-of-public-law/institute-of-air-space-law",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "NLD_government_sronnetherlandsinstituteforspaceresearch": {
+    "country_iso3": "NLD",
+    "name": "SRON Netherlands Institute for Space Research",
+    "stakeholder_type": "government",
+    "subtype": "research_institute",
+    "description_short": "The Dutch national expertise institute for space research, focusing on astrophysics, Earth observation, and planetary research, and developing advanced instrumentation for space missions.",
+    "official_website": "https://www.sron.nl",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NLD_government_royalnetherlandsaerospacecentrenlr": {
+    "country_iso3": "NLD",
+    "name": "Royal Netherlands Aerospace Centre (NLR)",
+    "stakeholder_type": "government",
+    "subtype": "research_institute",
+    "description_short": "A leading technological expertise center for the aerospace sector in the Netherlands, providing research, development, and consultancy services to government and industry.",
+    "official_website": "https://www.nlr.org",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

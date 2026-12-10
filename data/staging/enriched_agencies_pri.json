@@ -1,0 +1,93 @@
+{
+  "PRI_scientific_ngo_puertoricospacefoundation": {
+    "country_iso3": "PRI",
+    "name": "Puerto Rico Space Foundation",
+    "stakeholder_type": "scientific_ngo",
+    "subtype": "non-governmental_organization",
+    "description_short": "A non-profit organization established in 2023 to promote the space industry in Puerto Rico through education, research, and strategic partnerships, with the goal of creating a Caribbean Space Hub.",
+    "official_website": "https://www.prspacefoundation.org/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PRI_major_domestic_aerospace_company_honeywellaerospace": {
+    "country_iso3": "PRI",
+    "name": "Honeywell Aerospace",
+    "stakeholder_type": "major_domestic_aerospace_company",
+    "subtype": "upstream",
+    "description_short": "A major multinational aerospace company with significant operations in Puerto Rico, including a world-class laboratory in Moca, focused on research and development.",
+    "official_website": "https://aerospace.honeywell.com/",
+    "priority_score": 90,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PRI_major_domestic_aerospace_company_collinsaerospace": {
+    "country_iso3": "PRI",
+    "name": "Collins Aerospace",
+    "stakeholder_type": "major_domestic_aerospace_company",
+    "subtype": "upstream",
+    "description_short": "A subsidiary of RTX Corporation, Collins Aerospace is a major player in the aerospace and defense industry with established manufacturing and service operations in Puerto Rico.",
+    "official_website": "https://www.collinsaerospace.com/",
+    "priority_score": 90,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PRI_major_domestic_aerospace_company_prattwhitney": {
+    "country_iso3": "PRI",
+    "name": "Pratt & Whitney",
+    "stakeholder_type": "major_domestic_aerospace_company",
+    "subtype": "upstream",
+    "description_short": "A world leader in the design, manufacture, and service of aircraft engines and auxiliary power units, with a significant presence in Puerto Rico's aerospace manufacturing sector.",
+    "official_website": "https://www.prattwhitney.com/",
+    "priority_score": 85,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PRI_university_universityofpuertoricomayagez": {
+    "country_iso3": "PRI",
+    "name": "University of Puerto Rico - Mayagüez",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading public university in Puerto Rico with strong engineering programs, including mechanical and aerospace engineering, and involvement in space-related research.",
+    "official_website": "https://www.uprm.edu/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PRI_university_interamericanuniversityofpuertoricobayamncampus": {
+    "country_iso3": "PRI",
+    "name": "Inter American University of Puerto Rico - Bayamón Campus",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "This university's School of Aeronautics offers bachelor's degrees in Airway Sciences and was involved in the development of PR-CuNaR2, the first Puerto Rican satellite launched into space.",
+    "official_website": "https://www.bayamon.inter.edu/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PRI_scientific_ngo_nasapuertoricospacegrantconsortium": {
+    "country_iso3": "PRI",
+    "name": "NASA Puerto Rico Space Grant Consortium",
+    "stakeholder_type": "scientific_ngo",
+    "subtype": "government-funded_research",
+    "description_short": "A consortium that enhances research, education, and workforce development in STEM fields relevant to NASA's mission, with a network of affiliates across Puerto Rican universities.",
+    "official_website": "https://www.upr.edu/spacegrant/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

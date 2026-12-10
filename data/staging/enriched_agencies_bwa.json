@@ -1,0 +1,54 @@
+{
+  "BWA_government_ministryofcommunicationsandinnovation": {
+    "country_iso3": "BWA",
+    "name": "Ministry of Communications and Innovation",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The government ministry responsible for providing leadership, policy development, and strategy on communications, knowledge utilization, research, science, and technology, including overseeing the national satellite program.",
+    "official_website": "https://www.gov.bw/ministry-communications-and-innovation",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BWA_university_botswanainternationaluniversityofscienceandtechnologybiust": {
+    "country_iso3": "BWA",
+    "name": "Botswana International University of Science and Technology (BIUST)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_development",
+    "description_short": "A research-intensive university specializing in STEM fields. BIUST is the lead institution for Botswana's space activities, including the development and launch of the country's first satellite, BOTSAT-1, effectively acting as the de facto national space agency.",
+    "official_website": "https://www.biust.ac.bw/",
+    "priority_score": 90,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BWA_company_skyboundindustriesskbibotswana": {
+    "country_iso3": "BWA",
+    "name": "Skybound Industries (SKBI Botswana)",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A company with a specialized division in Botswana focused on aerospace, defense, autonomous systems, and robotics technology.",
+    "official_website": "https://www.skyboundindustries.com/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 60,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  },
+  "BWA_company_airbotswana": {
+    "country_iso3": "BWA",
+    "name": "Air Botswana",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "The national airline of Botswana, which operates an engineering and maintenance division for aircraft, representing a domestic aerospace capability.",
+    "official_website": "https://www.airbotswana.co.bw/",
+    "priority_score": 60,
+    "relevance_score": 65,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

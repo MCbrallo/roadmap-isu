@@ -1,0 +1,67 @@
+{
+  "UGA_government_ministryofsciencetechnologyandinnovationsti": {
+    "country_iso3": "UGA",
+    "name": "Ministry of Science, Technology and Innovation (STI)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The cabinet-level ministry responsible for science, technology, and innovation, overseeing Uganda's national space program and ambitions.",
+    "official_website": "https://sti.go.ug/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "UGA_government_aeronauticsandspacesciencebureau": {
+    "country_iso3": "UGA",
+    "name": "Aeronautics and Space Science Bureau",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "A bureau under the Science, Technology and Innovation (STI) Secretariat, responsible for coordinating and implementing Uganda's space activities, including satellite programs.",
+    "official_website": "https://www.sti.go.ug/aeronautics-and-space-science/",
+    "priority_score": 90,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "UGA_university_makerereuniversitycollegeofengineeringdesignartandtechnologycedat": {
+    "country_iso3": "UGA",
+    "name": "Makerere University, College of Engineering, Design, Art and Technology (CEDAT)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_development",
+    "description_short": "A leading university in Uganda with active involvement in space technology, including the design and building of Uganda's first satellite, PearlAfricaSat-1.",
+    "official_website": "https://cedat.mak.ac.ug/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "UGA_company_nationalenterprisecorporationnec": {
+    "country_iso3": "UGA",
+    "name": "National Enterprise Corporation (NEC)",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "The commercial arm of the Uganda People's Defence Force, contracted to rehabilitate the Mpoma Earth Satellite Station for communication with the country's satellites.",
+    "official_website": "https://nec.go.ug/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "UGA_company_spacetechnologyagencyltd": {
+    "country_iso3": "UGA",
+    "name": "Space Technology Agency Ltd",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A youth-led private company focused on developing Uganda's first nano-satellite using green technology and 3D printed components.",
+    "official_website": "https://www.spacetechnologyagency.com",
+    "priority_score": 70,
+    "relevance_score": 85,
+    "public_visibility_score": 60,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  }
+}

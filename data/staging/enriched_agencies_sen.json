@@ -1,0 +1,65 @@
+{
+  "SEN_government_agencesngalaisedetudesspatialesases": {
+    "country_iso3": "SEN",
+    "name": "Agence Sénégalaise d'Etudes Spatiales (ASES)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The national space agency of Senegal, established in March 2023, is responsible for developing and implementing the country's space policy and strategy. It oversees national space activities, including the development of satellites like GaindéSat-1A.",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SEN_company_satcomservices": {
+    "country_iso3": "SEN",
+    "name": "SATCOM Services",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A Senegalese company providing satellite communication solutions, including VSAT services and maritime surveillance systems. They have been operational for over 20 years and serve governmental and private sector clients.",
+    "official_website": "http://www.satcom.sn",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "SEN_university_colepolytechniquedethisept": {
+    "country_iso3": "SEN",
+    "name": "École Polytechnique de Thiès (EPT)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading engineering school in Senegal that offers a degree in Aerospace Engineering. The program covers aeronautics and space, and was developed in partnership with the Senegalese Air Force and other national aviation stakeholders.",
+    "official_website": "https://www.ept.sn/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "SEN_university_universitcheikhantadiopdedakarucad": {
+    "country_iso3": "SEN",
+    "name": "Université Cheikh Anta Diop de Dakar (UCAD)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "The main public university in Senegal, involved in the national space program through the SENSAT project, which focuses on developing local expertise in space technology and satellite development.",
+    "official_website": "https://www.ucad.sn",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 85,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "SEN_ngo_associationsngalaisepourlapromotiondelastronomieaspa": {
+    "country_iso3": "SEN",
+    "name": "Association Sénégalaise pour la Promotion de l'Astronomie (ASPA)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_non_profit",
+    "description_short": "A non-governmental organization founded in 2006 to promote astronomy and space science in Senegal. It engages in public outreach and has collaborated with international partners, including NASA, on observation missions.",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "SDN_government_instituteofspaceresearchandaerospaceisra": {
+    "country_iso3": "SDN",
+    "name": "Institute of Space Research and Aerospace (ISRA)",
+    "stakeholder_type": "government",
+    "subtype": "agency",
+    "description_short": "Established in 2013 as part of the National Centre for Research, ISRA focuses on research and development in space science and aerospace engineering, and is considered a precursor to a national space agency.",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SDN_government_remotesensingauthorityrsa": {
+    "country_iso3": "SDN",
+    "name": "Remote Sensing Authority (RSA)",
+    "stakeholder_type": "government",
+    "subtype": "agency",
+    "description_short": "Originally established in 1977 as the National Remote Sensing Centre, the RSA is a governmental body focused on research and applications of remote sensing, geoinformatics, and GPS technology for natural resources and environmental management.",
+    "official_website": "http://www.rsa.gov.sd/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SDN_university_universityofkhartoumspaceresearchcentre": {
+    "country_iso3": "SDN",
+    "name": "University of Khartoum - Space Research Centre",
+    "stakeholder_type": "university",
+    "subtype": "research_center",
+    "description_short": "The University of Khartoum hosts a specialized Space Research Centre, which grew out of a CubeSat project initiated in 2010. It coordinates space-related research and activities across the university.",
+    "official_website": "https://space.uofk.edu/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SDN_university_futureuniversityspacetechnologyresearchcenterstrc": {
+    "country_iso3": "SDN",
+    "name": "Future University - Space Technology Research Center (STRC)",
+    "stakeholder_type": "university",
+    "subtype": "research_center",
+    "description_short": "The Space Technology Research Center (STRC) at Future University is a hub for research and development in space technology, focusing on areas like satellite design, spacecraft propulsion, and remote sensing.",
+    "official_website": "https://fu.edu.sd/space-technology-research-center/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

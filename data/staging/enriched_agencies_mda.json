@@ -1,0 +1,28 @@
+{
+  "MDA_academic_research_centrulnaionaldetehnologiispaialeuniversitateatehnicamoldovei": {
+    "country_iso3": "MDA",
+    "name": "Centrul Național de Tehnologii Spațiale (Universitatea Tehnică a Moldovei)",
+    "stakeholder_type": "academic_research",
+    "subtype": "university",
+    "description_short": "The National Center for Space Technologies at the Technical University of Moldova is the leading entity for space activities in the country. It developed and built Moldova's first satellite, TUMnanoSAT, which was launched from the ISS.",
+    "official_website": "https://cnts.utm.md/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MDA_government_agenianaionalpentrucercetareidezvoltareancd": {
+    "country_iso3": "MDA",
+    "name": "Agenția Națională pentru Cercetare și Dezvoltare (ANCD)",
+    "stakeholder_type": "government",
+    "subtype": "national_agency",
+    "description_short": "The National Agency for Research and Development is a central administrative authority under the Government of Moldova responsible for implementing national research and innovation policies. It is a potential funding and policy-making body for space-related research projects.",
+    "official_website": "https://ancd.gov.md/ro",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 70,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "PAN_government_secretaranacionaldecienciatecnologaeinnovacinsenacyt": {
+    "country_iso3": "PAN",
+    "name": "Secretaría Nacional de Ciencia, Tecnología e Innovación (SENACYT)",
+    "stakeholder_type": "government",
+    "subtype": "ministry_equivalent",
+    "description_short": "Panama's national secretariat for science, technology, and innovation, which promotes and supports space-related initiatives, including the development of the country's first satellite and hosting the CopernicusLAC Panama Centre.",
+    "official_website": "https://www.senacyt.gob.pa/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PAN_government_copernicuslacpanamacentre": {
+    "country_iso3": "PAN",
+    "name": "CopernicusLAC Panama Centre",
+    "stakeholder_type": "government",
+    "subtype": "research_center",
+    "description_short": "A regional hub hosted by the Panamanian government in partnership with the European Space Agency (ESA) to facilitate the use of Copernicus Earth Observation data for disaster risk reduction and other applications in Latin America and the Caribbean.",
+    "official_website": "https://copernicuslac-panama.com/",
+    "priority_score": 90,
+    "relevance_score": 95,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PAN_university_universidadtecnolgicadepanamutp": {
+    "country_iso3": "PAN",
+    "name": "Universidad Tecnológica de Panamá (UTP)",
+    "stakeholder_type": "university",
+    "subtype": "engineering_and_technology",
+    "description_short": "A leading public university in Panama that is actively developing the country's first satellite, PanSat-1 (also referred to as CubeSat Panamá), in collaboration with international partners.",
+    "official_website": "https://utp.ac.pa/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PAN_company_uavlatam": {
+    "country_iso3": "PAN",
+    "name": "UAV Latam",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A Panamanian company specializing in drone-based solutions for security, surveillance, and data analysis, representing the upstream end of the domestic aerospace sector.",
+    "official_website": "https://uavlatam.com/",
+    "priority_score": 75,
+    "relevance_score": 70,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PAN_university_universidaddepanam": {
+    "country_iso3": "PAN",
+    "name": "Universidad de Panamá",
+    "stakeholder_type": "university",
+    "subtype": "engineering_and_technology",
+    "description_short": "The largest university in Panama, which has launched a bachelor's degree program in aeronautical sciences in conjunction with the Panamanian Union of Commercial Pilots (UNPAC).",
+    "official_website": "https://www.up.ac.pa/",
+    "priority_score": 70,
+    "relevance_score": 65,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

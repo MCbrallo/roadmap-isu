@@ -1,0 +1,23 @@
+{
+    "_description": "Manual archetype overrides. Add a country ISO3 key to override the classifier's automatic archetype assignment.",
+    "_usage": "Set archetype_key to any valid archetype from classifierConfig.ts. The classifier will respect this override while still computing all dimensions and affinities.",
+    "_valid_archetypes": [
+        "global_space_leader",
+        "institutional_builder",
+        "digital_emerging_ecosystem",
+        "state_led_high_control",
+        "trust_fragile_opportunity",
+        "low_infrastructure_partnership",
+        "education_first_entry",
+        "diaspora_leverage"
+    ],
+    "_example": {
+        "XXX": {
+            "archetypeKey": "institutional_builder",
+            "reason": "Despite GDP suggesting Tier 1, recent political instability has shifted communication environment significantly.",
+            "strategicNotes": "Monitor situation quarterly. Current classification may revert.",
+            "overriddenBy": "analyst_initials",
+            "overriddenAt": "2026-04-20T00:00:00Z"
+        }
+    }
+}

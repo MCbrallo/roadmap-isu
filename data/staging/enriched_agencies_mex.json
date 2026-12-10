@@ -1,0 +1,93 @@
+{
+  "MEX_government_agenciaespacialmexicana": {
+    "country_iso3": "MEX",
+    "name": "Agencia Espacial Mexicana",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The Mexican Space Agency (AEM) is the national body responsible for coordinating and promoting space-related activities, research, and technological development in Mexico.",
+    "official_website": "https://www.gob.mx/aem",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MEX_industry_hydratechnologiesdemxico": {
+    "country_iso3": "MEX",
+    "name": "Hydra Technologies de México",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_company",
+    "description_short": "A Mexican company dedicated to the design, development, and manufacturing of unmanned aerial vehicles (UAVs) and related avionics for surveillance and security purposes.",
+    "official_website": "http://www.hydra-technologies.com",
+    "priority_score": 85,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MEX_industry_frisaaerospace": {
+    "country_iso3": "MEX",
+    "name": "FRISA Aerospace",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_company",
+    "description_short": "A division of FRISA, a Mexican company that manufactures seamless rolled rings and open die forgings for various industries, including aerospace, with a focus on components for jet engines and aerostructures.",
+    "official_website": "https://www.frisa.com/en/aerospace",
+    "priority_score": 80,
+    "relevance_score": 75,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MEX_industry_thumbsat": {
+    "country_iso3": "MEX",
+    "name": "ThumbSat",
+    "stakeholder_type": "industry",
+    "subtype": "satellite_company",
+    "description_short": "A Mexican initiative focused on the development and launch of miniaturized satellites (femtosatellites) for educational and technological demonstration purposes, with a manufacturing and testing facility in Tijuana.",
+    "official_website": "https://thumbsat.com/",
+    "priority_score": 75,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "MEX_academia_universidadnacionalautnomademxico": {
+    "country_iso3": "MEX",
+    "name": "Universidad Nacional Autónoma de México",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "Mexico's largest public university, with a Faculty of Engineering that offers an Aerospace Engineering degree and is involved in space-related research, including the development of microrobots for lunar missions.",
+    "official_website": "https://www.unam.mx/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MEX_academia_institutopolitcniconacional": {
+    "country_iso3": "MEX",
+    "name": "Instituto Politécnico Nacional",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A major public university in Mexico with a strong focus on engineering and technology, offering programs in aeronautical engineering and involved in space-related research and development.",
+    "official_website": "https://www.ipn.mx/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MEX_non_governmental_fundacinespacialkatyaechazarreta": {
+    "country_iso3": "MEX",
+    "name": "Fundación Espacial Katya Echazarreta",
+    "stakeholder_type": "non_governmental",
+    "subtype": "scientific_ngo",
+    "description_short": "A non-profit organization founded by the first Mexican-born woman to travel to space, aimed at promoting and supporting young people, women, and scientists in Mexico to pursue advanced studies and careers in the space sector.",
+    "official_website": "https://www.fundacionespacial.org/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

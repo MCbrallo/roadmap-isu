@@ -1,0 +1,80 @@
+{
+  "AGO_government_gabinetedegestodoprogramaespacialnacionalggpen": {
+    "country_iso3": "AGO",
+    "name": "Gabinete de Gestão do Programa Espacial Nacional (GGPEN)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The national body responsible for managing and implementing Angola's space program, including the Angosat satellite program. It operates under the supervision of the Ministry of Telecommunications, Information Technologies, and Social Communication (MINTTICS).",
+    "official_website": "https://www.ggpen.gov.ao/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "AGO_government_ministriodastelecomunicaestecnologiasdeinformaoecomunicaosocialminttics": {
+    "country_iso3": "AGO",
+    "name": "Ministério das Telecomunicações, Tecnologias de Informação e Comunicação Social (MINTTICS)",
+    "stakeholder_type": "government",
+    "subtype": "supervising_ministry",
+    "description_short": "The Angolan government ministry that oversees the Gabinete de Gestão do Programa Espacial Nacional (GGPEN) and the national space program.",
+    "official_website": "https://www.minttics.gov.ao/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "AGO_company_infrasat": {
+    "country_iso3": "AGO",
+    "name": "INFRASAT",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A telecommunications company and a business unit of Angola Telecom that provides satellite communication services.",
+    "official_website": "http://www.infrasat.co.ao/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "AGO_company_topogislda": {
+    "country_iso3": "AGO",
+    "name": "TOPOGIS, Lda",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "An Angolan company specializing in geotechnologies, including topography, Geographic Information Systems (GIS), and photogrammetry using drones.",
+    "official_website": "https://www.topogis-ao.com/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "AGO_company_enteris": {
+    "country_iso3": "AGO",
+    "name": "ENTERIS",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A technology and engineering company in Angola that provides drone-based services for inspection, mapping, and surveillance.",
+    "official_website": "https://www.enteris.co.ao/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "AGO_university_universidadeagostinhonetofaculdadedeengenharia": {
+    "country_iso3": "AGO",
+    "name": "Universidade Agostinho Neto, Faculdade de Engenharia",
+    "stakeholder_type": "university",
+    "subtype": "academic_research",
+    "description_short": "The Faculty of Engineering at the country's largest public university offers degrees in related fields such as Electronic and Telecommunications Engineering and Mechanical Engineering, though no specific aerospace or satellite engineering program has been identified.",
+    "official_website": "https://www.uan.ao/feuan/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 80,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

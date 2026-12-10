@@ -1,0 +1,156 @@
+[
+ {
+  "country_iso3": "EGY",
+  "field": "media_landscape.top_newspapers(reach removed)",
+  "method": "web_remove_fabrication",
+  "source_url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024/country-and-market-data",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "MAR",
+  "field": "media_landscape.top_newspapers(reach removed)",
+  "method": "web_remove_fabrication",
+  "source_url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/morocco",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "ERI",
+  "field": "country_enrichments(remove)",
+  "method": "web_remove_fabrication",
+  "source_url": "https://whc.unesco.org/en/list/15/",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "COG",
+  "field": "country_enrichments(remove)",
+  "method": "web_remove_fabrication",
+  "source_url": "https://cnes.fr/en/history",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "GAB",
+  "field": "country_enrichments(Pygmy Bwiti Astronomy: Forest )",
+  "method": "web_verify",
+  "source_url": "https://en.wikipedia.org/wiki/Bwiti",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "STP",
+  "field": "country_enrichments(Gulf of Guinea Equatorial Hub:)",
+  "method": "web_verify",
+  "source_url": "https://en.wikipedia.org/wiki/Geography_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "TUN",
+  "field": "country_enrichments(remove)",
+  "method": "web_remove_fabrication",
+  "source_url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ibrahim/",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "MUS",
+  "field": "country_enrichments(remove)",
+  "method": "web_remove_fabrication",
+  "source_url": "https://www.unoosa.org/oosa/en/ourwork/access2space4all/awardees/mauritius_mric.html",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "NAM",
+  "field": "country_enrichments(San Rock Art & Namibia's Ancie)",
+  "method": "web_verify",
+  "source_url": "https://humanities.uct.ac.za/cca/projects-archive-and-curatorship-arc-visual-university/digital-bleek-and-lloyd",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "AGO",
+  "field": "country_enrichments(remove)",
+  "method": "web_remove_fabrication",
+  "source_url": "https://en.wikipedia.org/wiki/AngoSat_2",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "JAM",
+  "field": "country_enrichments(Jamaica Space Science Programm)",
+  "method": "web_verify",
+  "source_url": "http://past.jamaica-gleaner.com/article/lead-stories/20180209/uwi-lecturer-working-jas-first-operational-satellite",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "BRB",
+  "field": "country_enrichments(Mount Gay Rum & Climate: Coral)",
+  "method": "web_verify",
+  "source_url": "https://www.noaa.gov/news-release/noaa-confirms-4th-global-coral-bleaching-event",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "ATG",
+  "field": "country_enrichments(remove)",
+  "method": "web_remove_fabrication",
+  "source_url": "https://en.wikipedia.org/wiki/Shirley_Heights,_Antigua_and_Barbuda",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "KNA",
+  "field": "country_enrichments(remove)",
+  "method": "web_remove_fabrication",
+  "source_url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/barbados",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "LCA",
+  "field": "country_enrichments(Saint Lucia: CARICOM Space Dat)",
+  "method": "web_verify",
+  "source_url": "https://en.wikipedia.org/wiki/Caribbean_Institute_for_Meteorology_and_Hydrology",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "VCT",
+  "field": "country_enrichments(Arrow's Music & St. Vincent's )",
+  "method": "web_verify",
+  "source_url": "https://en.wikipedia.org/wiki/Arrow_(musician)",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "TUV",
+  "field": "media_landscape.top_newspapers(reach removed)",
+  "method": "web_remove_fabrication",
+  "source_url": "https://en.wikipedia.org/wiki/Tuvalu_Media_Corporation",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "AUT",
+  "field": "country_enrichments(Franz Viehbock and Austrian Sp)",
+  "method": "web_verify",
+  "source_url": "https://en.wikipedia.org/wiki/Franz_Viehb%C3%B6ck",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "NOR",
+  "field": "country_enrichments(Andøya Space — European Soundi)",
+  "method": "web_verify",
+  "source_url": "https://andoyaspace.no/who-we-are/history/",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "ISL",
+  "field": "space_capability.key_missions(remove)",
+  "method": "web_remove_fabrication",
+  "source_url": "https://www.eoportal.org/other-space-activities/lofar",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "AZE",
+  "field": "country_enrichments(Azerspace-1 and -2 — Azerbaija)",
+  "method": "web_verify",
+  "source_url": "https://en.wikipedia.org/wiki/Azerspace-1/Africasat-1a",
+  "as_of": "2026-06-01"
+ },
+ {
+  "country_iso3": "ARE",
+  "field": "country_enrichments(Hope Probe — First Arab Mars M)",
+  "method": "web_verify",
+  "source_url": "https://en.wikipedia.org/wiki/Emirates_Mars_Mission",
+  "as_of": "2026-06-01"
+ }
+]

@@ -1,0 +1,93 @@
+{
+  "TZA_government_ministryofcommunicationandinformationtechnology": {
+    "country_iso3": "TZA",
+    "name": "Ministry of Communication and Information Technology",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The key government ministry responsible for formulating policies and driving the development of Tanzania's nascent space program, including the establishment of a national space agency.",
+    "official_website": "https://www.mawasiliano.go.tz/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "TZA_government_tanzaniacommunicationsregulatoryauthoritytcra": {
+    "country_iso3": "TZA",
+    "name": "Tanzania Communications Regulatory Authority (TCRA)",
+    "stakeholder_type": "government",
+    "subtype": "regulatory_agency",
+    "description_short": "The national regulatory body for the communications sector, including the regulation and management of satellite services and frequency spectrum. It is playing a key role in developing the framework for the country's space activities.",
+    "official_website": "http://www.tcra.go.tz",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "TZA_company_airplanesafricalimitedaal": {
+    "country_iso3": "TZA",
+    "name": "Airplanes Africa Limited (AAL)",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A Czech-owned company with an assembly plant in Morogoro, Tanzania, for Skyleader light aircraft. It represents a step towards domestic aerospace manufacturing.",
+    "official_website": "https://www.airplanesafrica.aero/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "TZA_company_geomapstanzanialimited": {
+    "country_iso3": "TZA",
+    "name": "Geomaps Tanzania Limited",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A Tanzanian company specializing in surveying, mapping, and geospatial solutions, including services related to remote sensing and satellite imaging.",
+    "official_website": "https://www.geomaps.co.tz/",
+    "priority_score": 75,
+    "relevance_score": 85,
+    "public_visibility_score": 65,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "TZA_company_paratustanzania": {
+    "country_iso3": "TZA",
+    "name": "Paratus Tanzania",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A telecommunications company providing satellite internet solutions in Tanzania, indicating a significant role in the downstream satellite services sector.",
+    "official_website": "https://paratus.co.tz/",
+    "priority_score": 75,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "TZA_university_stjosephuniversityintanzaniasjuit": {
+    "country_iso3": "TZA",
+    "name": "St. Joseph University in Tanzania (SJUIT)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A private university reported to be collaborating with the government in the development of training and research satellites.",
+    "official_website": "https://www.sjuit.ac.tz/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "TZA_university_daressalaamtumainiuniversityformerlytudarco": {
+    "country_iso3": "TZA",
+    "name": "Dar es Salaam Tumaini University (formerly TUDARCo)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A university in Dar es Salaam that is reportedly collaborating with the Ministry of Communication and Information Technology on the development of training and research satellites.",
+    "official_website": "https://www.dartu.ac.tz/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

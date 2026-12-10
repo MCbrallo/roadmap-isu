@@ -1,0 +1,67 @@
+{
+  "PRY_government_agenciaespacialdelparaguayaep": {
+    "country_iso3": "PRY",
+    "name": "Agencia Espacial del Paraguay (AEP)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Paraguay's national space agency, responsible for proposing and executing space and aerospace policies and programs.",
+    "official_website": "https://www.aep.gov.py/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PRY_academic_universidadnacionaldeasuncinunafacultadpolitcnica": {
+    "country_iso3": "PRY",
+    "name": "Universidad Nacional de Asunción (UNA) - Facultad Politécnica",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "A leading public university in Paraguay with a Faculty of Engineering that offers an Aeronautical Engineering degree, soon to be renamed Aerospace Engineering, and hosts the Aerospace Propulsion Systems Research Group (GISPA).",
+    "official_website": "https://www.pol.una.py/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PRY_academic_grupodeinvestigacinensistemasdepropulsinaeroespacialgispa": {
+    "country_iso3": "PRY",
+    "name": "Grupo de Investigación en Sistemas de Propulsión Aeroespacial (GISPA)",
+    "stakeholder_type": "academic",
+    "subtype": "research_center",
+    "description_short": "A research group within the Facultad Politécnica of the Universidad Nacional de Asunción focused on aerospace propulsion projects, including rocket and drone development.",
+    "official_website": "https://www.pol.una.py/investigacion/sistemas-de-propulsion-aeroespacial-gispa/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PRY_industry_aerovehiclesparaguaysa": {
+    "country_iso3": "PRY",
+    "name": "Aerovehicles Paraguay S.A.",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_company",
+    "description_short": "A company involved in aviation manufacturing, aerial mapping, and ISR solutions, representing a part of Paraguay's developing aerospace industry.",
+    "official_website": "https://aerovehicles.net/paraguay/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 65,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  },
+  "PRY_government_fuerzaareaparaguayafap": {
+    "country_iso3": "PRY",
+    "name": "Fuerza Aérea Paraguaya (FAP)",
+    "stakeholder_type": "government",
+    "subtype": "military_space_branch",
+    "description_short": "The Paraguayan Air Force, with an emerging interest in space for national defense and security, including the use of UAVs and potential acquisition of advanced surveillance aircraft.",
+    "official_website": "http://www.fuerzaaerea.mil.py/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "BGD_government_bangladeshspaceresearchandremotesensingorganizationsparrso": {
+    "country_iso3": "BGD",
+    "name": "Bangladesh Space Research and Remote Sensing Organization (SPARRSO)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The national space agency of Bangladesh, under the Ministry of Defence, responsible for astronomical research, remote sensing, and the application of space technology for national development.",
+    "official_website": "http://sparrso.gov.bd/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BGD_company_bangladeshsatellitecompanylimitedbscl": {
+    "country_iso3": "BGD",
+    "name": "Bangladesh Satellite Company Limited (BSCL)",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "A government-owned company that operates Bangladesh's first geostationary communications satellite, Bangabandhu-1, providing broadcasting, telecommunication, and internet services.",
+    "official_website": "https://bscl.gov.bd/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BGD_company_dhumketux": {
+    "country_iso3": "BGD",
+    "name": "DhumketuX",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A private aerospace research and development company in Bangladesh focused on developing small satellite launch vehicles (SSLVs) and promoting space technology.",
+    "official_website": "https://dhumketux.com/",
+    "priority_score": 75,
+    "relevance_score": 85,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "BGD_university_bracuniversity": {
+    "country_iso3": "BGD",
+    "name": "BRAC University",
+    "stakeholder_type": "university",
+    "subtype": "research_and_development",
+    "description_short": "A private university that developed and launched Bangladesh's first nano-satellite, 'BRAC Onnesha', in collaboration with the Kyushu Institute of Technology, Japan, and operates a ground station for it.",
+    "official_website": "https://www.bracu.ac.bd/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BGD_university_universityofchittagong": {
+    "country_iso3": "BGD",
+    "name": "University of Chittagong",
+    "stakeholder_type": "university",
+    "subtype": "research_and_development",
+    "description_short": "This university has established the 'Satellite Ocean Observation and Data Innovation Center,' the country's first satellite-based ocean data facility, to enhance marine research and data capabilities.",
+    "official_website": "https://cu.ac.bd/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "BGD_university_militaryinstituteofscienceandtechnologymist": {
+    "country_iso3": "BGD",
+    "name": "Military Institute of Science and Technology (MIST)",
+    "stakeholder_type": "university",
+    "subtype": "education_and_training",
+    "description_short": "A military-affiliated public engineering institution that offers undergraduate programs in Aeronautical Engineering with specializations in 'Aerospace' and 'Avionics', contributing to human resource development in the sector.",
+    "official_website": "https://mist.ac.bd/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

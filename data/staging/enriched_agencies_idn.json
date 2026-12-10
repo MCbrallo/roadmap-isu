@@ -1,0 +1,93 @@
+{
+  "IDN_government_nationalresearchandinnovationagencybrin": {
+    "country_iso3": "IDN",
+    "name": "National Research and Innovation Agency (BRIN)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The parent government body responsible for research and innovation, including the national space program, following the merger of LAPAN and other research agencies.",
+    "official_website": "https://www.brin.go.id/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "IDN_government_indonesianspaceagencyinasa": {
+    "country_iso3": "IDN",
+    "name": "Indonesian Space Agency (INASA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "A body under BRIN responsible for coordinating space policies, international relations, and the political aspects of Indonesia's space activities.",
+    "official_website": "https://www.brin.go.id/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "IDN_government_aeronauticsandspaceresearchorganizationorpa": {
+    "country_iso3": "IDN",
+    "name": "Aeronautics and Space Research Organization (ORPA)",
+    "stakeholder_type": "government",
+    "subtype": "research_and_development",
+    "description_short": "The research arm for aeronautics and space within BRIN, continuing the research functions of the former LAPAN.",
+    "official_website": "https://www.brin.go.id/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "IDN_commercial_ptdirgantaraindonesiaindonesianaerospace": {
+    "country_iso3": "IDN",
+    "name": "PT Dirgantara Indonesia (Indonesian Aerospace)",
+    "stakeholder_type": "commercial",
+    "subtype": "aerospace_manufacturer",
+    "description_short": "A state-owned enterprise specializing in aircraft design, development, and manufacturing for both civilian and military purposes.",
+    "official_website": "https://www.indonesian-aerospace.com/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "IDN_commercial_pttelkomsatelitindonesiatelkomsat": {
+    "country_iso3": "IDN",
+    "name": "PT Telkom Satelit Indonesia (Telkomsat)",
+    "stakeholder_type": "commercial",
+    "subtype": "satellite_operator",
+    "description_short": "A subsidiary of Telkom Indonesia, a major provider of satellite-based telecommunications services, including broadband internet, across the Indonesian archipelago.",
+    "official_website": "https://www.telkomsat.co.id/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "IDN_academic_institutteknologibandungitbfacultyofmechanicalandaerospaceengineering": {
+    "country_iso3": "IDN",
+    "name": "Institut Teknologi Bandung (ITB) - Faculty of Mechanical and Aerospace Engineering",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "A leading Indonesian university with a dedicated Faculty of Mechanical and Aerospace Engineering offering undergraduate and postgraduate programs in aerospace engineering.",
+    "official_website": "https://www.ftmd.itb.ac.id/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "IDN_academic_universitasgadjahmadaugm": {
+    "country_iso3": "IDN",
+    "name": "Universitas Gadjah Mada (UGM)",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "A prominent research university with activities in fields relevant to the aerospace sector, including research into sustainable aviation fuels.",
+    "official_website": "https://www.ugm.ac.id/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 85,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

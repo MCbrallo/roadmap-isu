@@ -1,0 +1,64 @@
+{
+  "CIV_government_agencespatialedectedivoireasci": {
+    "country_iso3": "CIV",
+    "name": "Agence Spatiale de Côte d'Ivoire (ASCI)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Established in June 2025, ASCI is the national space agency of Côte d'Ivoire, tasked with coordinating the peaceful use of space, developing national capabilities, and applying space technologies for development.",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CIV_university_institutnationalpolytechniqueflixhouphoutboignyinphb": {
+    "country_iso3": "CIV",
+    "name": "Institut National Polytechnique Félix Houphouët-Boigny (INP-HB)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_development",
+    "description_short": "A leading polytechnic institute in Côte d'Ivoire, actively involved in the country's first nanosatellite project, YAM-SAT-CI 01, and designated to host the headquarters of the national space agency, ASCI.",
+    "official_website": "https://www.inphb.ci/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CIV_company_universalkonstructorsassociateduka": {
+    "country_iso3": "CIV",
+    "name": "Universal Konstructors Associated (UKA)",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A private Ivorian company that collaborated with the government and the INP-HB to construct the country's first nanosatellite, YAM-SAT-CI 01.",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 60,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "CIV_government_centredinformationgographiqueetdunumriquecign": {
+    "country_iso3": "CIV",
+    "name": "Centre d'Information Géographique et du Numérique (CIGN)",
+    "stakeholder_type": "government",
+    "subtype": "downstream_operator",
+    "description_short": "Leads Côte d'Ivoire's national geospatial program, emphasizing the use of geospatial data, including from satellites, for national planning and resource management.",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "CIV_university_universitflixhouphoutboigny": {
+    "country_iso3": "CIV",
+    "name": "Université Félix Houphouët-Boigny",
+    "stakeholder_type": "university",
+    "subtype": "education",
+    "description_short": "A major university in Côte d'Ivoire listed as offering programs in Aerospace Engineering, contributing to the human capital for the national space sector.",
+    "official_website": "https://univ-fhb.edu.ci/",
+    "priority_score": 70,
+    "relevance_score": 70,
+    "public_visibility_score": 70,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

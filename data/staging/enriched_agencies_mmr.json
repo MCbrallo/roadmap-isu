@@ -1,0 +1,79 @@
+{
+  "MMR_government_myanmarspaceagencymsa": {
+    "country_iso3": "MMR",
+    "name": "Myanmar Space Agency (MSA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "National-level space agency of Myanmar, formed on June 1, 2025, under the direct control of the military leadership. It aims for international collaboration on space research and utilization for peaceful purposes.",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MMR_government_ministryofscienceandtechnologymost": {
+    "country_iso3": "MMR",
+    "name": "Ministry of Science and Technology (MOST)",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "Government ministry responsible for the country's science and technology research and development affairs. It was re-established in June 2021 and oversees various technological universities and research departments.",
+    "official_website": "https://www.most.gov.mm/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MMR_academic_myanmaraerospaceengineeringuniversitymaeu": {
+    "country_iso3": "MMR",
+    "name": "Myanmar Aerospace Engineering University (MAEU)",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "A specialized public university in Meiktila, offering undergraduate and postgraduate programs in aerospace engineering. It was involved in the development of Myanmar's first satellite, MMSAT-1.",
+    "official_website": "http://www.maeu.edu.mm/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MMR_academic_mandalaytechnologicaluniversitymtu": {
+    "country_iso3": "MMR",
+    "name": "Mandalay Technological University (MTU)",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "A technological university that offers a range of engineering programs, including aerospace and remote sensing.",
+    "official_website": "http://www.mtu.edu.mm/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "MMR_commercial_terramyanmargeosciencecompanylimited": {
+    "country_iso3": "MMR",
+    "name": "TerraMyanmar Geoscience Company Limited",
+    "stakeholder_type": "commercial",
+    "subtype": "downstream",
+    "description_short": "A company providing surveying, mapping, and geospatial products and solutions. They are a business partner of Hexagon Geospatial and utilize software such as ERDAS IMAGINE for remote sensing applications.",
+    "official_website": "http://www.terramyanmar.com/",
+    "priority_score": 60,
+    "relevance_score": 70,
+    "public_visibility_score": 50,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  },
+  "MMR_commercial_mandalaytechnology": {
+    "country_iso3": "MMR",
+    "name": "Mandalay Technology",
+    "stakeholder_type": "commercial",
+    "subtype": "downstream",
+    "description_short": "A technology solutions provider that offers GIS, remote sensing, mapping, and surveying solutions and services. They are an authorized distributor of Esri's ArcGIS software in Myanmar.",
+    "official_website": "https://www.mandalay-technology.com/",
+    "priority_score": 60,
+    "relevance_score": 70,
+    "public_visibility_score": 50,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  }
+}

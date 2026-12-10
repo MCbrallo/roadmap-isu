@@ -1,0 +1,93 @@
+{
+  "CAN_national space agency_canadianspaceagencycsa": {
+    "country_iso3": "CAN",
+    "name": "Canadian Space Agency (CSA)",
+    "stakeholder_type": "national space agency",
+    "subtype": "Governmental",
+    "description_short": "The Canadian Space Agency is the national space agency of Canada, responsible for advancing the knowledge of space through science and ensuring that space science and technology provide social and economic benefits for Canadians.",
+    "official_website": "https://www.asc-csa.gc.ca/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CAN_major domestic aerospace company_mdaspace": {
+    "country_iso3": "CAN",
+    "name": "MDA Space",
+    "stakeholder_type": "major domestic aerospace company",
+    "subtype": "Commercial",
+    "description_short": "A global leader in space robotics, satellite systems, and geointelligence, known for developing the Canadarm series and other advanced space technologies.",
+    "official_website": "https://mda.space/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CAN_major domestic aerospace company_magellanaerospace": {
+    "country_iso3": "CAN",
+    "name": "Magellan Aerospace",
+    "stakeholder_type": "major domestic aerospace company",
+    "subtype": "Commercial",
+    "description_short": "A Canadian manufacturer of aerospace systems and components for commercial and military applications, with involvement in space exploration projects.",
+    "official_website": "https://magellan.aero/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CAN_major domestic aerospace company_bombardierinc": {
+    "country_iso3": "CAN",
+    "name": "Bombardier Inc.",
+    "stakeholder_type": "major domestic aerospace company",
+    "subtype": "Commercial",
+    "description_short": "A global leader in the aviation industry, primarily focused on business jets. While not exclusively a space company, it is a major player in the Canadian aerospace sector.",
+    "official_website": "https://bombardier.com/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 88,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CAN_top university_universityoftorontoinstituteforaerospacestudiesutias": {
+    "country_iso3": "CAN",
+    "name": "University of Toronto Institute for Aerospace Studies (UTIAS)",
+    "stakeholder_type": "top university",
+    "subtype": "Academic",
+    "description_short": "A leading Canadian institute for aerospace research and education, focusing on areas such as space robotics, microsatellites, and sustainable aviation.",
+    "official_website": "https://www.utias.utoronto.ca/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CAN_top university_mcgillinstituteforaerospaceengineeringmiae": {
+    "country_iso3": "CAN",
+    "name": "McGill Institute for Aerospace Engineering (MIAE)",
+    "stakeholder_type": "top university",
+    "subtype": "Academic",
+    "description_short": "A prominent institute at McGill University that fosters research and education in aerospace engineering, with a focus on collaboration with industry.",
+    "official_website": "https://www.mcgill.ca/miae/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "CAN_government space-military branch_3canadianspacedivision": {
+    "country_iso3": "CAN",
+    "name": "3 Canadian Space Division",
+    "stakeholder_type": "government space-military branch",
+    "subtype": "Governmental",
+    "description_short": "A division of the Royal Canadian Air Force responsible for delivering space power effects in support of Canadian Armed Forces operations, including space domain awareness and satellite communications.",
+    "official_website": "https://www.canada.ca/en/air-force/corporate/3-canadian-space-division.html",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

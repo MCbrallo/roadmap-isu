@@ -1,0 +1,54 @@
+{
+  "MNE_government_ministryofeducationscienceandinnovation": {
+    "country_iso3": "MNE",
+    "name": "Ministry of Education, Science and Innovation",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The Ministry of Education, Science and Innovation is the primary government body in Montenegro responsible for shaping and implementing policies related to science, research, and innovation. It has been involved in supporting the country's initial space-related projects.",
+    "official_website": "https://www.gov.me/en/mpro/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MNE_ngo_montenegrospaceresearchmsr": {
+    "country_iso3": "MNE",
+    "name": "Montenegro Space Research (MSR)",
+    "stakeholder_type": "ngo",
+    "subtype": "research_organization",
+    "description_short": "Montenegro Space Research is a non-governmental organization that successfully developed and launched Montenegro's first satellite, 'Luča'. The organization is focused on space research, rocketry, education, and robotics.",
+    "official_website": "https://spaceresearch.me/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MNE_company_taraaerospacead": {
+    "country_iso3": "MNE",
+    "name": "Tara - Aerospace A.D.",
+    "stakeholder_type": "company",
+    "subtype": "aerospace_manufacturer",
+    "description_short": "Tara - Aerospace A.D. is a company based in Mojkovac, Montenegro, that develops and manufactures safety and rescue systems for the aviation industry, including ejection seat propulsion devices and fire extinguishing systems.",
+    "official_website": "https://www.tara-aerospace.com/",
+    "priority_score": 75,
+    "relevance_score": 70,
+    "public_visibility_score": 60,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MNE_university_universityofmontenegro": {
+    "country_iso3": "MNE",
+    "name": "University of Montenegro",
+    "stakeholder_type": "university",
+    "subtype": "public_university",
+    "description_short": "The University of Montenegro is the country's primary public higher education institution. While it does not have a dedicated aerospace or satellite engineering program, a co-founder of Montenegro Space Research is an alumnus of its Faculty of Computer Science. The university also participates in international scientific collaborations with potential applications in space technology.",
+    "official_website": "https://www.ucg.ac.me/",
+    "priority_score": 70,
+    "relevance_score": 65,
+    "public_visibility_score": 80,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

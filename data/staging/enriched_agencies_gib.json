@@ -1,0 +1,28 @@
+{
+  "GIB_government_gibraltarregulatoryauthority": {
+    "country_iso3": "GIB",
+    "name": "Gibraltar Regulatory Authority",
+    "stakeholder_type": "government",
+    "subtype": "Regulator",
+    "description_short": "The Gibraltar Regulatory Authority (GRA) is the statutory body responsible for regulating electronic communications, including the licensing framework for satellite services in Gibraltar.",
+    "official_website": "https://www.gra.gi/",
+    "priority_score": 85,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "GIB_company_globalsatellitegibraltar": {
+    "country_iso3": "GIB",
+    "name": "Global Satellite Gibraltar",
+    "stakeholder_type": "company",
+    "subtype": "Downstream",
+    "description_short": "A provider of satellite communication solutions, offering services and hardware for marine, land, and military applications.",
+    "official_website": "https://globalsatellite.gi/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

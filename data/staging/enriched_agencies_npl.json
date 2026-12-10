@@ -1,0 +1,80 @@
+{
+  "NPL_government_nepalacademyofscienceandtechnologynast": {
+    "country_iso3": "NPL",
+    "name": "Nepal Academy of Science and Technology (NAST)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Autonomous apex body to promote science and technology in Nepal, leading the nation's space research activities and satellite projects like NepaliSat-1 and Munal through its Space Research Centre.",
+    "official_website": "https://nast.gov.np/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NPL_government_ministryofeducationscienceandtechnologymoest": {
+    "country_iso3": "NPL",
+    "name": "Ministry of Education, Science and Technology (MoEST)",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The governmental body responsible for overseeing the development of education, science, and technology in Nepal, which includes a dedicated Space Science Branch to integrate and coordinate space-related activities.",
+    "official_website": "https://moest.gov.np/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "NPL_private_sector_antarikchyapratisthannepalapn": {
+    "country_iso3": "NPL",
+    "name": "Antarikchya Pratisthan Nepal (APN)",
+    "stakeholder_type": "private_sector",
+    "subtype": "downstream",
+    "description_short": "A non-profit organization focused on promoting space science and technology in Nepal through satellite development, such as the Danfe and Munal missions, and educational outreach programs.",
+    "official_website": "https://antarikchya.org.np/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "NPL_academia_tribhuvanuniversityinstituteofengineeringioe": {
+    "country_iso3": "NPL",
+    "name": "Tribhuvan University - Institute of Engineering (IOE)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "The oldest and largest technical institute in Nepal, offering a Bachelor's program in Aerospace Engineering at its Pulchowk Campus, contributing to the development of a skilled workforce for the space sector.",
+    "official_website": "https://ioe.edu.np/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "NPL_academia_kathmanduuniversityku": {
+    "country_iso3": "NPL",
+    "name": "Kathmandu University (KU)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A leading university in Nepal with a School of Engineering. While a direct aerospace engineering program isn't specified, it offers related fields like mechanical and geomatics engineering and has been involved in student satellite projects.",
+    "official_website": "https://ku.edu.np/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  },
+  "NPL_ngo_nepalastronomicalsocietynaso": {
+    "country_iso3": "NPL",
+    "name": "Nepal Astronomical Society (NASO)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "A non-profit organization dedicated to promoting astronomy, astrophysics, and space science in Nepal through outreach, education, and research activities, fostering a scientific temper in society.",
+    "official_website": "https://nepalastronomicalsociety.org/",
+    "priority_score": 70,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

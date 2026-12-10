@@ -1,0 +1,67 @@
+{
+  "VNM_government_vietnamnationalspacecentervnsc": {
+    "country_iso3": "VNM",
+    "name": "Vietnam National Space Center (VNSC)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The primary national agency for space science, technology research, and satellite projects in Vietnam, operating under the Vietnam Academy of Science and Technology (VAST).",
+    "official_website": "http://vnsc.org.vn/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "VNM_government_vietnamacademyofscienceandtechnologyvast": {
+    "country_iso3": "VNM",
+    "name": "Vietnam Academy of Science and Technology (VAST)",
+    "stakeholder_type": "government",
+    "subtype": "supervisory_ministry",
+    "description_short": "The parent body and governing institution of the Vietnam National Space Center (VNSC), playing a crucial role in the nation's scientific and technological development, including space research.",
+    "official_website": "http://www.vast.gov.vn/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "VNM_company_aerospaceengineeringservicesjscaesc": {
+    "country_iso3": "VNM",
+    "name": "Aerospace Engineering Services JSC (AESC)",
+    "stakeholder_type": "company",
+    "subtype": "aerospace_manufacturing",
+    "description_short": "A private company specializing in aircraft maintenance, repair, and overhaul (MRO), as well as the design and manufacturing of aircraft components. It is certified by CAAV, EASA, and FAA.",
+    "official_website": "https://aesc.com.vn/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "VNM_university_universityofscienceandtechnologyofhanoiusth": {
+    "country_iso3": "VNM",
+    "name": "University of Science and Technology of Hanoi (USTH)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading university with a dedicated Department of Space and Earth Sciences, offering bachelor's, master's, and doctoral programs in Space Science and Satellite Technology.",
+    "official_website": "https://usth.edu.vn/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "VNM_university_hochiminhcityuniversityoftechnologyhcmut": {
+    "country_iso3": "VNM",
+    "name": "Ho Chi Minh City University of Technology (HCMUT)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A major technical university offering a comprehensive Bachelor of Aerospace Engineering program, covering aerodynamics, flight mechanics, and aircraft design.",
+    "official_website": "https://hcmut.edu.vn/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

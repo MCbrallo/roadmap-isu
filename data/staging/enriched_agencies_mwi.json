@@ -1,0 +1,40 @@
+{
+  "MWI_government_malawicommunicationsregulatoryauthoritymacra": {
+    "country_iso3": "MWI",
+    "name": "Malawi Communications Regulatory Authority (MACRA)",
+    "stakeholder_type": "government",
+    "subtype": "regulatory_body",
+    "description_short": "The Malawi Communications Regulatory Authority (MACRA) is the primary government body spearheading the establishment of the national space program and the Malawi Space Agency.",
+    "official_website": "https://www.macra.mw/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MWI_government_malawispaceagencytaskforce": {
+    "country_iso3": "MWI",
+    "name": "Malawi Space Agency Task Force",
+    "stakeholder_type": "government",
+    "subtype": "advisory_body",
+    "description_short": "A task force appointed by the Malawian government to oversee the establishment of the Malawi Space Agency. It is currently the main coordinating body for the country's emerging space program.",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MWI_government_nationalcommissionforscienceandtechnologyncst": {
+    "country_iso3": "MWI",
+    "name": "National Commission for Science and Technology (NCST)",
+    "stakeholder_type": "government",
+    "subtype": "research_and_development",
+    "description_short": "The NCST is a key government body in Malawi responsible for the promotion and coordination of science and technology, and has been involved in preliminary discussions regarding the development of a national satellite program.",
+    "official_website": "https://www.ncst.mw/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

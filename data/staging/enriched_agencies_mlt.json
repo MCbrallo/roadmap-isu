@@ -1,0 +1,80 @@
+{
+  "MLT_government_xjenzamaltamaltacouncilforscienceandtechnology": {
+    "country_iso3": "MLT",
+    "name": "Xjenza Malta (Malta Council for Science and Technology)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The national body responsible for research, innovation, and space policy, strategy, and funding. It manages Malta's relationship with the European Space Agency (ESA).",
+    "official_website": "https://xjenza.gov.mt/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MLT_government_maltacommunicationsauthoritymca": {
+    "country_iso3": "MLT",
+    "name": "Malta Communications Authority (MCA)",
+    "stakeholder_type": "government",
+    "subtype": "regulatory_body",
+    "description_short": "The regulatory authority for the communications sector in Malta, including the licensing and regulation of satellite services and ground stations.",
+    "official_website": "https://www.mca.org.mt/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MLT_company_spaceomix": {
+    "country_iso3": "MLT",
+    "name": "Spaceomix",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "Malta's first space bioscience company, spun out of the 'Project Maleth' research initiative. It focuses on conducting biomedical and genetic research in space.",
+    "official_website": "https://spaceomix.com/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MLT_company_doa21ltd": {
+    "country_iso3": "MLT",
+    "name": "DOA21 Ltd.",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "An EASA-approved Design Organisation based in Malta that provides aerospace engineering services, including design, certification, and modifications for aircraft.",
+    "official_website": "https://www.doa21.com/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 60,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "MLT_university_universityofmalta": {
+    "country_iso3": "MLT",
+    "name": "University of Malta",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "The leading national university with active space-related research programs, including the 'Project Maleth' biomedical space mission and the development of Malta's first satellite, 'UoMSat'.",
+    "official_website": "https://www.um.edu.mt/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "MLT_university_instituteofaerospacetechnologiesuniversityofmalta": {
+    "country_iso3": "MLT",
+    "name": "Institute of Aerospace Technologies (University of Malta)",
+    "stakeholder_type": "university",
+    "subtype": "research_institute",
+    "description_short": "An institute within the University of Malta focused on aerospace research and education, offering postgraduate degrees in aerospace.",
+    "official_website": "https://www.um.edu.mt/iat",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

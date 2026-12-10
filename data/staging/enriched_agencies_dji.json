@@ -1,0 +1,41 @@
+{
+  "DJI_government_ministredelenseignementsuprieuretdelarecherche": {
+    "country_iso3": "DJI",
+    "name": "Ministère de l'Enseignement Supérieur et de la Recherche",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The Ministry of Higher Education and Research is the primary government body responsible for overseeing Djibouti's national space program, including the development and launch of its first satellites, Djibouti-1A and Djibouti-1B.",
+    "official_website": "https://mensur.gouv.dj/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "DJI_academic_universitdedjibouti": {
+    "country_iso3": "DJI",
+    "name": "Université de Djibouti",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "The University of Djibouti is the main public university in the country and has been actively involved in the national space program by providing training for the engineers who worked on the Djibouti-1A and Djibouti-1B satellite projects.",
+    "official_website": "https://www.univ.edu.dj/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "DJI_government_centredetudesetderecherchededjibouticerd": {
+    "country_iso3": "DJI",
+    "name": "Centre d'Etudes et de Recherche de Djibouti (CERD)",
+    "stakeholder_type": "government",
+    "subtype": "research_center",
+    "description_short": "The Center for Studies and Research of Djibouti is a public scientific and technological research institution under the Ministry of Higher Education and Research. It is a key user of the data from Djibouti's satellites for environmental and climate monitoring.",
+    "official_website": "http://www.cerd.dj",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

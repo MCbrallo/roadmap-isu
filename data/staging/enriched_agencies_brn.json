@@ -1,0 +1,67 @@
+{
+  "BRN_government_ministryoftransportandinfocommunications": {
+    "country_iso3": "BRN",
+    "name": "Ministry of Transport and Infocommunications",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "Oversees the development of the transport and infocommunications sectors in Brunei, including policies related to technology and innovation.",
+    "official_website": "https://www.mtic.gov.bn/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BRN_company_networkintegrityassurancetechnologiesniatsdnbhd": {
+    "country_iso3": "BRN",
+    "name": "Network Integrity Assurance Technologies (NIAT) Sdn Bhd",
+    "stakeholder_type": "company",
+    "subtype": "downstream",
+    "description_short": "Brunei's only licensed satellite telecommunications service provider, offering a range of satellite-based connectivity solutions.",
+    "official_website": "https://www.niat.com.bn/",
+    "priority_score": 85,
+    "relevance_score": 95,
+    "public_visibility_score": 70,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BRN_university_universitibruneidarussalam": {
+    "country_iso3": "BRN",
+    "name": "Universiti Brunei Darussalam",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading university in Brunei with research interests in space-related technologies, including remote sensing and satellite data applications. Member of the Committee on Space Research (COSPAR).",
+    "official_website": "https://ubd.edu.bn/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "BRN_government_royalbruneiairforce": {
+    "country_iso3": "BRN",
+    "name": "Royal Brunei Air Force",
+    "stakeholder_type": "government",
+    "subtype": "military",
+    "description_short": "The air force of Brunei, with potential interests in space for surveillance, reconnaissance, and communications.",
+    "official_website": "https://mindef.gov.bn/airforce/SitePages/Home.aspx",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 60,
+    "confidence_score": 80,
+    "verification_status": "pending_review"
+  },
+  "BRN_ngo_theastronomicalsocietyofbruneidarussalam": {
+    "country_iso3": "BRN",
+    "name": "The Astronomical Society of Brunei Darussalam",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_society",
+    "description_short": "A non-governmental organization dedicated to promoting astronomy and space science education and outreach in Brunei.",
+    "official_website": "http://www.bruneiastronomy.org/",
+    "priority_score": 60,
+    "relevance_score": 70,
+    "public_visibility_score": 50,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

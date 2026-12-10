@@ -1,0 +1,67 @@
+{
+  "TTO_government_ministryofnationalsecurity": {
+    "country_iso3": "TTO",
+    "name": "Ministry of National Security",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "Oversees national security, including aspects of aerospace and maritime surveillance, which can have relevance to space-based assets and their applications.",
+    "official_website": "https://www.nationalsecurity.gov.tt/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "TTO_government_trinidadandtobagometeorologicalservicettms": {
+    "country_iso3": "TTO",
+    "name": "Trinidad and Tobago Meteorological Service (TTMS)",
+    "stakeholder_type": "government",
+    "subtype": "agency",
+    "description_short": "The official meteorological service of Trinidad and Tobago, which utilizes satellite data for weather forecasting, climate monitoring, and disaster management.",
+    "official_website": "https://www.metoffice.gov.tt/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "TTO_government_trinidadandtobagocivilaviationauthorityttcaa": {
+    "country_iso3": "TTO",
+    "name": "Trinidad and Tobago Civil Aviation Authority (TTCAA)",
+    "stakeholder_type": "government",
+    "subtype": "regulatory_body",
+    "description_short": "The regulatory body for civil aviation in Trinidad and Tobago, responsible for the safety, security, and regularity of air transport.",
+    "official_website": "https://www.caa.gov.tt/",
+    "priority_score": 70,
+    "relevance_score": 70,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "TTO_academia_theuniversityofthewestindiesstaugustinecampus": {
+    "country_iso3": "TTO",
+    "name": "The University of the West Indies, St. Augustine Campus",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A leading university in the Caribbean with activities in space-related research, including a CUBESAT project and hosting a Geospatial Observation Centre in collaboration with the Latin American and Caribbean Space Agency (ALCE).",
+    "official_website": "https://sta.uwi.edu/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "TTO_academia_universityoftrinidadandtobagoutt": {
+    "country_iso3": "TTO",
+    "name": "University of Trinidad and Tobago (UTT)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A national university that offers a Bachelor of Science program in Aeronautical and Airworthiness Engineering, contributing to the development of human resources in the aviation sector.",
+    "official_website": "https://utt.edu.tt/",
+    "priority_score": 85,
+    "relevance_score": 80,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

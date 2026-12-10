@@ -1,0 +1,28 @@
+{
+  "SMR_company_titanaerospaceandinnovationtechnologiessrl": {
+    "country_iso3": "SMR",
+    "name": "Titan Aerospace and Innovation Technologies Srl",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "Organizer of the 'San Marino Aerospace' event, aiming to develop an aerospace ecosystem in the country.",
+    "official_website": "https://www.sanmarinoaerospace.sm/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "SMR_university_universityoftherepublicofsanmarino": {
+    "country_iso3": "SMR",
+    "name": "University of the Republic of San Marino",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A public university that participates in the 'San Marino Aerospace' event, indicating an interest in the developing aerospace sector.",
+    "official_website": "https://www.unirsm.sm/",
+    "priority_score": 70,
+    "relevance_score": 70,
+    "public_visibility_score": 60,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "KEN_government_kenyaspaceagencyksa": {
+    "country_iso3": "KEN",
+    "name": "Kenya Space Agency (KSA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The Kenya Space Agency is a state corporation mandated to promote, coordinate, and regulate space-related activities in the country. It was established in 2017 and operates under the Ministry of Defence.",
+    "official_website": "https://ksa.go.ke/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "KEN_commercial_astralaerialsolutions": {
+    "country_iso3": "KEN",
+    "name": "Astral Aerial Solutions",
+    "stakeholder_type": "commercial",
+    "subtype": "downstream",
+    "description_short": "A subsidiary of Astral Aviation, this company specializes in Unmanned Aerial Vehicle (UAV) solutions for logistics, aerial photography, and agricultural applications, representing a key player in the Kenyan downstream aerospace sector.",
+    "official_website": "https://astral-aerial.com/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "KEN_commercial_acaciasatlinklimited": {
+    "country_iso3": "KEN",
+    "name": "Acacia Satlink Limited",
+    "stakeholder_type": "commercial",
+    "subtype": "downstream",
+    "description_short": "A telecommunications and satellite service provider offering advanced satellite-based communication solutions across Africa, including internet, television, and voice services.",
+    "official_website": "https://acaciasatlink.net/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "KEN_academic_universityofnairobi": {
+    "country_iso3": "KEN",
+    "name": "University of Nairobi",
+    "stakeholder_type": "academic",
+    "subtype": "research_university",
+    "description_short": "A leading university in Kenya with active involvement in space technology, including the development of Kenya's first nano-satellite, the 1KUNS-PF, in collaboration with international partners. The university's Department of Geospatial and Space Technology offers relevant programs.",
+    "official_website": "https://www.uonbi.ac.ke/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "KEN_academic_kenyattauniversity": {
+    "country_iso3": "KEN",
+    "name": "Kenyatta University",
+    "stakeholder_type": "academic",
+    "subtype": "research_university",
+    "description_short": "A public research university that offers a B.Sc. in Aerospace Engineering and has entered into agreements to facilitate training in the engineering of nano-satellites.",
+    "official_website": "http://www.ku.ac.ke/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "KEN_ngo_spacesocietyofkenyassk": {
+    "country_iso3": "KEN",
+    "name": "Space Society of Kenya (SSK)",
+    "stakeholder_type": "ngo",
+    "subtype": "scientific_ngo",
+    "description_short": "A non-profit space research and outreach organization committed to advancing space science, technology, and education in Kenya and across the African continent.",
+    "official_website": "https://www.spacesocietykenya.org/",
+    "priority_score": 70,
+    "relevance_score": 75,
+    "public_visibility_score": 65,
+    "confidence_score": 85,
+    "verification_status": "pending_review"
+  }
+}

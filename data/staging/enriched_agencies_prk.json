@@ -1,0 +1,50 @@
+{
+  "PRK_government_nationalaerospacetechnologyadministrationnata": {
+    "country_iso3": "PRK",
+    "name": "National Aerospace Technology Administration (NATA)",
+    "stakeholder_type": "government",
+    "subtype": "National Space Agency",
+    "description_short": "The official space agency of the Democratic People's Republic of Korea, responsible for the country's space program, including satellite development and launches. It was formerly known as the National Aerospace Development Administration (NADA) until September 2023.",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PRK_government_academyofdefencescience": {
+    "country_iso3": "PRK",
+    "name": "Academy of Defence Science",
+    "stakeholder_type": "government",
+    "subtype": "Research and Development",
+    "description_short": "A national-level organization responsible for the research and development of North Korea's advanced weapons systems, including ballistic missiles and satellite technology. It is also referred to as the Second Academy of Natural Sciences.",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 60,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PRK_academia_kimilsunguniversity": {
+    "country_iso3": "PRK",
+    "name": "Kim Il Sung University",
+    "stakeholder_type": "academia",
+    "subtype": "University",
+    "description_short": "North Korea's first university, which includes a Faculty of Aerospace Science, indicating its role in educating and training personnel for the country's space program.",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PRK_academia_kimchaekuniversityoftechnology": {
+    "country_iso3": "PRK",
+    "name": "Kim Chaek University of Technology",
+    "stakeholder_type": "academia",
+    "subtype": "University",
+    "description_short": "A leading technology and engineering university in North Korea that offers postgraduate programs in Aeronautical Engineering, contributing to the country's aerospace capabilities.",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

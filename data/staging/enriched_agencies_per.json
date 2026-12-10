@@ -1,0 +1,80 @@
+{
+  "PER_government_comisinnacionaldeinvestigacinydesarrolloaeroespacialconida": {
+    "country_iso3": "PER",
+    "name": "Comisión Nacional de Investigación y Desarrollo Aeroespacial (CONIDA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "Peru's national space agency, responsible for space research, development, and operating the PeruSAT-1 satellite system. It is an entity under the Ministry of Defense.",
+    "official_website": "https://www.gob.pe/conida",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PER_government_fuerzaareadelperfap": {
+    "country_iso3": "PER",
+    "name": "Fuerza Aérea del Perú (FAP)",
+    "stakeholder_type": "government",
+    "subtype": "military_space_branch",
+    "description_short": "The Peruvian Air Force plays a significant role in the national space sector, collaborating closely with CONIDA, operating the National Satellite Image Operations Center (CNOIS), and leading the development of the future Peruvian Spaceport in Talara.",
+    "official_website": "https://www.gob.pe/fap",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PER_industry_semanpersac": {
+    "country_iso3": "PER",
+    "name": "SEMAN PERÚ S.A.C.",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_company",
+    "description_short": "A state-owned company under the Ministry of Defense, SEMAN is a leading Maintenance, Repair, and Overhaul (MRO) provider in Latin America for military and commercial aircraft. It also has capabilities in aeronautical parts manufacturing.",
+    "official_website": "http://www.seman.com.pe",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PER_industry_aviatecpersac": {
+    "country_iso3": "PER",
+    "name": "AVIATEC PERÚ S.A.C.",
+    "stakeholder_type": "industry",
+    "subtype": "aerospace_company",
+    "description_short": "A private company with AS9100 certification, specializing in high-complexity CNC machining, manufacturing, and integral engineering solutions for the aerospace and defense industries.",
+    "official_website": "https://aviatec.pe/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PER_academia_universidadnacionaldeingenierauni": {
+    "country_iso3": "PER",
+    "name": "Universidad Nacional de Ingeniería (UNI)",
+    "stakeholder_type": "academia",
+    "subtype": "university",
+    "description_short": "A leading engineering university in Peru that has launched a dedicated Aerospace Engineering program. It has a history of developing small satellite projects, including the Chasqui 1 nanosatellite.",
+    "official_website": "https://www.uni.edu.pe/index.php/facultades/fim/presentacion-aeroespacial",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PER_academia_pontificiauniversidadcatlicadelperpucpinstitutoderadioastronomainras": {
+    "country_iso3": "PER",
+    "name": "Pontificia Universidad Católica del Perú (PUCP) - Instituto de Radioastronomía (INRAS)",
+    "stakeholder_type": "academia",
+    "subtype": "university_research_institute",
+    "description_short": "INRAS-PUCP is a research institute focused on radio astronomy, space science, and engineering. It developed and launched Peru's first satellite, PUCP-SAT-1, and is involved in various space-related research projects.",
+    "official_website": "https://inras.pucp.edu.pe/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  }
+}

@@ -1,0 +1,10 @@
+country_iso3,stakeholder_name,stakeholder_type,channel,value,label,is_primary,verification_status,notes
+USA,National Aeronautics and Space Administration,space_agency,website,https://www.nasa.gov,Official Website,true,verified,
+USA,National Aeronautics and Space Administration,space_agency,press_email,news@nasa.gov,NASA Newsroom,true,verified,General media inquiries
+USA,National Aeronautics and Space Administration,space_agency,x_twitter,@NASA,Official X Account,true,verified,63M+ followers
+USA,National Aeronautics and Space Administration,space_agency,linkedin,https://www.linkedin.com/company/nasa,Official LinkedIn,false,verified,
+USA,SpaceX,private_company,website,https://www.spacex.com,Official Website,true,verified,
+USA,SpaceX,private_company,x_twitter,@SpaceX,Official X Account,true,verified,
+DEU,German Aerospace Center (DLR),space_agency,website,https://www.dlr.de,Official Website,true,verified,
+DEU,German Aerospace Center (DLR),space_agency,press_email,kommunikation@dlr.de,Press Office,true,verified,
+JPN,Japan Aerospace Exploration Agency (JAXA),space_agency,website,https://www.jaxa.jp,Official Website,true,verified,Japanese-language primary

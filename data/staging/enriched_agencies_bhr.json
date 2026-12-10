@@ -1,0 +1,28 @@
+{
+  "BHR_government_bahrainspaceagencybsa": {
+    "country_iso3": "BHR",
+    "name": "Bahrain Space Agency (BSA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The official government agency responsible for the development and implementation of Bahrain's national space policy and programs. It was established by Royal Decree in 2014 and was formerly known as the National Space Science Agency (NSSA).",
+    "official_website": "https://www.bsa.gov.bh/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "BHR_academic_universityofbahrain": {
+    "country_iso3": "BHR",
+    "name": "University of Bahrain",
+    "stakeholder_type": "academic",
+    "subtype": "university",
+    "description_short": "The leading national university in Bahrain, actively involved in space-related research and projects. The university has a memorandum of understanding with the Bahrain Space Agency and collaborates on satellite projects, including the use of AI for analyzing satellite imagery.",
+    "official_website": "https://www.uob.edu.bh/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

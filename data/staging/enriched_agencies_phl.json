@@ -1,0 +1,93 @@
+{
+  "PHL_government_philippinespaceagency": {
+    "country_iso3": "PHL",
+    "name": "Philippine Space Agency",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "The central government agency responsible for the development and implementation of the Philippines' national space program and for all national issues and activities related to space science and technology applications.",
+    "official_website": "https://philsa.gov.ph/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PHL_commercial_orbitalexplorationtechnologiesorbitx": {
+    "country_iso3": "PHL",
+    "name": "Orbital Exploration Technologies (OrbitX)",
+    "stakeholder_type": "commercial",
+    "subtype": "launch_provider",
+    "description_short": "A private aerospace company focused on developing reusable launch vehicles and sustainable rocket fuels, aiming to be the first commercial spaceflight company in the Philippines.",
+    "official_website": "https://www.orbitx.space/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PHL_commercial_telkomservinc": {
+    "country_iso3": "PHL",
+    "name": "Telkomserv Inc.",
+    "stakeholder_type": "commercial",
+    "subtype": "satellite_communications",
+    "description_short": "A leading provider of satellite RF systems integration, broadcast system integration, and satellite communication products and services in the Philippines.",
+    "official_website": "https://www.telkomservcorp.com/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PHL_commercial_skyeyeinc": {
+    "country_iso3": "PHL",
+    "name": "SkyEye Inc.",
+    "stakeholder_type": "commercial",
+    "subtype": "earth_observation",
+    "description_short": "A company specializing in unmanned aerial vehicle (UAV) services and decision support systems, providing aerial mapping, surveying, and other drone-based data solutions.",
+    "official_website": "https://www.skyeye.ph/",
+    "priority_score": 75,
+    "relevance_score": 80,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PHL_academia_universityofthephilippinesdiliman": {
+    "country_iso3": "PHL",
+    "name": "University of the Philippines Diliman",
+    "stakeholder_type": "academia",
+    "subtype": "research_university",
+    "description_short": "A leading state university heavily involved in the Philippines' satellite programs, including the PHL-Microsat and STAMINA4Space programs, which led to the development of the Diwata and Maya satellites.",
+    "official_website": "https://upd.edu.ph/",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 85,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "PHL_academia_delasalleuniversity": {
+    "country_iso3": "PHL",
+    "name": "De La Salle University",
+    "stakeholder_type": "academia",
+    "subtype": "research_university",
+    "description_short": "A private research university offering a Bachelor of Science in Aeronautical Engineering, contributing to the development of the aerospace workforce in the Philippines.",
+    "official_website": "https://www.dlsu.edu.ph/",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "PHL_government_departmentofnationaldefense": {
+    "country_iso3": "PHL",
+    "name": "Department of National Defense",
+    "stakeholder_type": "government",
+    "subtype": "defense",
+    "description_short": "The executive department of the Philippine government responsible for guarding against external and internal threats. Collaborates with the Philippine Space Agency on the use of space-based technologies for national security and defense.",
+    "official_website": "https://www.dnd.gov.ph/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}

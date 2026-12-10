@@ -1,0 +1,118 @@
+/* Scope Tailwind's automatic source detection to ./src only. Without this, Tailwind v4
+   scans the whole project (reports/, data dumps, logs) and can crash on non-source files. */
+@import "tailwindcss" source("../");
+
+:root {
+  --color-ink: #000000;
+  --color-paper: #FFFFFF;
+  --color-blue: #0F172A;
+  --color-blue-light: #4FC3F7;
+  --color-green: #059669;
+  --color-orange: #D97706;
+  --color-muted: #64748B;
+  --color-border: #E2E8F0;
+  --background: #FFFFFF;
+  --foreground: #000000;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-display);
+  --font-mono: var(--font-display);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+/* The map/home route locks scroll via its own 100vh container; other routes scroll normally. */
+html { scroll-behavior: smooth; }
+
+/* Scrollbar — subtle for the white panel */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #E6ECF7; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #CDD5E5; }
+
+/* Globe tooltip reset */
+.scene-tooltip, .float-tooltip-kap {
+  font-family: var(--font-display), system-ui, sans-serif !important;
+  pointer-events: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Unified page-enter motion (Analytics, Data Quality) */
+@keyframes pageEnter { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+.page-enter { animation: pageEnter 360ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+/* Accessible focus ring — keyboard only */
+:focus-visible { outline: 2px solid #2563EB; outline-offset: 2px; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) { .page-enter { animation: none; } }
+
+/* Responsive helpers (phones) */
+.only-mobile { display: none !important; }
+@media (max-width: 640px) {
+  .hide-mobile { display: none !important; }
+  .only-mobile { display: flex !important; }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 1.5cm;
+  }
+  body {
+    background: #FFFFFF !important;
+    overflow: visible !important;
+  }
+
+  /* Prevent page breaks inside critical sections */
+  .print-section, .print-phase {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  table, tr, td, th {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+
+  /* Force display of expandable details in PDF report */
+  .play-details {
+    display: block !important;
+  }
+
+  /* Hide the app shell + campaign drawer for country/campaign prints.
+     NOTE: do NOT hide .strategy-overlay here - StrategyWorkspace ships its own
+     @media print block that shows .strategy-print-container for strategy exports. */
+  #main-app-container,
+  .campaign-drawer,
+  .report-preview {
+    display: none !important;
+  }
+
+  /* Allow the print container to show */
+  #print-container, #print-container-wrapper {
+    display: block !important;
+    width: 100%;
+  }
+
+  /* To ensure backgrounds render in pdf */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}

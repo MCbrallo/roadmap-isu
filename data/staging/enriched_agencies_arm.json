@@ -1,0 +1,93 @@
+{
+  "ARM_government_ministryofhightechindustryoftherepublicofarmenia": {
+    "country_iso3": "ARM",
+    "name": "Ministry of High-Tech Industry of the Republic of Armenia",
+    "stakeholder_type": "government",
+    "subtype": "ministry",
+    "description_short": "The central government body responsible for developing and implementing policy in the space sector, among other high-tech fields.",
+    "official_website": "https://hti.am/en/",
+    "priority_score": 95,
+    "relevance_score": 95,
+    "public_visibility_score": 90,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ARM_government_armenianaerospaceagencyaasa": {
+    "country_iso3": "ARM",
+    "name": "Armenian Aerospace Agency (AASA)",
+    "stakeholder_type": "government",
+    "subtype": "national_space_agency",
+    "description_short": "A national coordinating agency for aerospace research and development, and a connecting platform for various stakeholders in Armenia's space sector.",
+    "official_website": "https://www.iafastro.org/membership/all-members/armenian-aerospace-agency.html",
+    "priority_score": 90,
+    "relevance_score": 90,
+    "public_visibility_score": 80,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ARM_company_bazoomqspaceresearchlaboratory": {
+    "country_iso3": "ARM",
+    "name": "Bazoomq Space Research Laboratory",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A non-profit space research lab that co-developed and launched Armenia's first domestically-built satellite, Hayasat-1, and is involved in developing small satellite technologies.",
+    "official_website": "https://www.bazoomq.org/",
+    "priority_score": 85,
+    "relevance_score": 90,
+    "public_visibility_score": 75,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ARM_company_yerevanaerospaceengineeringyae": {
+    "country_iso3": "ARM",
+    "name": "Yerevan Aerospace Engineering (YAE)",
+    "stakeholder_type": "company",
+    "subtype": "upstream",
+    "description_short": "A company specializing in the development of control systems for the aerospace industry, with a focus on unmanned systems and CubeSat development.",
+    "official_website": "https://yae.am/",
+    "priority_score": 80,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  },
+  "ARM_university_nationalpolytechnicuniversityofarmenianpua": {
+    "country_iso3": "ARM",
+    "name": "National Polytechnic University of Armenia (NPUA)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "A leading technical university in Armenia that, in collaboration with Engineering City, has launched a Master's Program in Aerospace Engineering.",
+    "official_website": "https://polytech.am/en/",
+    "priority_score": 85,
+    "relevance_score": 85,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ARM_university_yerevanstateuniversityysu": {
+    "country_iso3": "ARM",
+    "name": "Yerevan State University (YSU)",
+    "stakeholder_type": "university",
+    "subtype": "research_and_education",
+    "description_short": "The oldest and largest university in Armenia, offering a Master's degree program in Astrophysics through its Chair of General Physics and Astrophysics.",
+    "official_website": "https://www.ysu.am/en",
+    "priority_score": 80,
+    "relevance_score": 80,
+    "public_visibility_score": 80,
+    "confidence_score": 95,
+    "verification_status": "pending_review"
+  },
+  "ARM_scientific_ngo_centerforscientificinnovationandeducationcsie": {
+    "country_iso3": "ARM",
+    "name": "Center for Scientific Innovation and Education (CSIE)",
+    "stakeholder_type": "scientific_ngo",
+    "subtype": "research_and_development",
+    "description_short": "A foundation that collaborated on the development of Armenia's first domestic satellite, Hayasat-1, and focuses on scientific innovation and education in fields including robotics and autonomous systems.",
+    "official_website": "https://csiefoundation.am/",
+    "priority_score": 75,
+    "relevance_score": 85,
+    "public_visibility_score": 70,
+    "confidence_score": 90,
+    "verification_status": "pending_review"
+  }
+}
